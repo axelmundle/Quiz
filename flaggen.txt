@@ -33,8 +33,8 @@ Argentinien | Flag of Argentina.svg | 372 | Q414
 Österreich | Flag of Austria.svg | 372 | Q40
 Portugal | Flag of Portugal (official).svg | 372 | Q45
 Vietnam | Flag of Vietnam.svg | 371 | Q881
-Dänemark | Flag of Denmark.svg | 369 | Q35
 Schweden | Flag of Sweden.svg | 369 | Q34
+Dänemark | Flag of Denmark.svg | 369 | Q35
 Südafrika | Flag of South Africa.svg | 368 | Q258
 Kolumbien | Flag of Colombia.svg | 367 | Q739
 Indonesien | Flag of Indonesia.svg | 366 | Q252
@@ -87,10 +87,10 @@ Moldau | Flag of Moldova.svg | 330 | Q217
 Tunesien | Flag of Tunisia.svg | 329 | Q948
 Zypern | Flag of Cyprus.svg | 327 | Q229
 Nordmazedonien | Flag of North Macedonia.svg | 327 | Q221
-Angola | Flag of Angola.svg | 326 | Q916
 Malta | Flag of Malta.svg | 326 | Q233
 Ghana | Flag of Ghana.svg | 326 | Q117
 Somalia | Flag of Somalia.svg | 326 | Q1045
+Angola | Flag of Angola.svg | 326 | Q916
 Uruguay | Flag of Uruguay.svg | 325 | Q77
 Nepal | Flag of Nepal.svg | 325 | Q837
 Mongolei | Flag of Mongolia.svg | 323 | Q711
@@ -101,6 +101,7 @@ Monaco | Flag of Monaco.svg | 321 | Q235
 Madagaskar | Flag of Madagascar.svg | 321 | Q1019
 Simbabwe | Flag of Zimbabwe.svg | 320 | Q954
 Tschad | Flag of Chad.svg | 319 | Q657
+Jemen | Flag of Yemen.svg | 319 | Q805
 Vereinigte Arabische Emirate | Flag of the United Arab Emirates.svg | 319 | Q878
 Laos | Flag of Laos.svg | 318 | Q819
 Myanmar | Flag of Myanmar.svg | 318 | Q836
@@ -110,7 +111,6 @@ Taiwan | Flag of the Republic of China.svg | 317 | Q865
 Jordanien | Flag of Jordan.svg | 316 | Q810
 Liechtenstein | Flag of Liechtenstein.svg | 315 | Q347
 Botswana | Flag of Botswana.svg | 315 | Q963
-Jemen | Flag of Yemen.svg | 315 | Q805
 Bolivien | Flag of Bolivia.svg | 314 | Q750
 Nordkorea | Flag of North Korea (Naenara Oct 2026).svg | 314 | Q423
 Elfenbeinküste | Flag of Côte d'Ivoire.svg | 314 | Q1008
@@ -137,8 +137,8 @@ Panama | Flag of Panama.svg | 304 | Q804
 Mosambik | Flag of Mozambique.svg | 304 | Q1029
 Ruanda | Flag of Rwanda.svg | 304 | Q1037
 Costa Rica | Flag of Costa Rica.svg | 303 | Q800
-Togo | Flag of Togo (3-2).svg | 302 | Q945
 Zentralafrikanische Republik | Flag of the Central African Republic.svg | 302 | Q929
+Togo | Flag of Togo (3-2).svg | 302 | Q945
 Guinea | Flag of Guinea.svg | 302 | Q1006
 Guinea-Bissau | Flag of Guinea-Bissau.svg | 302 | Q1007
 Niger | Flag of Niger.svg | 302 | Q1032
@@ -169,8 +169,8 @@ Kosovo | Flag of Kosovo.svg | 285 | Q1246
 Komoren | Flag of the Comoros.svg | 284 | Q970
 Nicaragua | Flag of Nicaragua.svg | 284 | Q811
 Jamaika | Flag of Jamaica.svg | 283 | Q766
-Guatemala | Flag of Guatemala.svg | 283 | Q774
 Südsudan | Flag of South Sudan.svg | 283 | Q958
+Guatemala | Flag of Guatemala.svg | 283 | Q774
 Lesotho | Flag of Lesotho.svg | 283 | Q1013
 Belize | Flag of Belize.svg | 282 | Q242
 Dominikanische Republik | Flag of the Dominican Republic.svg | 282 | Q786
