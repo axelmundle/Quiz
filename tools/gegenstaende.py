@@ -15,6 +15,8 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 
+from leicht import erlaubt, stufe as erkennbar  # gleiche Regeln für Erkennbarkeit und Sperrliste
+
 UA = 'WerBinIchQuiz/1.0 (https://github.com/axelmundle/Quiz)'
 PREFIX = '''PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
@@ -130,7 +132,7 @@ def taxa(gesehen, namen, zeilen):
             continue
         f = datei(b['img']['value'])
         name = re.sub(r'\s*\([^)]*\)$', '', b['title']['value']).strip()
-        if SCHLECHT.search(f) or not name or name in ALLGEMEIN:
+        if SCHLECHT.search(f) or not name or name in ALLGEMEIN or not erlaubt(name):
             continue
         hier.add(q)
         pro[kat].append((name, f, q))
@@ -143,7 +145,7 @@ def taxa(gesehen, namen, zeilen):
             continue
         n = len(liste)
         for i, (name, f, q) in enumerate(liste):
-            stufe = next(k + 1 for k, g in enumerate(STUFEN) if (i + 1) / n <= g)
+            stufe = erkennbar(name, kat, next(k + 1 for k, g in enumerate(STUFEN) if (i + 1) / n <= g))
             gesehen.add(q); namen[name] += 1; zeilen.append((name, kat, f, stufe, q))
         print(f'{kat}: {n}', flush=True)
 
@@ -160,6 +162,8 @@ def alt_laden():
         for raw in open('gegenstaende.txt', encoding='utf-8'):
             p = [x.strip() for x in raw.split('|')]
             if raw.startswith('#') or len(p) < 5:
+                continue
+            if not erlaubt(p[0]):
                 continue
             ALT.setdefault(p[1], []).append((p[0], p[1], p[2], int(p[3]) if p[3].isdigit() else 5, p[4]))
     except FileNotFoundError:
@@ -200,7 +204,7 @@ def main():
                 continue
             titel = b['title']['value']
             name = re.sub(r'\s*\([^)]*\)$', '', titel).strip()
-            if not name or re.fullmatch(r'[\d\s.,-]+', name) or name.startswith(('Liste ', 'Datei:')) or name in ALLGEMEIN:
+            if not name or re.fullmatch(r'[\d\s.,-]+', name) or name.startswith(('Liste ', 'Datei:')) or name in ALLGEMEIN or not erlaubt(name):
                 continue
             hier.add(q)
             liste.append((name, f, int(b['sl']['value']), q))
@@ -208,7 +212,7 @@ def main():
                 break
         n = len(liste)
         for i, (name, f, sl, q) in enumerate(liste):
-            stufe = next(k + 1 for k, g in enumerate(STUFEN) if (i + 1) / max(n, 1) <= g)
+            stufe = erkennbar(name, kat, next(k + 1 for k, g in enumerate(STUFEN) if (i + 1) / max(n, 1) <= g))
             gesehen.add(q)
             namen[name] += 1
             zeilen.append((name, kat, f, stufe, q))

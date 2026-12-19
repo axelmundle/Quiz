@@ -103,6 +103,7 @@ def top(berufe, zusatz, muster, limit):
     rows = query(f'''SELECT DISTINCT ?p ?title ?sl ?dde ?den WHERE {{
       {occ}
       ?p wdt:P31 wd:Q5 .
+      FILTER NOT EXISTS {{ ?p wdt:P106 wd:Q488111 }}
       {zusatz}
       ?p wdt:P18 ?img .
       ?p wikibase:sitelinks ?sl .
