@@ -2528,7 +2528,7 @@ async function wdHints(e){
 
 /* ---------- Spielansicht ---------- */
 var PG = null;
-const STEPS = {pixel: [6, 10, 16, 24, 34, 48, 70, 100, 150, 0], zoom: [9, 5.5, 3.4, 2.2, 1.45, 1]};
+const STEPS = {pixel: [6, 10, 16, 24, 34, 48, 70, 100, 150, 0], zoom: [9, 6.5, 4.8, 3.6, 2.7, 2.1, 1.7, 1.4, 1.2, 1]};
 function startPlay(nr, type, cfg, items){
   const g = GN_GAMES[nr];
   PG = {nr, type, cfg, items, i: 0, step: 0, rev: false, done: false, gain: getTeams().map(() => 0), g, t: null, tEnd: 0};
@@ -2536,7 +2536,7 @@ function startPlay(nr, type, cfg, items){
   $('#pCat').textContent = g.cat; $('#pTitle').textContent = g.name;
   show('play'); renderRound();
 }
-function pts(){ return PG.type === 'pixel' ? Math.max(1, 5 - Math.floor(PG.step * 5 / (maxStep() + 1))) : Math.max(1, 5 - PG.step); }
+function pts(){ return PG.type === 'pixel' || PG.type === 'zoom' ? Math.max(1, 5 - Math.floor(PG.step * 5 / (maxStep() + 1))) : Math.max(1, 5 - PG.step); }
 function maxStep(){ const it = PG.items[PG.i]; return PG.type === 'hints' ? it.hints.length - 1 : STEPS[PG.type] ? STEPS[PG.type].length - 1 : 0; }
 function renderScore(){
   const t = getTeams(), top = Math.max(...t.map(x => x.p));
@@ -4842,7 +4842,7 @@ document.addEventListener('click', e => {
   const v = parseNum(($('#mpEst') || {}).value), er = $('#mpEstHint');
   if (!isFinite(v)) { if (er) er.textContent = 'Bitte eine Zahl eingeben.'; return; }
   e.target.disabled = true; mpSend(v);
-  if (MP.pub && mestMates(MP.pub).length) MPR('tele/' + MP.pub.rk + '/' + uid).set({rk: MP.pub.rk, d: String(($('#mpEst') || {}).value || ''), f: v}).catch(() => {});
+  if (MP.pub && mestMates(MP.pub).length) mestDraftSet(MP.pub.rk, {rk: MP.pub.rk, d: String(($('#mpEst') || {}).value || '').slice(0, 30), f: v});
 });
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'mpEst') { const b = $('#mpEstSend'); if (b) b.click(); } });
 
@@ -4869,14 +4869,16 @@ function mestDraftTxt(u, rk){ const d = MEST.d[u]; return d && d.rk === rk && d.
 function mestWatch(rk, mates){
   const key = rk + '|' + mates.join(','); if (MEST.watch === key) return;
   if (MEST.off) MEST.off(); MEST.watch = key;
-  const refs = mates.map(u => { const r = MPR('tele/' + rk + '/' + u); r.on('value', s => { const old = MEST.d[u]; MEST.d[u] = s.val() || {}; const el = document.querySelector(`[data-mate="${u}"]`); if (el) el.textContent = mestDraftTxt(u, rk); if ((MEST.d[u].f != null) !== (old && old.f != null)) mpRender(); }); return r; });
+  const refs = mates.flatMap(u => ['tdraft', 'tele'].map(area => { const r = MPR(area + '/' + rk + '/' + u); r.on('value', s => { const v = s.val(); if (!v && area === 'tele' && MEST.d[u] && MEST.d[u].rk === rk) return; if (!v && area === 'tdraft') return; const old = MEST.d[u]; MEST.d[u] = v || {}; const el = document.querySelector(`[data-mate="${u}"]`); if (el) el.textContent = mestDraftTxt(u, rk); if ((MEST.d[u].f != null) !== (old && old.f != null)) mpRender(); }, () => {}); return r; }));
   MEST.off = () => refs.forEach(r => r.off());
 }
 var mestT = null;
+/* Zwischentipps im geschützten Bereich „tdraft“ (nur das eigene Team darf lesen); ohne neue Regeln Ausweich auf „tele“ */
+function mestDraftSet(rk, val){ MPR('tdraft/' + rk + '/' + uid).set(val).catch(() => MPR('tele/' + rk + '/' + uid).set(val).catch(() => {})); }
 document.addEventListener('input', e => {
   if (e.target.id !== 'mpEst' || !MP.pub || MP.pub.ty !== 'mest' || !mestMates(MP.pub).length) return;
   clearTimeout(mestT); const rk = MP.pub.rk, v = e.target.value;
-  mestT = setTimeout(() => MPR('tele/' + rk + '/' + uid).set({rk, d: String(v).slice(0, 30)}).catch(() => {}), 250);
+  mestT = setTimeout(() => mestDraftSet(rk, {rk, d: String(v).slice(0, 30)}), 250);
 });
 document.addEventListener('click', e => {
   const t = e.target.closest('[data-mteam]'), l = e.target.closest('[data-mleave]'), tk = e.target.closest('[data-mtake]');
@@ -4892,7 +4894,7 @@ const gvName = nr => (GN_GAMES[nr] || {}).name || nr;
 async function roomSwitch(nr){
   const type = ['est', 'year', 'pop'].includes(GN_READY[nr]) ? 'mest' : GN_READY[nr], cfg = JSON.parse(JSON.stringify(ls.get('gn-set-' + type, {}) || {}));
   if (type === 'qd') { const l = await qdPool(nr); if (l.length < 5) throw new Error('Für dieses Spiel sind die Fragen noch nicht da.'); }
-  await Promise.all(['ans', 'draw', 'tele', 'sec'].map(p => MPR(p).remove().catch(() => {})));
+  await Promise.all(['ans', 'draw', 'tele', 'tdraft', 'sec'].map(p => MPR(p).remove().catch(() => {})));
   codesDone = {}; drawOk = {};
   await MPR('priv').set({cfg, type, nr, done: {}, made: TS});
   await MPR('pub').set({g: nr, ty: type, ph: 'lobby', r: 0, rk: 'r0', open: false, sc: {}, t: TS});

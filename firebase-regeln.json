@@ -160,6 +160,16 @@
               ".write": "auth != null && auth.uid === $uid && root.child('gn').child($c).child('pub').child('rk').val() === $r"
             }
           }
+        },
+        "tdraft": {
+          ".write": "auth != null && root.child('gn').child($c).child('hosts').child(auth.uid).exists()",
+          "$r": {
+            "$uid": {
+              ".read": "auth != null && (auth.uid === $uid || root.child('gn').child($c).child('hosts').child(auth.uid).exists() || root.child('gn').child($c).child('players').child(auth.uid).child('tm').val() === $uid || root.child('gn').child($c).child('players').child($uid).child('tm').val() === auth.uid || (root.child('gn').child($c).child('players').child(auth.uid).child('tm').exists() && root.child('gn').child($c).child('players').child(auth.uid).child('tm').val() === root.child('gn').child($c).child('players').child($uid).child('tm').val()))",
+              ".write": "auth != null && auth.uid === $uid && root.child('gn').child($c).child('pub').child('rk').val() === $r",
+              ".validate": "newData.hasChildren(['rk', 'd']) && newData.child('d').isString() && newData.child('d').val().length <= 40"
+            }
+          }
         }
       }
     }

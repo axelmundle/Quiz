@@ -25,7 +25,9 @@ WIKIDATA = 'https://www.wikidata.org/w/api.php'
 WURZELN = ['Silhouettes', 'Animal silhouettes', 'Silhouettes of animals', 'Silhouettes of objects', 'Silhouettes of vehicles',
            'Silhouettes of aircraft', 'Silhouettes of ships', 'Silhouettes of buildings', 'Silhouettes of plants', 'Silhouettes of tools',
            'Silhouettes of musical instruments', 'Silhouettes of birds', 'Silhouettes of insects', 'Silhouettes of dinosaurs', 'Silhouettes of fish']
-NAME_SCHLECHT = {'Symbol', 'Logo', 'Diagramm', 'Piktogramm', 'Verkehrsschild', 'Pflanzen', 'Fahrzeug', 'Fischen', 'Blüte', 'Kuppel', 'Pyramide', 'Drache', 'Sunna'}
+NAME_SCHLECHT = {'Symbol', 'Logo', 'Diagramm', 'Piktogramm', 'Verkehrsschild', 'Pflanzen', 'Fahrzeug', 'Fischen', 'Blüte', 'Kuppel', 'Pyramide', 'Drache', 'Sunna',
+                 'Goldener Bär', 'Goldener Löwe', 'David di Donatello', 'Golden Globe Award', 'Oscar', 'Telegatto', 'Compasso d’Oro', 'Bambi', 'Grammy Award'}
+PREIS = re.compile(r'award|preis|trophäe|trophy|statuette|medaille', re.I)
 SCHLECHT = re.compile(r'comparison|scale|size|diagram|profiles|symbol|sign|road|highway|mutcd|ornament|logo|map|karte|flag|wappen|coat.of.arms|icon.set|sprite|collage|people|person|man\b|woman|girl|boy|human|face|portrait|kiss|couple|dance|silhouettes', re.I)
 SKIP_KAT = re.compile(r'people|persons|humans|men\b|women|children|faces|portraits|dancers|soldiers|sports|athletes|by artist|logos|maps|cities|skylines', re.I)
 MAX_DATEIEN = 25000
@@ -181,7 +183,7 @@ def main():
         if q not in info:
             continue
         name, sl = info[q]
-        if re.search(r'\d', name) or len(name) > 30 or name in NAME_SCHLECHT or name.lower() in ('silhouette', 'schattenriss', 'umriss') or sl < 15:
+        if re.search(r'\d', name) or len(name) > 30 or name in NAME_SCHLECHT or PREIS.search(name) or name.lower() in ('silhouette', 'schattenriss', 'umriss') or sl < 25:
             continue
         f = dateien[pid]
         alt = beste.get(q)

@@ -341,8 +341,6 @@ Rabengeier | https://images.phylopic.org/images/6bea3d43-f525-48c1-89b9-f5bafda1
 Gelbspötter | https://images.phylopic.org/images/84b09112-37e5-49ee-9ba0-ef0ebf69f436/raster/863x1024.png | Q27674 | 58
 Silberklaffschnabel | https://images.phylopic.org/images/1fe12042-ea28-488f-969a-d92b556201fa/raster/751x1536.png | Q602496 | 58
 Spatelraubmöwe | https://images.phylopic.org/images/b880ac4f-f2da-4c97-b334-1adb3c9b22cf/raster/1024x865.png | Q212767 | 58
-Goldener Bär | Goldener Bär gold silhouette.svg | Q154590 | 58
-Goldener Löwe | Leone d'Oro gold silhouette.svg | Q209459 | 58
 Asiatische Tigermücke | https://images.phylopic.org/images/37fd37ec-5ac1-4429-bee9-ce66a3a2eca4/raster/762x693.png | Q477918 | 57
 Gelbfiebermücke | https://images.phylopic.org/images/48207547-694e-4696-90d9-b61b2084abcc/raster/1024x446.png | Q1148004 | 57
 Roter Apollo | https://images.phylopic.org/images/18e306c8-0035-470e-aee4-460586309b46/raster/1024x541.png | Q41633 | 57
@@ -672,7 +670,6 @@ Australienaar | https://images.phylopic.org/images/0ce6c621-963f-4eba-a419-a1df0
 Goldzeisig | https://images.phylopic.org/images/69d312c7-bbc8-4fd2-b557-6967dece2b9e/raster/1023x1024.png | Q27075861 | 40
 Zedernseidenschwanz | https://images.phylopic.org/images/35787884-905e-4d24-9111-f9b93fe47834/raster/1024x559.png | Q184314 | 40
 Inkaseeschwalbe | https://images.phylopic.org/images/cf45978c-122b-47e3-a8ed-eed4e148f109/raster/1024x597.png | Q839862 | 40
-David di Donatello | David di Donatello gold silhouette.svg | Q31579 | 40
 Kleines Wiesenvögelchen | https://images.phylopic.org/images/4f0f770a-cadd-4358-a027-3657e2ab1346/raster/582x520.png | Q855094 | 39
 Deutsche Wespe | https://images.phylopic.org/images/4f616714-d7c9-41fa-963e-bac8c1932623/raster/1024x605.png | Q1130274 | 39
 Lampris guttatus | https://images.phylopic.org/images/635a27ce-13f5-417a-8aa9-ca177a22ab76/raster/1024x631.png | Q2021864 | 39
@@ -839,6 +836,3 @@ Bäckerbock | https://images.phylopic.org/images/36c3098b-6137-4d60-ac50-5ba362f
 Torf-Mosaikjungfer | https://images.phylopic.org/images/9b2ec25e-1b65-49d9-9f25-bf5cf6dedb52/raster/1024x819.png | Q732875 | 29
 Hermannsdenkmal | HermannSilhouette.svg | Q664245 | 28
 Schwarzrückenschwalm | Aegotheles Silhouette.svg | Q223290 | 28
-Euhelopus | Euhelopus Silhouette.svg | Q132547 | 23
-Neuquensaurus | Neuquensaurus Silhouette.svg | Q284931 | 17
-Silesaurus | Silesaurus Silhouette.svg | Q20672342 | 15
