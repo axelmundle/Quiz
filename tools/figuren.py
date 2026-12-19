@@ -125,6 +125,8 @@ def main():
     pro = defaultdict(list)
     for q, f in sorted(figs.items(), key=lambda kv: -kv[1]['sl']):
         text = ' | '.join(f['typ'])
+        if re.search(r'deity|\bgod\b|goddess|mytholog|religio|biblical|legendary|legend\b|saint|demon|angel|cryptid|personification|folklore|hindu|buddh', text):
+            continue  # Götter, Sagengestalten, religiöse Figuren gehören nicht ins Figurenquiz
         for name, rx, limit in ARTEN:
             if re.search(rx, text) and len(pro[name]) < limit:
                 pro[name].append(q)
