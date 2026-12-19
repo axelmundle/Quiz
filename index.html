@@ -2574,20 +2574,38 @@ async function wdHints(e){
     return H.length >= 3 ? H.slice(0, 7) : null;
   }
   const occ = (C.P106 || []).map(s => s.mainsnak.datavalue && s.mainsnak.datavalue.value.id), politician = occ.includes('Q82955');
-  const works = (await wdWorks(ent.id)).filter(w => useful(w.t));
-  const by = yr('P569'), dy = yr('P570');
+  const pre = (await loadHinw())[title] || (await loadHinw())[e.name] || null;
+  let works = [];
+  if (pre) works = pre.filter(x => !['sport', 'verein', 'band'].includes(x.k) && useful(x.t));
+  else works = (await wdWorks(ent.id)).filter(w => useful(w.t));
+  const of = k => (pre || []).filter(x => x.k === k && useful(x.t)).map(x => mask(x.t));
+  const by = yr('P569'), dy = yr('P570'), occTxt = names(want.occ).join(', ');
   if (by != null) H.push(['Person', (sx ? (sx === 'männlich' ? 'Mann' : 'Frau') + ', ' : '') + (by < 1900 ? `geboren im ${Math.floor((by - 1) / 100) + 1}. Jahrhundert` : `geboren in den ${Math.floor(by / 10) * 10}er-Jahren`) + (dy ? ' · bereits verstorben' : '')]);
   if (names(want.nat).length) H.push(['Staatsangehörigkeit', names(want.nat).join(', ')]);
-  if (names(want.occ).length) H.push(['Beruf', names(want.occ).join(', ')]);
-  if (names(want.team).length) H.push(['Vereine', mask(names(want.team).join(', '))]);
+  if (occTxt) H.push(['Beruf', occTxt]);
+  const sport = of('sport'), band = of('band'), verein = of('verein').length ? of('verein') : names(want.team).map(mask);
+  if (sport.length) H.push(['Sportart', sport[0]]);
+  if (band.length) H.push(['Band / Gruppe', band[0]]);
+  if (verein.length) H.push(['Vereine', verein.slice(0, 3).join(', ')]);
   else if (politician && names(want.pos).length) H.push(['Ämter', mask(names(want.pos).join(', ')) + (names(want.party).length ? ' · Partei: ' + mask(names(want.party)[0]) : '')]);
-  else if (politician && names(want.party).length) H.push(['Partei', mask(names(want.party)[0])]);
-  else if (!works.length && names(want.aw).length) H.push(['Auszeichnungen', mask(names(want.aw).join(', '))]);
-  if (works.length > 1) { const k = works[0].k, more = works.slice(1, 4); H.push([WORK_LBL[more[0].k] || 'Bekannt für', mask(more.map(w => w.t).join(', '))]); }
-  if (d && useful(d)) H.push(['Beschreibung', mask(d)]);
-  if (works.length) H.push([(WORK_LBL[works[0].k] || 'Bekannt für') + ' (am bekanntesten)', mask(works[0].t)]);
-  else if (names(want.born).length && by != null) H.push(['Geboren in', mask(names(want.born)[0])]);
+  const W = {musik: 'Bekannte Songs & Alben', film: 'Spielte mit in', buch: 'Schrieb', regie: 'Führte Regie bei', komp: 'Komponierte', sendung: 'Moderiert(e)', stimme: 'Sprechrolle in', werk: 'Bekannt für'};
+  if (works.length > 1) { const more = works.slice(1, 4); H.push([W[more[0].k] || 'Bekannt für', more.map(w => mask(w.t)).join(', ')]); }
+  // Beschreibung nur, wenn sie mehr sagt als der Beruf (und noch Hinweise fehlen)
+  const occWords = new Set(occTxt.toLowerCase().split(/[\s,/-]+/).filter(w => w.length > 3));
+  const descNew = d && useful(d) ? mask(d).toLowerCase().split(/[\s,/-]+/).filter(w => w.length > 3 && !occWords.has(w) && ![...occWords].some(o => w.startsWith(o.slice(0, 6)))) : [];
+  if (d && descNew.length >= 2 && H.length < 6) H.push(['Beschreibung', mask(d)]);
+  if (works.length) H.push([(W[works[0].k] || 'Bekannt für') + ' (am bekanntesten)', mask(works[0].t)]);
+  else if (verein.length > 1 && sport.length) H.push(['Bekanntester Verein', verein[0]]);
   return H.slice(0, 7);
+}
+var HINW = null;
+async function loadHinw(){
+  if (HINW) return HINW; HINW = {};
+  try { const r = await fetch('hinweise.txt', {cache: 'force-cache'}); if (r.ok) for (const raw of (await r.text()).split(/\r?\n/)) {
+    if (!raw || raw.startsWith('#')) continue; const k = raw.indexOf(' | '); if (k < 0) continue;
+    HINW[raw.slice(0, k)] = raw.slice(k + 3).split('; ').map(x => { const c = x.indexOf(':'); return {k: x.slice(0, c), t: x.slice(c + 1)}; }).filter(x => x.k && x.t);
+  } } catch (e) {}
+  return HINW;
 }
 
 /* ---------- Spielansicht ---------- */
