@@ -56,7 +56,7 @@ def main():
       { SELECT ?x ?links WHERE { hint:Query hint:optimizer "None" .
         VALUES ?t { wd:Q12518 wd:Q16560 wd:Q23413 wd:Q2977 wd:Q4989906 wd:Q11303 wd:Q12280 wd:Q44539 wd:Q570116 wd:Q839954 wd:Q1081138 }
         ?x wdt:P31 ?t . ?x wikibase:sitelinks ?links . FILTER(?links >= 50) } ORDER BY DESC(?links) LIMIT 600 }
-      ?x wdt:P18 ?f . ?x wdt:P17 ?c .
+      ?x wdt:P18 ?f . ?x wdt:P17 ?c . FILTER NOT EXISTS { ?c wdt:P576 ?aufgeloest }
       ?x rdfs:label ?lab . FILTER(LANG(?lab) = "de")
       ?c rdfs:label ?cl . FILTER(LANG(?cl) = "de") }'''):
         x = b['x']['value'].rsplit('/', 1)[-1]
