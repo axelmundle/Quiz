@@ -518,7 +518,7 @@ body.playing{background:#0d1017}
 }
 
 @media (max-width:760px){
-  #host .tabs,#host .card.mode,#host .card:has(#strip),#host #bShuffle,#host #bPrev,#host label.chk:has(#hSharpMe){display:none!important}
+  #host .tabs,#host #paneImgs,#host .card.mode,#host .card:has(#strip),#host #bShuffle,#host #bPrev,#host label.chk:has(#hSharpMe){display:none!important}
   #host.started #paneGame>.card:has(#qr){display:none}
   #host #qr{max-width:150px}
   #host .hgrid{display:flex;flex-direction:column;gap:10px}
@@ -1529,7 +1529,7 @@ async function restSummary(lang, title){
   } catch (e) { return null; }
 }
 async function resolveWiki(entries, force){
-  const cache = ls.get('wbi-wiki4', {});
+  const cache = ls.get('wbi-wiki5', {});
   if (force) for (const k of Object.keys(cache)) if (!cache[k]) delete cache[k];
   const open = entries.filter(e => !e.src);
   for (let pass = 0; pass < 6; pass++) {
@@ -1552,10 +1552,12 @@ async function resolveWiki(entries, force){
           const q = await wikiQuery(lang, {redirects: '1', prop: 'pageimages', piprop: 'thumbnail', pithumbsize: '960', pilimit: '50', titles: batch.join('|')});
           const fwd = {}, img = {};
           for (const n of q.normalized) fwd[n.from] = n.to;
-          for (const n of q.redirects) fwd[n.from] = n.to;
+          const sammel = new Set();
+          for (const n of q.redirects) { fwd[n.from] = n.to; if (n.tofragment || /^(Liste|Figuren|Personen|Charaktere|Figur)\b/.test(n.to)) sammel.add(n.from); }
           for (const p of Object.values(q.pages)) img[p.title] = wm(p.thumbnail && p.thumbnail.source);
           for (const t of batch) {
             let tt = t; for (let k = 0; k < 3 && fwd[tt]; k++) tt = fwd[tt];
+            if (sammel.has(t) || sammel.has(fwd[t] || '')) { cache[lang + ':' + t] = ''; for (const e of groups[lang].get(t)) e.noimg = true; continue; }
             const s = WIKI_RE.test(img[tt] || '') && !LOGO_RE.test(decodeURIComponent(img[tt].split('/').pop())) ? img[tt] : '';
             cache[lang + ':' + t] = s ? {s, t: tt} : '';
             if (s) for (const e of groups[lang].get(t)) if (!e.src) { e.src = s; e.page = [lang, tt]; }
@@ -1565,7 +1567,7 @@ async function resolveWiki(entries, force){
     }
   }
   /* Rückfall: Einzelabfrage pro Person (findet Bilder, die die Sammelabfrage auslässt) */
-  const rest = open.filter(e => !e.src);
+  const rest = open.filter(e => !e.src && !e.noimg);
   for (let i = 0; i < rest.length; i += 6) {
     $('#libStatus').textContent = `Suche fehlende Bilder einzeln … (${Math.min(i + 6, rest.length)}/${rest.length})`;
     await Promise.all(rest.slice(i, i + 6).map(async e => {
@@ -1580,11 +1582,11 @@ async function resolveWiki(entries, force){
     $('#libStatus').textContent = `Suche Fotos in Artikeln … (${Math.min(i + 4, rest2.length)}/${rest2.length})`;
     await Promise.all(rest2.slice(i, i + 4).map(async e => { const a = await fetchAlts(e); const s = a.find(x => !LOGO_RE.test(decodeURIComponent(x.split('/').pop()))); if (s) e.src = s; }));
   }
-  ls.set('wbi-wiki4', cache);
+  ls.set('wbi-wiki5', cache);
 }
 async function loadLib(force){
   const st = $('#libStatus');
-  if (!force) { const c = ls.get('wbi-lib13', null); if (c && Date.now() - c.t < 10 * 60e3 && Array.isArray(c.list)) { LIB = c.list; renderLib(); return; } }
+  if (!force) { const c = ls.get('wbi-lib14', null); if (c && Date.now() - c.t < 10 * 60e3 && Array.isArray(c.list)) { LIB = c.list; renderLib(); return; } }
   if (libLoading) return; libLoading = true; st.textContent = 'Lade Bibliothek …';
   try {
     const [list, paths] = await Promise.all([fetchList(), fetchTree().catch(e => { st.textContent = e.message; return []; })]);
@@ -1608,7 +1610,7 @@ async function loadLib(force){
     forceWiki = !!force;
     try { const ps = await db.ref('libpicks').once('value'); const pk = vals(ps.val()); for (const e of LIB) { const s = pk[e.key.replace(/[.#$\[\]\/]/g, '_')]; if (typeof s === 'string' && (WIKI_RE.test(s) || OWN_RE.test(s))) e.src = s; } } catch (err) {}
     LIB.sort((a, b) => a.name.localeCompare(b.name, 'de'));
-    ls.set('wbi-lib13', {t: Date.now(), list: LIB});
+    ls.set('wbi-lib14', {t: Date.now(), list: LIB});
     renderLib();
   } catch (e) { st.textContent = 'Bibliothek konnte nicht geladen werden: ' + e.message; }
   libLoading = false;
@@ -1740,7 +1742,7 @@ function setPick(e, s){
   e.src = s;
   if (db) db.ref('libpicks/' + pickKey(e.key)).set(s).catch(() => {});
   if (OWN_RE.test(s)) loadOwn(s.slice(4));
-  ls.set('wbi-lib13', {t: Date.now(), list: LIB});
+  ls.set('wbi-lib14', {t: Date.now(), list: LIB});
   const id = Q.order.find(i => normA(Q.ans[i]) === e.key);
   if (id) {
     const nid = 'L' + rid(9), ix = Q.order.indexOf(id);
@@ -5065,9 +5067,11 @@ async function wbiFromSetup(){
     if (role !== 'host') throw new Error($('#createErr').textContent || 'Das Quiz konnte nicht angelegt werden.');
     $('#modeIn').value = mode; $('#modeIn').dispatchEvent(new Event('change', {bubbles: true}));
     $('#timerIn').value = time; $('#timerIn').dispatchEvent(new Event('change', {bubbles: true})); $('#timerIn').dispatchEvent(new Event('input', {bubbles: true}));
-    $('#tImgs') && $('#tImgs').click(); renderLib();
-    await addResolved(shuffleArr(libPool().filter(e => !(e.tried && !e.src))), rounds);
-    $('#tGame') && $('#tGame').click(); note.textContent = '';
+    $('#tGame') && $('#tGame').click();
+    $('#libSearch').value = ''; try { clubFilter = null; } catch (x) {}
+    const prog = setInterval(() => { const t = ($('#libNote') || {}).textContent || ''; if ($('#hPhT')) $('#hPhT').textContent = 'Bilder werden ausgesucht …'; if ($('#hPhSub')) $('#hPhSub').textContent = t; }, 300);
+    try { await addResolved(shuffleArr(libPool().filter(e => !(e.tried && !e.src) && !e.noimg)), rounds); } finally { clearInterval(prog); }
+    $('#tGame') && $('#tGame').click(); try { renderHost(); } catch (x) {} note.textContent = '';
   } catch (e) { show('gsetup'); note.textContent = 'Das hat nicht geklappt: ' + (e.message || e); }
   btn.disabled = false;
 }

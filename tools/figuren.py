@@ -77,6 +77,7 @@ def main():
       ?c wdt:P31/wdt:P279* wd:Q95074 .
       ?c wikibase:sitelinks ?sl . FILTER(?sl >= 4)
       ?a schema:about ?c . ?a schema:isPartOf <https://de.wikipedia.org/> . ?a schema:name ?title .
+      FILTER NOT EXISTS { ?a wikibase:badge ?bd . VALUES ?bd { wd:Q70893996 wd:Q70894304 } }  # nur eigene Artikel, keine Weiterleitung auf Sammelseiten
     } ORDER BY DESC(?sl) LIMIT 12000''')
     figs = {}
     for b in rows:
