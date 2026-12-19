@@ -2528,7 +2528,7 @@ async function wdHints(e){
 
 /* ---------- Spielansicht ---------- */
 var PG = null;
-const STEPS = {pixel: [6, 10, 16, 28, 48, 0], zoom: [9, 5.5, 3.4, 2.2, 1.45, 1]};
+const STEPS = {pixel: [6, 10, 16, 24, 34, 48, 70, 100, 150, 0], zoom: [9, 5.5, 3.4, 2.2, 1.45, 1]};
 function startPlay(nr, type, cfg, items){
   const g = GN_GAMES[nr];
   PG = {nr, type, cfg, items, i: 0, step: 0, rev: false, done: false, gain: getTeams().map(() => 0), g, t: null, tEnd: 0};
@@ -2536,7 +2536,7 @@ function startPlay(nr, type, cfg, items){
   $('#pCat').textContent = g.cat; $('#pTitle').textContent = g.name;
   show('play'); renderRound();
 }
-function pts(){ return Math.max(1, 5 - PG.step); }
+function pts(){ return PG.type === 'pixel' ? Math.max(1, 5 - Math.floor(PG.step * 5 / (maxStep() + 1))) : Math.max(1, 5 - PG.step); }
 function maxStep(){ const it = PG.items[PG.i]; return PG.type === 'hints' ? it.hints.length - 1 : STEPS[PG.type] ? STEPS[PG.type].length - 1 : 0; }
 function renderScore(){
   const t = getTeams(), top = Math.max(...t.map(x => x.p));
