@@ -20,15 +20,14 @@ Elster | https://images.phylopic.org/images/1f3bf322-4ca3-402f-80c9-0260843de5e4
 Wiedehopf | https://images.phylopic.org/images/b217ad1b-0669-4666-80da-9ddc3c3506e2/raster/1036x1536.png | Q25247 | 133
 Wasserbüffel | https://images.phylopic.org/images/d36c5902-5124-41e5-a880-15b0b1d1070d/raster/1099x596.png | Q42710 | 132
 Amsel | https://images.phylopic.org/images/ec11f62e-ed3e-49bb-bcff-4e47b281d378/raster/1024x724.png | Q25234 | 129
-Puma | https://images.phylopic.org/images/3f8eff77-2868-4121-8d7d-a55ebdd49e04/raster/178x77.png | Q35255 | 125
-Europäischer Dachs | https://images.phylopic.org/images/0c32ffbe-26ee-495a-9ec5-adb14ff1444b/raster/1024x601.png | Q27066 | 124
 Wachtel | https://images.phylopic.org/images/e0a19491-63a1-4f09-9eea-7a755d8d2f83/raster/893x1024.png | Q28358 | 124
+Europäischer Dachs | https://images.phylopic.org/images/0c32ffbe-26ee-495a-9ec5-adb14ff1444b/raster/1024x601.png | Q27066 | 124
 Maus | Silhouette-mouse-sitting.svg | Q39275 | 124
 Mauswiesel | https://images.phylopic.org/images/20b6096e-2d6d-43c4-acda-fd74f0f91d48/raster/1024x595.png | Q25311 | 123
 Neandertaler | https://images.phylopic.org/images/1e3a5ba7-aeef-458e-9f08-cb10d3c896b8/raster/468x1536.png | Q40171 | 122
 Fischotter | https://images.phylopic.org/images/3cdae098-058b-4ce2-8f46-ad3101b624db/raster/1024x857.png | Q29995 | 122
-Ren | https://images.phylopic.org/images/e6e864fd-8e3d-435f-9db3-dc6869c589f1/raster/1024x1024.png | Q39624 | 121
 Hausmaus | https://images.phylopic.org/images/6b2b98f6-f879-445f-9ac2-2c2563157025/raster/1024x542.png | Q83310 | 121
+Ren | https://images.phylopic.org/images/e6e864fd-8e3d-435f-9db3-dc6869c589f1/raster/1024x1024.png | Q39624 | 121
 Schnabeltier | https://images.phylopic.org/images/61932f57-1fd2-49d9-bb86-042d6005581a/raster/1024x485.png | Q15343 | 119
 Walross | https://images.phylopic.org/images/16cfde1b-d577-4de8-82b9-62b760aacba5/raster/1024x877.png | Q40994 | 118
 Felsentaube | https://images.phylopic.org/images/93124ce1-73c9-4278-bfd4-a29886bc7ca7/raster/1024x992.png | Q42326 | 117
@@ -37,25 +36,25 @@ Westlicher Kleiner Panda | https://images.phylopic.org/images/02990f6d-82d3-45a9
 Rauchschwalbe | https://images.phylopic.org/images/cf38be70-f0a8-4a47-b387-e797ec16c7c1/raster/541x534.png | Q25429 | 112
 Waschbär | https://images.phylopic.org/images/52193065-f85e-4e4d-a677-11d08aed8c2e/raster/1024x790.png | Q121439 | 111
 Eurasisches Eichhörnchen | https://images.phylopic.org/images/23c700c9-e695-404a-8d0c-146e1fc4bada/raster/1024x851.png | Q4388 | 111
+Goldfisch | https://images.phylopic.org/images/ace2b280-abe8-4dce-96db-be4e393f836d/raster/1024x396.png | Q123141 | 110
 Karakal | https://images.phylopic.org/images/0495f1b4-f9a0-4ba7-ae8f-bd89aa104c42/raster/1024x876.png | Q30847 | 110
 Hermelin | https://images.phylopic.org/images/001f56ab-8383-4dfb-9673-67872280449e/raster/1024x455.png | Q25345 | 110
 Rothirsch | https://images.phylopic.org/images/72f2f997-e474-4caf-bbd5-72fc8dbcc40d/raster/866x1024.png | Q79794 | 110
 Steinadler | https://images.phylopic.org/images/b2b60a18-fd7d-49b2-a15d-54a62cdcac6b/raster/689x1536.png | Q41181 | 110
-Goldfisch | https://images.phylopic.org/images/ace2b280-abe8-4dce-96db-be4e393f836d/raster/1024x396.png | Q123141 | 110
+Kojote | https://images.phylopic.org/images/da5faa63-085f-4523-a542-e71cb386c999/raster/1024x611.png | Q44299 | 109
 Kormoran | https://images.phylopic.org/images/21a3420c-8d7a-4bd2-8ff7-b89fe7f5add5/raster/897x1024.png | Q25440 | 109
 Dohle | https://images.phylopic.org/images/04896387-a505-4330-b76a-aee36dfc9457/raster/1024x961.png | Q25345384 | 109
-Kojote | https://images.phylopic.org/images/da5faa63-085f-4523-a542-e71cb386c999/raster/1024x611.png | Q44299 | 109
-Sperber | https://images.phylopic.org/images/92589388-08e3-422f-b452-aa7454411a9c/raster/519x519.png | Q25380 | 108
 Reh | https://images.phylopic.org/images/b36a215a-adb3-445d-b364-1e63dddd6950/raster/1024x985.png | Q122069 | 108
 Erdferkel | https://images.phylopic.org/images/cfee2dca-3767-46b8-8d03-bd8f46e79e9e/raster/573x400.png | Q46212 | 108
+Sperber | https://images.phylopic.org/images/92589388-08e3-422f-b452-aa7454411a9c/raster/519x519.png | Q25380 | 108
 Graugans | https://images.phylopic.org/images/81083a2f-0c73-4d5b-92ff-f1e79dfd2c3e/raster/921x1024.png | Q25882 | 107
+Fischadler | https://images.phylopic.org/images/8353477c-dc5d-44b6-ab3c-9d0cdf4d64f7/raster/998x1536.png | Q25332 | 107
 Seidenspinner | https://images.phylopic.org/images/38601f77-7e38-4261-8fab-8379c9b2924c/raster/1024x681.png | Q134747 | 107
 Weißer Hai | https://images.phylopic.org/images/545d45f0-0dd1-4cfd-aad6-2b835223ea0d/raster/1024x437.png | Q129026 | 107
-Fischadler | https://images.phylopic.org/images/8353477c-dc5d-44b6-ab3c-9d0cdf4d64f7/raster/998x1536.png | Q25332 | 107
+Vielfraß | https://images.phylopic.org/images/1f9bbb79-f060-47c1-9954-ea78812d3b91/raster/1024x518.png | Q14334 | 106
 Stieglitz | https://images.phylopic.org/images/4a4885cb-2ab5-432d-bed7-db7dc0445018/raster/1024x823.png | Q25418 | 106
 Blässhuhn | https://images.phylopic.org/images/5aaa4378-de29-4a20-bdaa-41a8b9b7ad54/raster/1024x512.png | Q25376 | 106
 Westliche Honigbiene | https://images.phylopic.org/images/956cf95f-9cbd-459b-a457-c80ba19877a4/raster/1024x788.png | Q30034 | 106
-Vielfraß | https://images.phylopic.org/images/1f9bbb79-f060-47c1-9954-ea78812d3b91/raster/1024x518.png | Q14334 | 106
 Wildkatze | https://images.phylopic.org/images/1edbe9ff-c453-47f3-9174-2e1f9c5983de/raster/1024x610.png | Q43576 | 105
 Capybara | https://images.phylopic.org/images/097336ef-db5f-4edc-a2e4-2c29a10aa512/raster/1024x635.png | Q131538 | 105
 Polarfuchs | https://images.phylopic.org/images/8db421ba-4b42-4bd8-b948-5214ce122f57/raster/1024x923.png | Q82738 | 105
@@ -64,33 +63,33 @@ Saatkrähe | https://images.phylopic.org/images/fd28a064-7ccc-41b6-8e51-8a29ff63
 Schleiereule | https://images.phylopic.org/images/088bc660-44e4-4717-b5fc-13ee15ade62b/raster/871x1024.png | Q25317 | 104
 Schwarzmilan | https://images.phylopic.org/images/63f337b6-8a58-4939-ba8b-f1bd3b8c1037/raster/898x1536.png | Q80362 | 103
 Komodowaran | https://images.phylopic.org/images/ce6a78bc-3ef1-4d60-ab40-113eb84c7802/raster/1024x561.png | Q4504 | 103
-Eisvogel | https://images.phylopic.org/images/632580ed-9bf0-4e01-b3b6-3cf31fcf417e/raster/935x1024.png | Q79915 | 102
-Karpfen | https://images.phylopic.org/images/25a76141-cca2-4b56-bd9f-9f5fdcd8efa1/raster/1024x567.png | Q81110 | 102
 Serval | https://images.phylopic.org/images/01895510-7c27-489d-b441-6f72b1f562d2/raster/1024x942.png | Q42699 | 102
 Dromedar | https://images.phylopic.org/images/e52676dd-272c-4b14-8c99-ea5dc98942e5/raster/1024x806.png | Q71516 | 102
+Eisvogel | https://images.phylopic.org/images/632580ed-9bf0-4e01-b3b6-3cf31fcf417e/raster/935x1024.png | Q79915 | 102
 Feldsperling | https://images.phylopic.org/images/1f13537d-6c37-4179-a127-710218b97072/raster/1024x717.png | Q25968 | 102
+Karpfen | https://images.phylopic.org/images/25a76141-cca2-4b56-bd9f-9f5fdcd8efa1/raster/1024x567.png | Q81110 | 102
 Goldschakal | https://images.phylopic.org/images/87689696-abc1-4420-89ac-f7f04e310378/raster/1013x843.png | Q128098 | 101
-Homo erectus | https://images.phylopic.org/images/b050a2f6-ba81-41e0-87df-e11218145af9/raster/750x1536.png | Q101362 | 101
 Gimpel | https://images.phylopic.org/images/45438f27-d4d3-4fb4-bc7c-a4a9375a8547/raster/1024x704.png | Q25382 | 101
 Mäusebussard | https://images.phylopic.org/images/ffc0b03a-9606-4d5a-9b2e-4eda2d63c85b/raster/1024x980.png | Q25385 | 101
+Homo erectus | https://images.phylopic.org/images/b050a2f6-ba81-41e0-87df-e11218145af9/raster/750x1536.png | Q101362 | 101
 Wildkaninchen | https://images.phylopic.org/images/1e15411c-5394-4a9d-a209-76c8ac0c331d/raster/1024x1009.png | Q25851 | 100
 Teichralle | https://images.phylopic.org/images/c3551df6-2dfc-4b84-b8b3-aa59fbb272bd/raster/1024x361.png | Q18847 | 100
 Bonobo | https://images.phylopic.org/images/f06b4dd0-094e-4f37-9105-25fdb4eb1b02/raster/1024x639.png | Q19537 | 99
-Amerikanischer Schwarzbär | https://images.phylopic.org/images/5a5dafa2-6388-43b8-a15a-4fd21cd17594/raster/1024x653.png | Q122783 | 99
 Okapi | https://images.phylopic.org/images/44eea793-5a86-4801-ac56-0962e62491d8/raster/1024x684.png | Q82037 | 99
 Trampeltier | https://images.phylopic.org/images/799065e8-f7a7-4581-8af5-7fe70165fa8a/raster/981x1024.png | Q132922 | 99
 Blaumeise | https://images.phylopic.org/images/069c4833-e1ac-48e7-90d5-f7bd11000588/raster/1024x804.png | Q25404 | 99
 Fasan | https://images.phylopic.org/images/8b720ff5-8e5a-4640-babc-cc30d6495a84/raster/1024x554.png | Q25432 | 99
+Amerikanischer Schwarzbär | https://images.phylopic.org/images/5a5dafa2-6388-43b8-a15a-4fd21cd17594/raster/1024x653.png | Q122783 | 99
 Höckerschwan | https://images.phylopic.org/images/05cd7d8c-6b2c-4b97-b7b8-053559019eeb/raster/169x121.png | Q25402 | 98
 Haubentaucher | https://images.phylopic.org/images/deba1d91-daa8-40a6-8d48-7a9f295bc662/raster/1023x1024.png | Q25422 | 98
 Auerhuhn | https://images.phylopic.org/images/462ef30f-88d1-4d0b-a75a-f6f5485056df/raster/1024x839.png | Q129059 | 98
-Stubenfliege | https://images.phylopic.org/images/9eb63a96-ec96-4d51-8c2f-ec330d0b51b2/raster/1024x537.png | Q166111 | 97
-Amerikanischer Bison | https://images.phylopic.org/images/d44d834e-1c32-4a08-a5d5-f30139de4450/raster/1024x610.png | Q82728 | 97
 Baummarder | https://images.phylopic.org/images/8685ed13-b001-423b-8896-e88f1c9da335/raster/1024x545.png | Q26046 | 97
 Steinkauz | https://images.phylopic.org/images/4e35207e-a75a-4518-8eca-1d574eebfbb4/raster/754x1024.png | Q129958 | 97
+Stubenfliege | https://images.phylopic.org/images/9eb63a96-ec96-4d51-8c2f-ec330d0b51b2/raster/1024x537.png | Q166111 | 97
+Amerikanischer Bison | https://images.phylopic.org/images/d44d834e-1c32-4a08-a5d5-f30139de4450/raster/1024x610.png | Q82728 | 97
 Bartgeier | Gypaetus Silhouette.svg | Q126167 | 97
-Hecht | https://images.phylopic.org/images/e11a3135-cfe1-4f8a-8e1e-1824fef0e833/raster/1024x289.png | Q165278 | 96
 Beutelwolf | https://images.phylopic.org/images/55e1c3e9-940c-486a-90d7-4b8e5663d248/raster/1024x457.png | Q123102 | 96
+Hecht | https://images.phylopic.org/images/e11a3135-cfe1-4f8a-8e1e-1824fef0e833/raster/1024x289.png | Q165278 | 96
 Wisent | https://images.phylopic.org/images/3d1dc9ef-d190-4b54-86f5-4ad6f2c4b3a7/raster/1024x649.png | Q81091 | 95
 Schwarzfersenantilope | https://images.phylopic.org/images/e07d1491-1d85-4c47-9f7d-075ea57bf0c5/raster/1024x719.png | Q132576 | 94
 Schmutzgeier | Neophron Silhouette.svg | Q33504 | 94
@@ -100,153 +99,152 @@ Ringeltaube | https://images.phylopic.org/images/9509aeb5-dbae-4902-9c56-6fdd01b
 Rostgans | Tadorna Silhouette.svg | Q170723 | 93
 Erdmännchen | https://images.phylopic.org/images/71cc5f62-d26d-4ea9-8637-c8ac39ea1533/raster/1024x1018.png | Q134015 | 92
 Kragenbär | https://images.phylopic.org/images/51f6ff66-3344-4373-b6b0-e8beeb7fee33/raster/1024x585.png | Q124410 | 92
-Afrikanischer Wildhund | https://images.phylopic.org/images/c974b08c-1189-48db-afc6-edf54356abb4/raster/275x271.png | Q173651 | 92
 Honigdachs | https://images.phylopic.org/images/71409c76-60f0-4a92-a3eb-9a739f01bc09/raster/1024x570.png | Q173128 | 92
 Schnatterente | https://images.phylopic.org/images/53717b91-e221-436d-866b-d3b7595a0078/raster/878x1302.png | Q28106966 | 92
 Mauersegler | https://images.phylopic.org/images/3e6b9118-7aff-4b64-8c95-38b2ee49d922/raster/1024x872.png | Q25377 | 92
 Nachtreiher | https://images.phylopic.org/images/05e6dc79-14df-422d-b47a-89e170ef7575/raster/749x1024.png | Q126216 | 92
+Afrikanischer Wildhund | https://images.phylopic.org/images/c974b08c-1189-48db-afc6-edf54356abb4/raster/275x271.png | Q173651 | 92
 Bienenfresser | https://images.phylopic.org/images/37df7041-de35-461d-bf1a-aec5b6f6ba8b/raster/806x1024.png | Q170718 | 91
 Feldhase | https://images.phylopic.org/images/630a20e2-2d73-49ec-8cff-80f212b638c6/raster/970x1536.png | Q26838 | 90
 Manul | https://images.phylopic.org/images/7fd7d388-f245-4d2d-a9ab-e8abc50c55d9/raster/1024x607.png | Q166794 | 90
-Afrikanischer Elefant | https://images.phylopic.org/images/62398ac0-f0c3-48f8-8455-53512a05fbc4/raster/1024x660.png | Q36557 | 90
 Kreuzotter | https://images.phylopic.org/images/a1cd1814-e0b4-409c-af18-8cb2f841569c/raster/1024x803.png | Q192056 | 90
 Gänsegeier | https://images.phylopic.org/images/8744819e-6cbb-4acb-9de3-926b7b4afe80/raster/1024x674.png | Q177856 | 90
 Türkentaube | https://images.phylopic.org/images/ca42294f-afc5-40a0-b14b-fd81c5b5557d/raster/1024x707.png | Q54696 | 90
-Bettwanze | https://images.phylopic.org/images/00e9ea09-0cbe-4938-8f61-436316d8203f/raster/1024x942.png | Q940337 | 89
+Afrikanischer Elefant | https://images.phylopic.org/images/62398ac0-f0c3-48f8-8455-53512a05fbc4/raster/1024x660.png | Q36557 | 90
 Baumfalke | https://images.phylopic.org/images/25cbb3aa-3f66-4ab1-912e-e42f4a2e4af2/raster/1024x473.png | Q25876 | 89
 Rosapelikan | https://images.phylopic.org/images/37373c17-86fb-40e1-99bb-52e0338b7e88/raster/947x1024.png | Q199427 | 89
 Wellensittich | https://images.phylopic.org/images/93400ea7-5b4c-4d5f-92ae-2345f228df08/raster/686x1536.png | Q121221 | 89
 Waldschnepfe | https://images.phylopic.org/images/68652b89-95d8-46d7-9519-ee9d49733eac/raster/1024x459.png | Q26114 | 89
+Bettwanze | https://images.phylopic.org/images/00e9ea09-0cbe-4938-8f61-436316d8203f/raster/1024x942.png | Q940337 | 89
 Fennek | https://images.phylopic.org/images/7c580599-c78e-48d8-a8ef-5154583d8bb5/raster/1024x769.png | Q131564 | 88
 Uferschwalbe | https://images.phylopic.org/images/bf165b4b-c46c-442e-85cc-22c293fe4339/raster/1024x505.png | Q25909 | 88
 Wachtelkönig | https://images.phylopic.org/images/7a4b472d-93f6-489e-a5e4-b81295a32e29/raster/506x609.png | Q26017 | 88
 Rosaflamingo | https://images.phylopic.org/images/a1244226-f2c2-41dc-b113-f1c6545958ce/raster/889x1536.png | Q179863 | 88
-Homo habilis | https://images.phylopic.org/images/49150989-686a-43d6-866f-1d107163394c/raster/875x1536.png | Q101373 | 87
 Bekassine | https://images.phylopic.org/images/fba21da5-0dc4-44d0-a5ac-a9a2e024f46f/raster/1024x622.png | Q25692 | 87
 Zaunkönig | https://images.phylopic.org/images/e38c264a-8989-4e69-a6c1-7778b919980d/raster/857x1024.png | Q25740 | 87
+Homo habilis | https://images.phylopic.org/images/49150989-686a-43d6-866f-1d107163394c/raster/875x1536.png | Q101373 | 87
 Breitmaulnashorn | https://images.phylopic.org/images/fdfaac80-2382-4d80-888b-bca2ca3ca2e7/raster/1024x503.png | Q159918 | 86
 Bisamratte | https://images.phylopic.org/images/7bc9ecc1-4857-455f-8453-724565c37fdb/raster/1024x681.png | Q26283 | 86
 Goldammer | https://images.phylopic.org/images/74656b4c-c2e6-4a80-94d2-a917d105724b/raster/1024x979.png | Q26205 | 86
 Buntspecht | https://images.phylopic.org/images/ddd5783c-ded5-48f2-a07d-cc37c83b227b/raster/836x1536.png | Q26209 | 86
 Brandenburger Tor | BrandenburgerTorSilhouette.svg | Q82425 | 86
 Kölner Dom | CologneCathedralSilhouette.svg | Q4176 | 86
-Europäischer Biber | https://images.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12/raster/1024x319.png | Q181191 | 85
 Spitzmaulnashorn | https://images.phylopic.org/images/90839fda-8f63-4609-abed-25a7fb73c39c/raster/1024x561.png | Q95036 | 85
 Moschusochse | https://images.phylopic.org/images/b697158f-d535-4a47-973c-9926103f255f/raster/1024x669.png | Q184004 | 85
 Gämse | https://images.phylopic.org/images/15223f03-8122-441a-9f06-dbc8d9129403/raster/1024x883.png | Q131340 | 85
 Damhirsch | https://images.phylopic.org/images/fa652f87-5ba9-4b3b-ad15-faf733474092/raster/1010x1024.png | Q159857 | 85
 Rotluchs | https://images.phylopic.org/images/ab6cfd4f-aef7-40fa-b5a5-1b79b7d112aa/raster/1024x740.png | Q131907 | 85
-Europäischer Iltis | https://images.phylopic.org/images/a67f24a9-6d75-420c-b437-6817da5cec1a/raster/1021x1536.png | Q26582 | 85
 Mönchsgeier | https://images.phylopic.org/images/6a55d529-f0b0-47f7-8bc9-ba9b3ff1241c/raster/667x1536.png | Q168677 | 85
-Europäischer Wels | https://images.phylopic.org/images/7cb387d7-9b23-4e5c-a007-2d938339cb8a/raster/1024x283.png | Q159323 | 84
+Europäischer Biber | https://images.phylopic.org/images/0b9b783b-b537-4fa6-b387-a9ca2d3f7a12/raster/1024x319.png | Q181191 | 85
+Europäischer Iltis | https://images.phylopic.org/images/a67f24a9-6d75-420c-b437-6817da5cec1a/raster/1021x1536.png | Q26582 | 85
 Braunbrustigel | https://images.phylopic.org/images/6ecff71e-fcfc-4cb9-b773-9e6e21607587/raster/1024x415.png | Q6145 | 84
 Sandkatze | https://images.phylopic.org/images/9a496bf8-e7dc-4774-952a-8878b9e87b38/raster/1024x613.png | Q175329 | 84
 Tafelente | https://images.phylopic.org/images/e0751483-faa8-40fa-a0e6-75c5ed523a1c/raster/1024x710.png | Q26742 | 84
 Kornweihe | https://images.phylopic.org/images/6a86d308-33b6-4043-a9c9-d196c4f666d1/raster/1024x399.png | Q25572 | 84
 Rotmilan | https://images.phylopic.org/images/aec14bd0-7666-45e2-8a30-17fdd0c79578/raster/1024x415.png | Q156250 | 84
+Europäischer Wels | https://images.phylopic.org/images/7cb387d7-9b23-4e5c-a007-2d938339cb8a/raster/1024x283.png | Q159323 | 84
 Andenkondor | Vultur Silhouette.svg | Q170598 | 84
-Schwertfisch | https://images.phylopic.org/images/c892eff7-52de-46cf-b056-5cd4496ed47f/raster/238x1536.png | Q164327 | 83
 Bengalkatze | https://images.phylopic.org/images/2bc60c13-cea3-45b8-af8a-ec1a13c06a08/raster/1022x1024.png | Q42627 | 83
 Nebelparder | https://images.phylopic.org/images/cf57bcb2-d369-406f-a27a-96243328fa75/raster/1024x383.png | Q36135 | 83
 Guanako | https://images.phylopic.org/images/a0afbb0a-2bb8-4d69-999d-3ed3a09e9966/raster/964x1024.png | Q172886 | 83
 Bankivahuhn | https://images.phylopic.org/images/aff847b0-ecbd-4d41-98ce-665921a6d96e/raster/1080x1536.png | Q184774 | 83
 Schwarzspecht | https://images.phylopic.org/images/91fff72a-a346-4207-8f61-8386254f031a/raster/773x1536.png | Q143284 | 83
 Leistenkrokodil | https://images.phylopic.org/images/a796420f-5158-4e96-acbe-e30ef36b26d6/raster/1024x485.png | Q182599 | 83
+Schwertfisch | https://images.phylopic.org/images/c892eff7-52de-46cf-b056-5cd4496ed47f/raster/238x1536.png | Q164327 | 83
 Nilkrokodil | https://images.phylopic.org/images/2fa0c118-f96c-407e-91eb-522065829f14/raster/635x1536.png | Q168745 | 83
 Löffler | https://images.phylopic.org/images/9e02fc99-4938-424e-98f8-ef8d42612fad/raster/1024x948.png | Q171360 | 83
 Steinmarder | https://images.phylopic.org/images/7f7431c6-8f78-498b-92e2-ebf8882a8923/raster/160x72.png | Q27366 | 82
-Steppenadler | https://images.phylopic.org/images/c9f94d9a-2e84-4d27-a4fd-ee4ae9b94ff6/raster/888x1024.png | Q179359 | 82
 Malaienbär | https://images.phylopic.org/images/22938c15-0d24-4d45-a403-4280a10cd3d1/raster/1024x567.png | Q144923 | 82
 Marderhund | https://images.phylopic.org/images/bf7c91a9-e7c5-4f2d-bfd6-1668d48e695e/raster/1024x515.png | Q133189 | 82
 Dugong | https://images.phylopic.org/images/5584723d-1756-48a0-8a0d-9bdb703d62ce/raster/1024x342.png | Q129544 | 82
+Steppenadler | https://images.phylopic.org/images/c9f94d9a-2e84-4d27-a4fd-ee4ae9b94ff6/raster/888x1024.png | Q179359 | 82
 Mandarinente | https://images.phylopic.org/images/a1bb78e7-0657-4189-ab31-8c2a3798fbae/raster/1024x460.png | Q200339 | 82
 Axolotl | https://images.phylopic.org/images/575eaa51-6c9b-4d36-9881-b8463c68ebbc/raster/1024x525.png | Q22718 | 82
-Europäischer Aal | https://images.phylopic.org/images/9ce911e2-a8fa-47a2-afe9-ca18d71be30f/raster/1024x534.png | Q26387 | 81
 Pardelluchs | https://images.phylopic.org/images/20442a12-596d-4987-a668-509c19a155da/raster/1024x803.png | Q129727 | 81
 Wapiti | https://images.phylopic.org/images/97f83f5e-9afe-4ce8-812e-337f506ca841/raster/1024x1005.png | Q180404 | 81
 Grünfink | https://images.phylopic.org/images/0580ee17-1897-4e87-ad2e-0644a36cdce8/raster/929x1536.png | Q27075785 | 81
 Kanadagans | https://images.phylopic.org/images/b677ec7b-a2ef-46be-9d78-a997a88e1a9c/raster/920x1024.png | Q26733 | 81
-Guppy | https://images.phylopic.org/images/61dfa771-73fc-453b-8fd3-499446144640/raster/1076x531.png | Q178202 | 80
+Europäischer Aal | https://images.phylopic.org/images/9ce911e2-a8fa-47a2-afe9-ca18d71be30f/raster/1024x534.png | Q26387 | 81
 Auerochse | https://images.phylopic.org/images/dab069c2-7664-4569-97be-11b38fe77cc2/raster/1024x626.png | Q168903 | 80
 Wendehals | https://images.phylopic.org/images/701824d2-773f-433e-892c-74cc7846314a/raster/1024x628.png | Q25678 | 80
 Silbermöwe | https://images.phylopic.org/images/0871b630-2dcd-4d35-b0a4-6a6551140553/raster/1024x898.png | Q28236 | 80
+Guppy | https://images.phylopic.org/images/61dfa771-73fc-453b-8fd3-499446144640/raster/1076x531.png | Q178202 | 80
 Mehlschwalbe | https://images.phylopic.org/images/424e6a3b-38e9-471a-9a79-58962aafbfab/raster/1024x529.png | Q26055 | 80
 Gangesgavial | https://images.phylopic.org/images/f963f388-8297-4ceb-91f6-493b38dccba5/raster/1024x143.png | Q17134 | 80
-Forelle | https://images.phylopic.org/images/5034d9bf-a395-433d-b967-e335fd7185ca/raster/1024x353.png | Q2857311 | 79
-Schleie | https://images.phylopic.org/images/35dac003-e0f9-4f52-970c-2c42d5efb719/raster/1024x473.png | Q76280 | 79
 Seeotter | https://images.phylopic.org/images/d3a78afb-1b9e-45e0-b6f4-144d79f399f0/raster/1024x580.png | Q41407 | 79
 Austernfischer | https://images.phylopic.org/images/e485635e-7dc3-4cb5-afcd-fe21c6767c71/raster/1024x713.png | Q25928 | 79
 Wespenbussard | https://images.phylopic.org/images/f830c83d-e32f-41be-8cbe-f29d00326727/raster/1024x477.png | Q170466 | 79
 Zwergtrappe | https://images.phylopic.org/images/52ac389c-7936-48f0-86cd-cc03b651a81a/raster/794x1536.png | Q188601 | 79
+Forelle | https://images.phylopic.org/images/5034d9bf-a395-433d-b967-e335fd7185ca/raster/1024x353.png | Q2857311 | 79
+Schleie | https://images.phylopic.org/images/35dac003-e0f9-4f52-970c-2c42d5efb719/raster/1024x473.png | Q76280 | 79
 Wacholderdrossel | https://images.phylopic.org/images/fc1d469f-e1d7-47f2-a796-38bdebd62d2c/raster/1024x845.png | Q25777 | 79
-Brasse | https://images.phylopic.org/images/fc97b67e-627d-4430-9a5a-2cf661640bc7/raster/1024x520.png | Q144534 | 78
 Saiga | https://images.phylopic.org/images/fcb4f3e0-4bd8-416d-9466-edf91aafc77e/raster/1024x763.png | Q126683 | 78
 Vikunja | https://images.phylopic.org/images/f6280a5d-e66b-4d57-ae02-0d7388935c30/raster/1024x747.png | Q167797 | 78
-Europäischer Maulwurf | https://images.phylopic.org/images/0465d81c-0def-4478-af15-a075d472e957/raster/1024x357.png | Q209067 | 78
 Kaiseradler | https://images.phylopic.org/images/4b094583-9af1-46cc-bc7d-fe475f09a2d8/raster/1024x392.png | Q168976 | 78
+Brasse | https://images.phylopic.org/images/fc97b67e-627d-4430-9a5a-2cf661640bc7/raster/1024x520.png | Q144534 | 78
+Europäischer Maulwurf | https://images.phylopic.org/images/0465d81c-0def-4478-af15-a075d472e957/raster/1024x357.png | Q209067 | 78
 Gerfalke | https://images.phylopic.org/images/d0aa8625-dfe3-4232-85de-724dba6542b1/raster/1024x525.png | Q177688 | 78
 Wasseramsel | https://images.phylopic.org/images/4766291d-7d90-4414-a3f7-a604d3aa684a/raster/402x391.png | Q201831 | 78
 Blauracke | https://images.phylopic.org/images/c4ebc0db-6ce0-422f-a42a-8abe2809d6d9/raster/1024x761.png | Q179367 | 78
 Ringelnatter | https://images.phylopic.org/images/1da15fb6-e1f2-4122-b5ae-dbdaa7ef7525/raster/1024x717.png | Q170713 | 78
-Panzernashorn | https://images.phylopic.org/images/abad209c-2ca1-423b-a66b-317ca52f4c78/raster/1024x541.png | Q47910 | 77
 Gaur | https://images.phylopic.org/images/c55ee299-1833-4b61-a011-181625c749d1/raster/1024x680.png | Q174296 | 77
 Tüpfelhyäne | https://images.phylopic.org/images/a160fd31-c6ba-4bd1-b2a1-dbd77014139d/raster/1024x740.png | Q178089 | 77
 Rhesusaffe | https://images.phylopic.org/images/eedde61f-3402-4f7c-9350-49b74f5e1dba/raster/1024x978.png | Q156606 | 77
 Blässgans | https://images.phylopic.org/images/cfe1cda1-7d85-4146-bfed-0f84eb24a9cc/raster/1024x912.png | Q172093 | 77
 Eisente | https://images.phylopic.org/images/c55e48f3-5c7b-4982-ab8d-031b4e598ff2/raster/1024x271.png | Q26597 | 77
+Nutria | https://images.phylopic.org/images/5ee3b11f-9cd8-4aaf-a59e-ac1ddc18d5e8/raster/885x752.png | Q187704 | 76
+Krauskopfpelikan | https://images.phylopic.org/images/db351e17-07d6-411f-b986-d9570e42c7d5/raster/747x1536.png | Q184751 | 76
 Makrele | https://images.phylopic.org/images/a9e322a9-9cc8-46e1-aef1-bba8838b27e7/raster/664x212.png | Q30153 | 76
 Kanadischer Luchs | https://images.phylopic.org/images/72166d2d-348b-4201-81c6-3599871f8981/raster/1024x651.png | Q146457 | 76
-Nutria | https://images.phylopic.org/images/5ee3b11f-9cd8-4aaf-a59e-ac1ddc18d5e8/raster/885x752.png | Q187704 | 76
 Wintergoldhähnchen | https://images.phylopic.org/images/7a3cb468-5bc2-4f9a-823a-f81aefd3d575/raster/1024x725.png | Q26657 | 76
-Krauskopfpelikan | https://images.phylopic.org/images/db351e17-07d6-411f-b986-d9570e42c7d5/raster/747x1536.png | Q184751 | 76
 Sterntaucher | https://images.phylopic.org/images/b6673a57-d8ec-4983-8c64-ab1500794a96/raster/1024x387.png | Q26691 | 76
 Blindschleiche | https://images.phylopic.org/images/3dd275e2-3ae8-4e24-86f7-a5db129897ce/raster/1024x936.png | Q183660 | 76
-Electrophorus electricus | https://images.phylopic.org/images/c931ef9c-ff5a-4b7d-96b5-80a6be323b04/raster/1024x713.png | Q201235 | 75
-Amerikanischer Nerz | https://images.phylopic.org/images/ab4612e6-f2dc-4caa-9de9-f5e104ad73bc/raster/1024x541.png | Q27179 | 75
-Afrikanische Goldkatze | https://images.phylopic.org/images/fecaaa06-f6ef-4c60-b972-e8ed48c24df9/raster/1024x561.png | Q192231 | 75
 Wildziege | https://images.phylopic.org/images/c39a1d31-eb36-4b62-ba4d-32e29e0e5a8d/raster/1024x804.png | Q178228 | 75
-Hirschziegenantilope | https://images.phylopic.org/images/6a27e653-72b2-4035-bc26-643ba71cdd22/raster/1024x927.png | Q183339 | 75
 Streifenhyäne | https://images.phylopic.org/images/8023a0f8-c25e-4d6a-a8d2-307f54c6d736/raster/1024x913.png | Q188657 | 75
 Rötelfalke | https://images.phylopic.org/images/47dc8ed9-7380-4a2a-baac-6b01ef666cfc/raster/1024x477.png | Q229408 | 75
+Amerikanischer Nerz | https://images.phylopic.org/images/ab4612e6-f2dc-4caa-9de9-f5e104ad73bc/raster/1024x541.png | Q27179 | 75
+Afrikanische Goldkatze | https://images.phylopic.org/images/fecaaa06-f6ef-4c60-b972-e8ed48c24df9/raster/1024x561.png | Q192231 | 75
+Hirschziegenantilope | https://images.phylopic.org/images/6a27e653-72b2-4035-bc26-643ba71cdd22/raster/1024x927.png | Q183339 | 75
+Electrophorus electricus | https://images.phylopic.org/images/c931ef9c-ff5a-4b7d-96b5-80a6be323b04/raster/1024x713.png | Q201235 | 75
 Zwergadler | https://images.phylopic.org/images/f133b189-620f-4478-aec6-6f7a2c801bcc/raster/1024x411.png | Q182971 | 75
 Grüne Meeresschildkröte | https://images.phylopic.org/images/95a56d8c-896f-44ed-bf00-5f07d64ca6f8/raster/1024x790.png | Q199458 | 75
 Regenbrachvogel | https://images.phylopic.org/images/f0ce612c-5986-40ce-b80e-eb9b34a43529/raster/1024x540.png | Q18858 | 75
-Atlantischer Kabeljau | https://images.phylopic.org/images/bba1800a-dd86-451d-a79b-c5944cfe5231/raster/1024x408.png | Q199788 | 74
 Sikahirsch | https://images.phylopic.org/images/dbf886d8-42f3-4d7b-8a93-45d4b3e72f9c/raster/835x1024.png | Q190516 | 74
-Europäischer Nerz | https://images.phylopic.org/images/f5e7b7ea-cf7c-4492-93d4-1847e1d66b15/raster/1024x367.png | Q26559 | 74
 Schellente | https://images.phylopic.org/images/88a289db-4413-4bc6-b11a-f90d22f14d05/raster/1024x445.png | Q29865 | 74
 Königspinguin | https://images.phylopic.org/images/21c50828-58d8-42df-9219-2c1b0fb57c99/raster/792x1024.png | Q182209 | 74
 Gänsesäger | https://images.phylopic.org/images/341058b7-f082-4648-a1bc-e182f599b7f3/raster/1024x343.png | Q180991 | 74
+Europäischer Nerz | https://images.phylopic.org/images/f5e7b7ea-cf7c-4492-93d4-1847e1d66b15/raster/1024x367.png | Q26559 | 74
+Atlantischer Kabeljau | https://images.phylopic.org/images/bba1800a-dd86-451d-a79b-c5944cfe5231/raster/1024x408.png | Q199788 | 74
 Lederschildkröte | https://images.phylopic.org/images/a1fa1020-ec8e-4bb0-94e8-2f678c4fecac/raster/1024x633.png | Q120043 | 74
 Fichtenkreuzschnabel | https://images.phylopic.org/images/6174bd27-8161-44c0-8629-293f3b618db3/raster/1024x676.png | Q26552 | 74
-Rotauge | https://images.phylopic.org/images/2da2c075-6a2f-4984-8683-d2e1b86b9b51/raster/1024x441.png | Q182976 | 73
-Regenbogenforelle | https://images.phylopic.org/images/1df5b970-3302-4e5b-8df1-a3d9fb5744d3/raster/1024x373.png | Q187986 | 73
-Großkopfmeeräsche | https://images.phylopic.org/images/490289f4-b525-4d72-9a31-369fc76e514c/raster/1024x395.png | Q234014 | 73
-Sumatra-Nashorn | https://images.phylopic.org/images/b588650a-14a7-4b32-9010-f0383b07131b/raster/1024x601.png | Q29220 | 73
 Seehund | https://images.phylopic.org/images/1925a9aa-bf33-4270-824c-b8f781f8ec82/raster/1024x981.png | Q26913 | 73
 Alpensteinbock | https://images.phylopic.org/images/2b07a361-5d1b-4bb9-a61e-a7708cf57ecb/raster/1015x1024.png | Q168327 | 73
 Truthuhn | https://images.phylopic.org/images/101ad9ab-dae8-442f-b102-8109b02b2a69/raster/1024x833.png | Q26844 | 73
 Nymphensittich | https://images.phylopic.org/images/fcde8660-84a2-43d2-b8f5-90a2de9f0f7d/raster/692x1536.png | Q514809 | 73
 Sanderling | https://images.phylopic.org/images/fcc02884-41c9-4fb8-a766-1c42874ad0e6/raster/1024x687.png | Q58958 | 73
+Rotauge | https://images.phylopic.org/images/2da2c075-6a2f-4984-8683-d2e1b86b9b51/raster/1024x441.png | Q182976 | 73
+Sumatra-Nashorn | https://images.phylopic.org/images/b588650a-14a7-4b32-9010-f0383b07131b/raster/1024x601.png | Q29220 | 73
+Regenbogenforelle | https://images.phylopic.org/images/1df5b970-3302-4e5b-8df1-a3d9fb5744d3/raster/1024x373.png | Q187986 | 73
+Großkopfmeeräsche | https://images.phylopic.org/images/490289f4-b525-4d72-9a31-369fc76e514c/raster/1024x395.png | Q234014 | 73
 Heckenbraunelle | https://images.phylopic.org/images/88aeb901-6979-40a9-8991-b33dd8ac0a38/raster/885x523.png | Q26698 | 73
 Raubseeschwalbe | https://images.phylopic.org/images/834a54ad-faa8-4242-baf3-0b2e739258e5/raster/1024x695.png | Q27129 | 73
-Admiral | https://images.phylopic.org/images/c808be57-42d4-421b-aeb9-d1b93571416d/raster/1024x665.png | Q156454 | 72
 Lippenbär | https://images.phylopic.org/images/f88ead45-e1ca-4baf-b4c4-c05729df1ba3/raster/1024x677.png | Q145016 | 72
 Erdwolf | https://images.phylopic.org/images/932ef4c4-9e52-47ac-8ef5-1de77d06cba1/raster/1024x861.png | Q185295 | 72
 Brillenbär | https://images.phylopic.org/images/05f87521-20d4-4a05-8ac6-aa0bab7f1394/raster/1024x709.png | Q137641 | 72
 Fingertier | https://images.phylopic.org/images/bb5ccfea-39a0-48de-b5ed-d55ed5b48ed0/raster/1024x829.png | Q186778 | 72
 Steppenweihe | https://images.phylopic.org/images/20664e28-8f28-48bf-98d5-b73d9ae51deb/raster/1024x463.png | Q230837 | 72
 Jungfernkranich | https://images.phylopic.org/images/b19a4330-d3d7-452d-a4a8-fdcea92b2336/raster/875x1024.png | Q191683 | 72
+Admiral | https://images.phylopic.org/images/c808be57-42d4-421b-aeb9-d1b93571416d/raster/1024x665.png | Q156454 | 72
 Feuersalamander | https://images.phylopic.org/images/0a948f02-6e35-42d5-a835-b9360f450d39/raster/1024x474.png | Q26395 | 72
 Schelladler | https://images.phylopic.org/images/24ee88ff-c6aa-4e8b-9f0f-27c152eddaf0/raster/1024x351.png | Q21090684 | 72
 Schwalbenschwanz | https://images.phylopic.org/images/f21829d7-6dfc-4b2f-991c-e16181c24d29/raster/676x548.png | Q179530 | 71
 Erdkröte | https://images.phylopic.org/images/35ff35a9-fa6c-496f-a279-22908ac7e7ec/raster/1024x743.png | Q146375 | 71
 Helmperlhuhn | https://images.phylopic.org/images/f7200232-d635-4d79-bcaa-a59867376d09/raster/1024x630.png | Q251842 | 71
 Bergente | https://images.phylopic.org/images/cda38dab-f427-4f9e-9608-5bcd4a1039b4/raster/1024x562.png | Q26635 | 71
-Mondfisch | https://images.phylopic.org/images/bd9fc44c-2855-4f0d-8d74-883cb27dc482/raster/340x416.png | Q192285 | 70
 Schwarzfußkatze | https://images.phylopic.org/images/2ab13255-cd2b-49e5-b1ce-89942e7d01b8/raster/1053x1536.png | Q204814 | 70
 Binturong | https://images.phylopic.org/images/d7471762-ce76-45d9-bd25-e422188fb9e3/raster/1024x717.png | Q213141 | 70
 Knutt | https://images.phylopic.org/images/8df99626-e447-4b1b-928f-fe5dc3b7bd1f/raster/1024x689.png | Q27124 | 70
+Mondfisch | https://images.phylopic.org/images/bd9fc44c-2855-4f0d-8d74-883cb27dc482/raster/340x416.png | Q192285 | 70
 Wiesenweihe | https://images.phylopic.org/images/ed2e30f7-f1a4-4bce-8a16-f20218718bc4/raster/1024x422.png | Q26574 | 70
 Kleinspecht | https://images.phylopic.org/images/b181b464-ec1c-49cf-acce-84efe5a34fa2/raster/1024x1536.png | Q184518 | 70
 Unechte Karettschildkröte | https://images.phylopic.org/images/b3e35f7c-af3b-44dc-9680-82bd2d6392fb/raster/1024x627.png | Q192095 | 70
@@ -257,40 +255,40 @@ Basstölpel | https://images.phylopic.org/images/dece9524-b81b-4ed7-b04d-248a496
 Raufußbussard | https://images.phylopic.org/images/a8a8fb98-8b9f-41fc-af1b-5e0eda53a883/raster/1024x1003.png | Q26407 | 69
 Graupapagei | https://images.phylopic.org/images/d791cad7-c2bc-41ed-9ec2-d49e0e3152bb/raster/836x1536.png | Q220328 | 69
 Eistaucher | Gavia Silhouette.svg | Q190342 | 69
-Drosophila melanogaster | https://images.phylopic.org/images/ea8fa530-d856-4423-a81d-a74342cd1875/raster/984x450.png | Q130888 | 68
-Atlantischer Hering | https://images.phylopic.org/images/381e7e19-bb44-4432-85ce-627f05d159a3/raster/1024x315.png | Q2396858 | 68
 Bengalfuchs | https://images.phylopic.org/images/a1116e25-7b50-4666-bef5-de18b6e2778c/raster/1018x1024.png | Q214835 | 68
 Nasenaffe | https://images.phylopic.org/images/cfce3721-fd48-448c-b019-82d8808baf48/raster/1024x731.png | Q192029 | 68
 Warzenschwein | https://images.phylopic.org/images/b1a641cd-25df-4dd0-865f-1a2728bd267e/raster/1024x611.png | Q183255 | 68
 Moorschneehuhn | https://images.phylopic.org/images/42f85a2b-7517-439a-8dc3-b745a35c035d/raster/1024x899.png | Q178702 | 68
 Tordalk | https://images.phylopic.org/images/80b24a41-1175-4a70-8d93-f656be8bd089/raster/1024x1021.png | Q27102 | 68
+Drosophila melanogaster | https://images.phylopic.org/images/ea8fa530-d856-4423-a81d-a74342cd1875/raster/984x450.png | Q130888 | 68
+Atlantischer Hering | https://images.phylopic.org/images/381e7e19-bb44-4432-85ce-627f05d159a3/raster/1024x315.png | Q2396858 | 68
 Grüner Leguan | https://images.phylopic.org/images/5dec03d9-66a2-4033-b1a9-6dbb3485199f/raster/1024x867.png | Q215376 | 68
 Schreiadler | https://images.phylopic.org/images/f10d66ab-b27b-48ca-b988-d6f9dc45b36c/raster/1024x335.png | Q232523 | 68
-Europäische Gottesanbeterin | https://images.phylopic.org/images/c5a14ad6-6d6f-49db-97b9-680cb36f8646/raster/877x1024.png | Q268319 | 67
-Tigerhai | https://images.phylopic.org/images/f9d9e345-5d79-4df0-b259-e7ab88e48854/raster/1024x309.png | Q188212 | 67
 Mandrill | https://images.phylopic.org/images/88f44b35-0d87-4176-a23f-b699ad04cf40/raster/893x1024.png | Q189868 | 67
+Tigerhai | https://images.phylopic.org/images/f9d9e345-5d79-4df0-b259-e7ab88e48854/raster/1024x309.png | Q188212 | 67
 Riesenalk | https://images.phylopic.org/images/1eb2195d-8035-4d59-bfe2-ee7af9ca0132/raster/897x1024.png | Q189193 | 67
+Europäische Gottesanbeterin | https://images.phylopic.org/images/c5a14ad6-6d6f-49db-97b9-680cb36f8646/raster/877x1024.png | Q268319 | 67
 Bartmeise | https://images.phylopic.org/images/90dc1607-ef64-48e5-b24d-06b8804218e7/raster/1011x1024.png | Q192817 | 67
 Alpensegler | https://images.phylopic.org/images/d1b47cc3-6f96-42d8-92e7-b0abc89712fd/raster/1024x458.png | Q321267 | 67
 Dreizehenmöwe | https://images.phylopic.org/images/bdaa6989-7904-4349-8f9b-a1e6b399e2af/raster/856x1024.png | Q26612 | 67
+Marmorkatze | https://images.phylopic.org/images/49be1306-c19d-469a-9935-4bfbceb4eda6/raster/1024x399.png | Q80191 | 66
 Homo ergaster | https://images.phylopic.org/images/b050a2f6-ba81-41e0-87df-e11218145af9/raster/750x1536.png | Q105777 | 66
 Kanadischer Biber | https://images.phylopic.org/images/b3dd721e-6084-4413-8300-44e10d8fd3ca/raster/1024x564.png | Q81056 | 66
 Homo floresiensis | https://images.phylopic.org/images/326df5d1-6f2a-49cb-8156-0c9c5a2284f2/raster/707x1536.png | Q186266 | 66
 Denisova-Mensch | https://images.phylopic.org/images/f46f28c7-b3da-485e-9af0-9839b63138e0/raster/817x1536.png | Q151055 | 66
-Marmorkatze | https://images.phylopic.org/images/49be1306-c19d-469a-9935-4bfbceb4eda6/raster/1024x399.png | Q80191 | 66
 Zwergschwan | https://images.phylopic.org/images/b0420177-022d-4386-8bac-ba23fbdad6c6/raster/991x1024.png | Q26603 | 66
 Fitis | https://images.phylopic.org/images/e82e124c-4c4e-4f14-a067-826820467862/raster/1024x798.png | Q27239 | 66
 Königsgeier | https://images.phylopic.org/images/1a449055-2cc5-4a19-ae64-650abc1bcadf/raster/1024x327.png | Q192705 | 66
-Hornisse | https://images.phylopic.org/images/ddfa0a49-bb7b-4bfd-8dd7-10529861553e/raster/999x1024.png | Q30258 | 65
 Mähnenwolf | https://images.phylopic.org/images/ebd8b68c-b9db-4466-b0ae-1edebd18153c/raster/1024x919.png | Q184389 | 65
 Gabelbock | https://images.phylopic.org/images/a1ead819-3839-4430-9774-ae6984178fe8/raster/805x1024.png | Q187943 | 65
 Kegelrobbe | https://images.phylopic.org/images/44ee07ec-f829-49f9-b242-f4b92bb9cf73/raster/1024x529.png | Q27370 | 65
+Hornisse | https://images.phylopic.org/images/ddfa0a49-bb7b-4bfd-8dd7-10529861553e/raster/999x1024.png | Q30258 | 65
 Kubaflamingo | https://images.phylopic.org/images/a1244226-f2c2-41dc-b113-f1c6545958ce/raster/889x1536.png | Q208004 | 65
 Nilgans | https://images.phylopic.org/images/0ce048be-81f6-43e1-9099-578b4037526f/raster/995x1024.png | Q274179 | 65
 Mauerläufer | https://images.phylopic.org/images/1f63df05-126d-496f-95e7-f8d82926ad9f/raster/1024x656.png | Q167230 | 65
 Adlerbussard | https://images.phylopic.org/images/fb93958a-474d-4623-819c-c8a7eb9dea9c/raster/941x1536.png | Q233684 | 65
-Monarchfalter | https://images.phylopic.org/images/e6705593-91ba-4b6e-9dfd-515005e35fc6/raster/1009x1024.png | Q212398 | 64
 Polarhase | https://images.phylopic.org/images/a87a3826-dc6c-4bad-8a89-82553e8e8ea0/raster/809x1024.png | Q231625 | 64
+Monarchfalter | https://images.phylopic.org/images/e6705593-91ba-4b6e-9dfd-515005e35fc6/raster/1009x1024.png | Q212398 | 64
 Nördliche Tigerkatze | https://images.phylopic.org/images/3961f620-a0b4-448c-b69c-8b5c6595e6c4/raster/1024x503.png | Q205948 | 64
 Seeleopard | https://images.phylopic.org/images/da451b45-b32c-4982-861d-59d24ccff14f/raster/1024x800.png | Q186663 | 64
 Wollnashorn | https://images.phylopic.org/images/e6d3526b-9ce9-4144-96e0-b2587b4c6a74/raster/1024x649.png | Q188949 | 64
@@ -316,11 +314,11 @@ Perlhalstaube | https://images.phylopic.org/images/2f44f634-713c-42dc-af7d-6dc8e
 Trauerseeschwalbe | https://images.phylopic.org/images/990d0a0b-0649-4ea6-bc54-662bb599acae/raster/1024x485.png | Q27215 | 61
 Gila-Krustenechse | https://images.phylopic.org/images/9cae2028-126b-416f-9094-250782c5bc22/raster/1024x955.png | Q207058 | 61
 Grasfrosch | https://images.phylopic.org/images/e73c5c1c-7727-4687-bf0b-3957343edfc3/raster/983x1024.png | Q27465 | 61
-Echter Bonito | https://images.phylopic.org/images/9c929b7e-5daf-4a4d-a119-d8309508f1f8/raster/1024x439.png | Q633957 | 60
 Wickelbär | https://images.phylopic.org/images/1efc1026-6bc4-4a7f-9fe7-a341b83ca38c/raster/1024x475.png | Q254630 | 60
 Äthiopischer Wolf | https://images.phylopic.org/images/96adba97-2fad-4d87-89f3-63ec358dd038/raster/1024x609.png | Q188957 | 60
 Waldmaus | https://images.phylopic.org/images/3b89954e-b28e-4062-89cd-1ad5df0eb431/raster/1024x469.png | Q212185 | 60
 Waldhund | https://images.phylopic.org/images/ee39f689-8bc1-40f5-b5cd-c8431aeeae06/raster/1024x518.png | Q191737 | 60
+Echter Bonito | https://images.phylopic.org/images/9c929b7e-5daf-4a4d-a119-d8309508f1f8/raster/1024x439.png | Q633957 | 60
 Ährenträgerpfau | https://images.phylopic.org/images/2928641d-32f3-4543-889e-dd891c1a7783/raster/1024x405.png | Q254636 | 60
 Eselspinguin | https://images.phylopic.org/images/a4112793-e464-4d6f-8bde-8976bcca100a/raster/923x1024.png | Q213021 | 60
 Braunpelikan | https://images.phylopic.org/images/8bbf9dc4-b846-4757-9d93-191a3e37b16f/raster/1011x1024.png | Q208714 | 60
@@ -341,10 +339,7 @@ Rabengeier | https://images.phylopic.org/images/6bea3d43-f525-48c1-89b9-f5bafda1
 Gelbspötter | https://images.phylopic.org/images/84b09112-37e5-49ee-9ba0-ef0ebf69f436/raster/863x1024.png | Q27674 | 58
 Silberklaffschnabel | https://images.phylopic.org/images/1fe12042-ea28-488f-969a-d92b556201fa/raster/751x1536.png | Q602496 | 58
 Spatelraubmöwe | https://images.phylopic.org/images/b880ac4f-f2da-4c97-b334-1adb3c9b22cf/raster/1024x865.png | Q212767 | 58
-Asiatische Tigermücke | https://images.phylopic.org/images/37fd37ec-5ac1-4429-bee9-ce66a3a2eca4/raster/762x693.png | Q477918 | 57
 Gelbfiebermücke | https://images.phylopic.org/images/48207547-694e-4696-90d9-b61b2084abcc/raster/1024x446.png | Q1148004 | 57
-Roter Apollo | https://images.phylopic.org/images/18e306c8-0035-470e-aee4-460586309b46/raster/1024x541.png | Q41633 | 57
-Arapaima gigas | https://images.phylopic.org/images/dd5aa97d-9abe-42b2-8e35-59bd0c506569/raster/1024x228.png | Q145409 | 57
 Grönlandhai | https://images.phylopic.org/images/50f67ea6-a922-4ede-a054-af9632cff470/raster/1024x371.png | Q370444 | 57
 Bergkatze | https://images.phylopic.org/images/12899ba0-9923-4feb-a7f9-758c3c7d5e13/raster/1024x709.png | Q213047 | 57
 Arabische Oryx | https://images.phylopic.org/images/a9ec4a76-e2c0-495e-ba39-9a66180bcae6/raster/1004x1536.png | Q237286 | 57
@@ -360,11 +355,13 @@ Glanzkrähe | https://images.phylopic.org/images/be215386-95b3-4477-a657-cbf0d7b
 Spaltfußgans | https://images.phylopic.org/images/e470e9bc-869f-46f7-885a-cac1dc724b32/raster/1024x778.png | Q212937 | 57
 Humboldt-Pinguin | https://images.phylopic.org/images/dcd56e52-c6e0-4831-824f-c65bee8875ca/raster/644x1050.png | Q224151 | 57
 Quetzal | https://images.phylopic.org/images/8c7cb07b-dd3a-43d1-8487-e5d125395bb3/raster/229x1536.png | Q459267 | 57
+Asiatische Tigermücke | https://images.phylopic.org/images/37fd37ec-5ac1-4429-bee9-ce66a3a2eca4/raster/762x693.png | Q477918 | 57
+Roter Apollo | https://images.phylopic.org/images/18e306c8-0035-470e-aee4-460586309b46/raster/1024x541.png | Q41633 | 57
+Arapaima gigas | https://images.phylopic.org/images/dd5aa97d-9abe-42b2-8e35-59bd0c506569/raster/1024x228.png | Q145409 | 57
 Kragentaube | https://images.phylopic.org/images/b7e062b8-004d-4db6-8211-6257415f0661/raster/1000x1024.png | Q605804 | 57
 Grottenolm | https://images.phylopic.org/images/05497054-f1a2-47b7-945c-ac5ee871b895/raster/1024x517.png | Q15856 | 57
 Zwergwachtel | https://images.phylopic.org/images/cdecce9e-84dd-4188-8d71-ca4f55834412/raster/1024x924.png | Q27043839 | 57
 Aurorafalter | https://images.phylopic.org/images/7c15898f-a80c-4f2b-bac5-07a187782879/raster/1024x689.png | Q322180 | 56
-Europäischer Hausen | https://images.phylopic.org/images/cd7e54b4-aff4-48c8-9159-c8977ff07717/raster/1024x228.png | Q191816 | 56
 Zwergmaus | https://images.phylopic.org/images/86f343d4-5c25-45b7-9547-8ae0bdb66753/raster/1024x544.png | Q209516 | 56
 Javaneraffe | https://images.phylopic.org/images/d98c79cf-4ca5-4af8-91d2-9a3e51617360/raster/876x1024.png | Q301676 | 56
 Riesenotter | https://images.phylopic.org/images/1ff6d0be-3c7a-4908-8125-ff5eb879e1e0/raster/1024x405.png | Q83774 | 56
@@ -373,9 +370,9 @@ Kurzschnabeligel | https://images.phylopic.org/images/6885c062-5deb-4ebf-a481-75
 Waldrapp | https://images.phylopic.org/images/3bb0928f-f9d2-4163-b0ce-7a1b58e3a47a/raster/1024x803.png | Q245414 | 56
 Rötelschwalbe | https://images.phylopic.org/images/0db9dc73-47d8-4357-9366-6d45d5fdb5d7/raster/1024x641.png | Q27075446 | 56
 Hyazinthara | https://images.phylopic.org/images/0e752edb-ec92-4f5e-b988-2b22566a196e/raster/713x1536.png | Q463154 | 56
+Europäischer Hausen | https://images.phylopic.org/images/cd7e54b4-aff4-48c8-9159-c8977ff07717/raster/1024x228.png | Q191816 | 56
 Saharakragentrappe | https://images.phylopic.org/images/4291fa38-2fbd-4b3e-970c-ee8a937e4f4d/raster/1024x789.png | Q290871 | 56
 Falkenraubmöwe | https://images.phylopic.org/images/b828fa30-3190-4198-b304-d6599c1e2ae1/raster/1024x643.png | Q216921 | 56
-Kleiner Kohlweißling | https://images.phylopic.org/images/fbe94261-7748-47f3-8ee3-a4eebdefd132/raster/1024x745.png | Q27653 | 55
 Andenschakal | https://images.phylopic.org/images/8b28eac0-15fc-4a3d-89c5-a6fcbd141a4a/raster/468x271.png | Q373558 | 55
 Zwergfledermaus | https://images.phylopic.org/images/fb007db0-cc86-4215-afdd-18f954244e2f/raster/1001x1024.png | Q176901 | 55
 Tschiru | https://images.phylopic.org/images/276215b5-957c-46dd-a24b-881b4545576c/raster/819x1164.png | Q272293 | 55
@@ -384,6 +381,7 @@ Rötelmaus | https://images.phylopic.org/images/f7d6d04c-73fa-4bf3-8c94-48134e68
 Kob | https://images.phylopic.org/images/09f7932f-74d5-4376-a6b0-c413d23dc487/raster/1024x793.png | Q237267 | 55
 Homo antecessor | https://images.phylopic.org/images/f36c3c31-8b66-4413-a39f-a2b2b422e7ff/raster/353x1536.png | Q310846 | 55
 Schneeschuhhase | https://images.phylopic.org/images/8e61e166-11f4-4377-a923-9b5b597b6eba/raster/1024x1018.png | Q81063 | 55
+Kleiner Kohlweißling | https://images.phylopic.org/images/fbe94261-7748-47f3-8ee3-a4eebdefd132/raster/1024x745.png | Q27653 | 55
 Helmkasuar | https://images.phylopic.org/images/6fe53db2-831d-47c4-84db-34b7b429cc40/raster/979x1024.png | Q375790 | 55
 Meerechse | https://images.phylopic.org/images/0da59be7-20cc-4bbe-ae22-41f169350adb/raster/1024x602.png | Q208796 | 55
 Waldeidechse | https://images.phylopic.org/images/b471c37e-8e9e-4ef2-a486-1fdee807b85a/raster/992x1226.png | Q204061 | 55
@@ -426,8 +424,8 @@ Australopithecus africanus | https://images.phylopic.org/images/b384f4f0-49fe-43
 Dickhornschaf | https://images.phylopic.org/images/b7344c53-6115-49cf-836d-ae71cc3853a8/raster/1022x769.png | Q189466 | 51
 Bergtapir | https://images.phylopic.org/images/8f6b8802-52f9-4f16-8429-0b86ea4a4aa8/raster/1024x585.png | Q223960 | 51
 Ulmer Münster | UlmerMünsterSilhouette.svg | Q44562 | 51
-Taubenschwänzchen | https://images.phylopic.org/images/e832d984-0983-4aee-a6e4-2ff344d3ba93/raster/1024x693.png | Q369034 | 50
 Trauermantel | https://images.phylopic.org/images/ec822d7d-ef19-4652-b81d-0de952369fbd/raster/1024x657.png | Q503989 | 50
+Taubenschwänzchen | https://images.phylopic.org/images/e832d984-0983-4aee-a6e4-2ff344d3ba93/raster/1024x693.png | Q369034 | 50
 Hauhechel-Bläuling | https://images.phylopic.org/images/5aeaf558-3c48-4173-83b4-dbf2846f8d75/raster/1024x619.png | Q161533 | 50
 Pfauenaugenbuntbarsch | https://images.phylopic.org/images/6bd78a77-2da1-4c56-ada0-162ce7e3a95a/raster/1024x565.png | Q3442 | 50
 Kahlhechte | https://images.phylopic.org/images/c957bd69-9ca4-465e-b86e-f28824ab739d/raster/1024x251.png | Q491934 | 50
