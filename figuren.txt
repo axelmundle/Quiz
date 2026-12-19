@@ -1,138 +1,1375 @@
 # Automatisch erzeugt von tools/figuren.py (Daten: Wikidata). Bilder sucht das Quiz beim Anzeigen auf Wikipedia.
 # Nicht von Hand bearbeiten – Änderungen werden beim nächsten Lauf überschrieben.
 
-Feirefiz | Figuren/Bücher, Schwierigkeit/leicht | de:Feirefiz
-Myron-Bolitar-Reihe | Figuren/Bücher, Schwierigkeit/leicht | de:Myron-Bolitar-Reihe
-Francus | Figuren/Bücher, Schwierigkeit/leicht | de:Francus
-Marcus Didius Falco | Figuren/Bücher, Schwierigkeit/leicht | de:Marcus Didius Falco
-Dr. Donald „Ducky“ Mallard | Figuren/Serien, Schwierigkeit/leicht | de:Dr. Donald „Ducky“ Mallard
-Timothy McGee | Figuren/Serien, Schwierigkeit/leicht | de:Timothy McGee
-Johann Gambolputty | Figuren/Serien, Schwierigkeit/leicht | de:Johann Gambolputty
-Warlord | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Warlord (Comicserie)
-Catherine Tramell | Figuren/Filme, Schwierigkeit/leicht | de:Catherine Tramell
-Lady Death | Figuren/Comics, Schwierigkeit/leicht | de:Lady Death
-Funky Kong | Figuren/Videospiele, Schwierigkeit/leicht | de:Funky Kong
-Itsuki Koizumi | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Itsuki Koizumi
-Älteste | Figuren/Bücher, Schwierigkeit/leicht | de:Älteste (Apokalypse)
-Giv | Figuren/Bücher, Schwierigkeit/leicht | de:Giv
-Djadjaemanch | Figuren/Bücher, Schwierigkeit/leicht | de:Djadjaemanch
-Sexton Blake | Figuren/Bücher, Schwierigkeit/leicht | de:Sexton Blake
-Maxim Kammerer | Figuren/Bücher, Schwierigkeit/leicht | de:Maxim Kammerer
-Bran Mak Morn | Figuren/Bücher, Schwierigkeit/leicht | de:Bran Mak Morn
-Lord Emsworth | Figuren/Bücher, Schwierigkeit/leicht | de:Lord Emsworth
-Denethor | Figuren/Bücher, Schwierigkeit/mittel | de:Denethor
-Dunyazad | Figuren/Bücher, Schwierigkeit/mittel | de:Dunyazad
-Räuber Hotzenplotz | Figuren/Bücher, Schwierigkeit/mittel | de:Räuber Hotzenplotz
-Fliegelflagel | Figuren/Bücher, Schwierigkeit/mittel | de:Fliegelflagel
-Schnatterrind | Figuren/Bücher, Schwierigkeit/mittel | de:Schnatterrind
-Brangaine | Figuren/Bücher, Schwierigkeit/mittel | de:Brangaine
-Mr. Blobby | Figuren/Serien, Schwierigkeit/leicht | de:Mr. Blobby
-Noonien Soong | Figuren/Serien, Schwierigkeit/leicht | de:Noonien Soong
-Saru | Figuren/Serien, Schwierigkeit/leicht | de:Saru
-Icheb | Figuren/Serien, Schwierigkeit/leicht | de:Icheb
-Todd Alquist | Figuren/Serien, Schwierigkeit/leicht | de:Todd Alquist
-Jesse Stone | Figuren/Serien, Schwierigkeit/leicht | de:Jesse Stone (Romanfigur)
-Winn Adami | Figuren/Serien, Schwierigkeit/leicht | de:Winn Adami
-The Sandman | Figuren/Serien, Schwierigkeit/mittel | de:The Sandman (Comicreihe 1939)
-Hugh Culber | Figuren/Serien, Schwierigkeit/mittel | de:Hugh Culber
-Jack McCoy | Figuren/Serien, Schwierigkeit/mittel | de:Jack McCoy
-Guido Brunetti | Figuren/Serien, Schwierigkeit/mittel | de:Guido Brunetti
-Francis Griffin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Francis Griffin
-Tom Tucker | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Tom Tucker
-Eleanor Abernathy | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Eleanor Abernathy
-Mecki | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Mecki
-Pow Wow Smith | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Pow Wow Smith
-Beans | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Beans (Zeichentrickfigur)
-Manchester Black | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Manchester Black
-Slam Bradley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Slam Bradley
-Petra | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Petra (Maskottchen)
-Detective Chimp | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Detective Chimp
-Black Spider | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Black Spider
-Condorito | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Condorito
-Carter Pewterschmidt | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Carter Pewterschmidt
-Kiki Erpel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Kiki Erpel
-Goofy Gophers | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Goofy Gophers
-Elpidio Valdés | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Elpidio Valdés
-Max Cady | Figuren/Filme, Schwierigkeit/leicht | de:Max Cady
-Mitch Rapp | Figuren/Filme, Schwierigkeit/leicht | de:Mitch Rapp
-Batzarro | Figuren/Comics, Schwierigkeit/leicht | de:Batzarro
-Dieter Düsentrieb | Figuren/Comics, Schwierigkeit/leicht | de:Dieter Düsentrieb
-Tom Strong | Figuren/Comics, Schwierigkeit/leicht | de:Tom Strong
-Resurrection Man | Figuren/Comics, Schwierigkeit/leicht | de:Resurrection Man
-Lone Sloane | Figuren/Comics, Schwierigkeit/mittel | de:Lone Sloane
-Doktor Solar | Figuren/Comics, Schwierigkeit/mittel | de:Doktor Solar
-Tarkan | Figuren/Comics, Schwierigkeit/mittel | de:Tarkan (Comic)
-Hexley | Figuren/Videospiele, Schwierigkeit/leicht | de:Hexley
-Luke Triton | Figuren/Videospiele, Schwierigkeit/leicht | de:Luke Triton
-Tiny Kong | Figuren/Videospiele, Schwierigkeit/leicht | de:Tiny Kong
-Prof. I. Gidd | Figuren/Videospiele, Schwierigkeit/leicht | de:Prof. I. Gidd
-Gutemine | Figuren/Videospiele, Schwierigkeit/leicht | de:Gutemine
-Candy Kong | Figuren/Videospiele, Schwierigkeit/mittel | de:Candy Kong
-Wrinkly Kong | Figuren/Videospiele, Schwierigkeit/mittel | de:Wrinkly Kong
-Nscho-tschi | Figuren/Bücher, Schwierigkeit/mittel | de:Nscho-tschi
-Malvina | Figuren/Bücher, Schwierigkeit/mittel | de:Malvina (Ossian)
-Jean-Baptiste Adamsberg | Figuren/Bücher, Schwierigkeit/mittel | de:Jean-Baptiste Adamsberg
-Shiji Niangniang | Figuren/Bücher, Schwierigkeit/mittel | de:Shiji Niangniang
-Albion | Figuren/Bücher, Schwierigkeit/mittel | de:Albion (William Blake)
-Marah Durimeh | Figuren/Bücher, Schwierigkeit/schwer | de:Marah Durimeh
-Ubaoner | Figuren/Bücher, Schwierigkeit/schwer | de:Ubaoner
-Xavier Harkonnen | Figuren/Bücher, Schwierigkeit/schwer | de:Xavier Harkonnen
-Klara Sesemann | Figuren/Bücher, Schwierigkeit/schwer | de:Klara Sesemann
-Fuchur | Figuren/Bücher, Schwierigkeit/schwer | de:Fuchur
-Jerry Cornelius | Figuren/Bücher, Schwierigkeit/schwer | de:Jerry Cornelius
-Hassling-Ketling of Elgin | Figuren/Bücher, Schwierigkeit/schwer | de:Hassling-Ketling of Elgin
-Kati | Figuren/Bücher, Schwierigkeit/schwer | de:Kati (Buchreihe)
-Roderick Alleyn | Figuren/Bücher, Schwierigkeit/schwer | de:Roderick Alleyn
-Isolde | Figuren/Bücher, Schwierigkeit/schwer | de:Isolde (Tristan-Sage)
-Bob Morane | Figuren/Serien, Schwierigkeit/mittel | de:Bob Morane
-Thomas Magnum | Figuren/Serien, Schwierigkeit/mittel | de:Thomas Magnum
-Josef Matula | Figuren/Serien, Schwierigkeit/mittel | de:Josef Matula
-Gabriel Lorca | Figuren/Serien, Schwierigkeit/mittel | de:Gabriel Lorca
-Leon Vance | Figuren/Serien, Schwierigkeit/mittel | de:Leon Vance
-Stringfellow „Huckleberry“ Hawke | Figuren/Serien, Schwierigkeit/mittel | de:Stringfellow „Huckleberry“ Hawke
-Jimmy Palmer | Figuren/Serien, Schwierigkeit/schwer | de:Jimmy Palmer
-Kelex | Figuren/Serien, Schwierigkeit/schwer | de:Kelex
-Lady Penelope Creighton-Ward | Figuren/Serien, Schwierigkeit/schwer | de:Lady Penelope Creighton-Ward
-Käpt’n Blaubär | Figuren/Serien, Schwierigkeit/schwer | de:Käpt’n Blaubär
-Vera Rossakoff | Figuren/Serien, Schwierigkeit/schwer | de:Vera Rossakoff
-Misery Bear | Figuren/Serien, Schwierigkeit/schwer | de:Misery Bear
-Clown Ferdinand | Figuren/Serien, Schwierigkeit/schwer | de:Clown Ferdinand
+Micky Maus | Figuren/Videospiele, Schwierigkeit/leicht | de:Micky Maus
+Sherlock Holmes | Figuren/Serien, Schwierigkeit/leicht | de:Sherlock Holmes
+Weihnachtsmann | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Weihnachtsmann
+Spider-Man | Figuren/Videospiele, Schwierigkeit/leicht | de:Spider-Man
+Rama | Figuren/Bücher, Schwierigkeit/leicht | de:Rama (Mythologie)
+Batman | Figuren/Videospiele, Schwierigkeit/leicht | de:Batman
+Superman | Figuren/Videospiele, Schwierigkeit/leicht | de:Superman
+Donald Duck | Figuren/Videospiele, Schwierigkeit/leicht | de:Donald Duck
+Wonder Woman | Figuren/Videospiele, Schwierigkeit/leicht | de:Wonder Woman
+Gilgamesch | Figuren/Videospiele, Schwierigkeit/leicht | de:Gilgamesch
+Robin Hood | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Robin Hood
+Mario | Figuren/Videospiele, Schwierigkeit/leicht | de:Mario (Computerspielfigur)
+Hulk | Figuren/Videospiele, Schwierigkeit/leicht | de:Hulk (Comic)
+Hanuman | Figuren/Bücher, Schwierigkeit/leicht | de:Hanuman
+Pu der Bär | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Pu der Bär
+Harry Potter | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Harry Potter (Romanfigur)
+Homer Simpson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Homer Simpson
+Aeneas | Figuren/Bücher, Schwierigkeit/leicht | de:Aeneas
+Darth Vader | Figuren/Videospiele, Schwierigkeit/leicht | de:Darth Vader
+Iron Man | Figuren/Videospiele, Schwierigkeit/leicht | de:Iron Man
+Pikachu | Figuren/Videospiele, Schwierigkeit/leicht | de:Pikachu
+Heilige Drei Könige | Figuren/Bücher, Schwierigkeit/leicht | de:Heilige Drei Könige
+Albus Dumbledore | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Albus Dumbledore
+Hermine Granger | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Hermine Granger
+Minnie Maus | Figuren/Videospiele, Schwierigkeit/leicht | de:Minnie Maus
+Garuda | Figuren/Bücher, Schwierigkeit/leicht | de:Garuda
+Captain America | Figuren/Videospiele, Schwierigkeit/leicht | de:Captain America
+Arjuna | Figuren/Bücher, Schwierigkeit/leicht | de:Arjuna (Mythologie)
+Ron Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Ron Weasley
+Tarzan | Figuren/Filme, Schwierigkeit/leicht | de:Tarzan
+Pandora | Figuren/Bücher, Schwierigkeit/leicht | de:Pandora
+Lord Voldemort | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Lord Voldemort
+Ungeheuer von Loch Ness | Figuren/Comics, Schwierigkeit/leicht | de:Ungeheuer von Loch Ness
+Peter Pan | Figuren/Serien, Schwierigkeit/leicht | de:Peter Pan
+Jack Sparrow | Figuren/Videospiele, Schwierigkeit/leicht | de:Jack Sparrow
+Antichrist | Figuren/Bücher, Schwierigkeit/leicht | de:Antichrist
+Severus Snape | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Severus Snape
+Gandalf | Figuren/Filme, Schwierigkeit/leicht | de:Gandalf
+Maitreya | Figuren/Bücher, Schwierigkeit/leicht | de:Maitreya
+Bart Simpson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Bart Simpson
+Bugs Bunny | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Bugs Bunny
+Yoda | Figuren/Videospiele, Schwierigkeit/leicht | de:Yoda (Star-Wars-Figur)
+Joker | Figuren/Videospiele, Schwierigkeit/leicht | de:Joker (Comicfigur)
+Hercule Poirot | Figuren/Serien, Schwierigkeit/leicht | de:Hercule Poirot
+Popeye | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Popeye
+Pinocchio | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Pinocchio
+Luke Skywalker | Figuren/Videospiele, Schwierigkeit/leicht | de:Luke Skywalker
+Rubeus Hagrid | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Rubeus Hagrid
+Hagar | Figuren/Filme, Schwierigkeit/leicht | de:Hagar
+Leia Organa | Figuren/Videospiele, Schwierigkeit/leicht | de:Leia Organa
+Sonic the Hedgehog | Figuren/Videospiele, Schwierigkeit/leicht | de:Sonic the Hedgehog (Computerspielfigur)
+Goofy | Figuren/Videospiele, Schwierigkeit/leicht | de:Goofy
+Obi-Wan Kenobi | Figuren/Videospiele, Schwierigkeit/leicht | de:Obi-Wan Kenobi (Star-Wars-Figur)
+Wolverine | Figuren/Videospiele, Schwierigkeit/leicht | de:Wolverine (Comicfigur)
+Naruto Uzumaki | Figuren/Videospiele, Schwierigkeit/leicht | de:Naruto Uzumaki
+Indiana Jones | Figuren/Videospiele, Schwierigkeit/leicht | de:Indiana Jones
+Dr. Watson | Figuren/Serien, Schwierigkeit/leicht | de:Dr. Watson
+Bilbo Beutlin | Figuren/Filme, Schwierigkeit/leicht | de:Bilbo Beutlin
+Uncle Sam | Figuren/Comics, Schwierigkeit/leicht | de:Uncle Sam
+Thor | Figuren/Comics, Schwierigkeit/leicht | de:Thor (Comic)
+Tux | Figuren/Videospiele, Schwierigkeit/leicht | de:Tux (Maskottchen)
+Graf Dracula | Figuren/Videospiele, Schwierigkeit/leicht | de:Graf Dracula
+Pippi Langstrumpf | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Pippi Langstrumpf
+Sauron | Figuren/Filme, Schwierigkeit/leicht | de:Sauron (Mittelerde)
+Draco Malfoy | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Draco Malfoy
+Pluto | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Pluto (Disney)
+Marge Simpson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Marge Simpson
+Godzilla | Figuren/Filme, Schwierigkeit/leicht | de:Godzilla
+Frodo Beutlin | Figuren/Filme, Schwierigkeit/leicht | de:Frodo Beutlin
+Merlin | Figuren/Filme, Schwierigkeit/leicht | de:Merlin
+Daisy Duck | Figuren/Videospiele, Schwierigkeit/leicht | de:Daisy Duck
+Väterchen Frost | Figuren/Bücher, Schwierigkeit/leicht | de:Väterchen Frost
+Don Juan | Figuren/Filme, Schwierigkeit/leicht | de:Don Juan
+Catwoman | Figuren/Videospiele, Schwierigkeit/leicht | de:Catwoman
+Deadpool | Figuren/Videospiele, Schwierigkeit/leicht | de:Deadpool (Comicfigur)
+Scheherazade | Figuren/Bücher, Schwierigkeit/leicht | de:Scheherazade
+Lisa Simpson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Lisa Simpson
+Daredevil | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Daredevil (Comic)
+Dagobert Duck | Figuren/Videospiele, Schwierigkeit/leicht | de:Dagobert Duck
+Han Solo | Figuren/Videospiele, Schwierigkeit/leicht | de:Han Solo
+King Kong | Figuren/Videospiele, Schwierigkeit/leicht | de:King Kong
+Sindbad | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Sindbad
+Minerva McGonagall | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Minerva McGonagall
+Daffy Duck | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Daffy Duck
+Aragorn | Figuren/Filme, Schwierigkeit/leicht | de:Aragorn (Mittelerde)
+Osterhase | Figuren/Comics, Schwierigkeit/leicht | de:Osterhase
+Palpatine | Figuren/Videospiele, Schwierigkeit/leicht | de:Palpatine
+Luigi | Figuren/Videospiele, Schwierigkeit/leicht | de:Luigi (Computerspielfigur)
+Hannibal Lecter | Figuren/Serien, Schwierigkeit/leicht | de:Hannibal Lecter
+Maggie Simpson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Maggie Simpson
+The Flash | Figuren/Comics, Schwierigkeit/leicht | de:The Flash
+Gollum | Figuren/Videospiele, Schwierigkeit/leicht | de:Gollum (Mittelerde)
+C-3PO | Figuren/Videospiele, Schwierigkeit/leicht | de:C-3PO
+Padmé Amidala | Figuren/Videospiele, Schwierigkeit/leicht | de:Padmé Amidala
+Hatsune Miku | Figuren/Videospiele, Schwierigkeit/leicht | de:Hatsune Miku
+Miss Marple | Figuren/Serien, Schwierigkeit/leicht | de:Miss Marple
+Fauststoff | Figuren/Bücher, Schwierigkeit/leicht | de:Fauststoff
+Sirius Black | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Sirius Black
+Legolas | Figuren/Filme, Schwierigkeit/leicht | de:Legolas
+Smaug | Figuren/Videospiele, Schwierigkeit/leicht | de:Smaug (Tolkien)
+Lara Croft | Figuren/Videospiele, Schwierigkeit/leicht | de:Lara Croft
+Conan der Cimmerier | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Conan der Cimmerier
+Chewbacca | Figuren/Videospiele, Schwierigkeit/leicht | de:Chewbacca
+Prinzessin Peach | Figuren/Videospiele, Schwierigkeit/leicht | de:Prinzessin Peach
+Stephen Strange | Figuren/Serien, Schwierigkeit/leicht | de:Stephen Strange
+Kubera | Figuren/Bücher, Schwierigkeit/leicht | de:Kubera
+Betty Boop | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Betty Boop
+Qui-Gon Jinn | Figuren/Videospiele, Schwierigkeit/leicht | de:Qui-Gon Jinn
+Aquaman | Figuren/Videospiele, Schwierigkeit/leicht | de:Aquaman
+Sun Wukong | Figuren/Videospiele, Schwierigkeit/leicht | de:Sun Wukong
+Galadriel | Figuren/Serien, Schwierigkeit/leicht | de:Galadriel
+Wikipedia:Wikipe-tan | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Wikipedia:Wikipe-tan
+Mephistopheles | Figuren/Bücher, Schwierigkeit/leicht | de:Mephistopheles
+Daddschāl | Figuren/Bücher, Schwierigkeit/leicht | de:Daddschāl
+Snoopy | Figuren/Comics, Schwierigkeit/leicht | de:Snoopy (Peanuts)
+R2-D2 | Figuren/Videospiele, Schwierigkeit/leicht | de:R2-D2
+Charles Francis Xavier | Figuren/Videospiele, Schwierigkeit/leicht | de:Charles Francis Xavier
+Harley Quinn | Figuren/Videospiele, Schwierigkeit/leicht | de:Harley Quinn
+Ash Ketchum | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Ash Ketchum
+Lancelot | Figuren/Bücher, Schwierigkeit/leicht | de:Lancelot
+Ginny Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Ginny Weasley
+Zorro | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Zorro
+SpongeBob Schwammkopf | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:SpongeBob Schwammkopf (Figur)
+Mace Windu | Figuren/Videospiele, Schwierigkeit/leicht | de:Mace Windu
+Freddy Krueger | Figuren/Videospiele, Schwierigkeit/leicht | de:Freddy Krueger
+Monkey D. Ruffy | Figuren/Videospiele, Schwierigkeit/leicht | de:Monkey D. Ruffy
+Vito Corleone | Figuren/Videospiele, Schwierigkeit/leicht | de:Vito Corleone
+Saruman | Figuren/Videospiele, Schwierigkeit/leicht | de:Saruman
+Bowser | Figuren/Videospiele, Schwierigkeit/leicht | de:Bowser (Computerspielfigur)
+Grendel | Figuren/Bücher, Schwierigkeit/leicht | de:Grendel
+Luna Lovegood | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Luna Lovegood
+Tscheburaschka | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Tscheburaschka
+Black Panther | Figuren/Comics, Schwierigkeit/leicht | de:Black Panther (Comic)
+Donkey Kong | Figuren/Videospiele, Schwierigkeit/leicht | de:Donkey Kong
+Green Arrow | Figuren/Videospiele, Schwierigkeit/leicht | de:Green Arrow
+Scarlet Witch | Figuren/Videospiele, Schwierigkeit/leicht | de:Scarlet Witch
+Professor Moriarty | Figuren/Serien, Schwierigkeit/leicht | de:Professor Moriarty
+James Bond | Figuren/Serien, Schwierigkeit/leicht | de:James Bond
+Arsène Lupin | Figuren/Serien, Schwierigkeit/leicht | de:Arsène Lupin
+Lakshmana | Figuren/Bücher, Schwierigkeit/leicht | de:Lakshmana
+Felix the Cat | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Felix the Cat
+Remus Lupin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Remus Lupin
+Obelix | Figuren/Filme, Schwierigkeit/leicht | de:Obelix
+Arwen | Figuren/Filme, Schwierigkeit/leicht | de:Arwen
+Punisher | Figuren/Videospiele, Schwierigkeit/leicht | de:Punisher
+Two-Face | Figuren/Videospiele, Schwierigkeit/leicht | de:Two-Face
+Robert Langdon | Figuren/Videospiele, Schwierigkeit/leicht | de:Robert Langdon
+Chang’e | Figuren/Serien, Schwierigkeit/leicht | de:Chang’e
+Elrond | Figuren/Serien, Schwierigkeit/leicht | de:Elrond
+Morgan le Fay | Figuren/Bücher, Schwierigkeit/leicht | de:Morgan le Fay
+Rostam | Figuren/Bücher, Schwierigkeit/leicht | de:Rostam (Schāhnāme)
+Neville Longbottom | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Neville Longbottom
+Großer Bruder | Figuren/Filme, Schwierigkeit/leicht | de:Großer Bruder
+Samweis Gamdschie | Figuren/Filme, Schwierigkeit/leicht | de:Samweis Gamdschie
+Darth Maul | Figuren/Videospiele, Schwierigkeit/leicht | de:Darth Maul
+Yoshi | Figuren/Videospiele, Schwierigkeit/leicht | de:Yoshi (Computerspielfigur)
+Momotarō | Figuren/Bücher, Schwierigkeit/leicht | de:Momotarō
+Gimli | Figuren/Filme, Schwierigkeit/leicht | de:Gimli (Mittelerde)
+Lex Luthor | Figuren/Videospiele, Schwierigkeit/leicht | de:Lex Luthor
+Melkor | Figuren/Bücher, Schwierigkeit/leicht | de:Melkor
+Snegurotschka | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Snegurotschka
+Cedric Diggory | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Cedric Diggory
+Batgirl | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Batgirl
+Dolores Umbridge | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Dolores Umbridge
+Bellatrix Lestrange | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Bellatrix Lestrange
+Charlie Braun | Figuren/Comics, Schwierigkeit/leicht | de:Charlie Braun
+Kermit, der Frosch | Figuren/Videospiele, Schwierigkeit/leicht | de:Kermit, der Frosch
+Count Dooku | Figuren/Videospiele, Schwierigkeit/leicht | de:Count Dooku
+Gordon Freeman | Figuren/Videospiele, Schwierigkeit/leicht | de:Gordon Freeman (Computerspielfigur)
+Jean-Luc Picard | Figuren/Videospiele, Schwierigkeit/leicht | de:Jean-Luc Picard
+Wario | Figuren/Videospiele, Schwierigkeit/leicht | de:Wario
+Phoebe Buffay | Figuren/Serien, Schwierigkeit/leicht | de:Phoebe Buffay
+Chandler Bing | Figuren/Serien, Schwierigkeit/leicht | de:Chandler Bing
+Guanyin | Figuren/Serien, Schwierigkeit/leicht | de:Guanyin
+Ronald McDonald | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Ronald McDonald
+Eric Cartman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Eric Cartman
+Patrick Star | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Patrick Star
+Woody Woodpecker | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Woody Woodpecker
+Boromir | Figuren/Filme, Schwierigkeit/leicht | de:Boromir
+Doctor Doom | Figuren/Videospiele, Schwierigkeit/leicht | de:Doctor Doom (Comic)
+Slender Man | Figuren/Videospiele, Schwierigkeit/leicht | de:Slender Man
+Danica Patrick | Figuren/Videospiele, Schwierigkeit/leicht | de:Danica Patrick
+TARDIS | Figuren/Serien, Schwierigkeit/leicht | de:TARDIS
+Robin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Robin (Batman)
+Thaddäus Tentakel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Thaddäus Tentakel
+Kylo Ren | Figuren/Filme, Schwierigkeit/leicht | de:Kylo Ren
+Gawain | Figuren/Filme, Schwierigkeit/leicht | de:Gawain
+Boba Fett | Figuren/Videospiele, Schwierigkeit/leicht | de:Boba Fett (Star Wars)
+Riddler | Figuren/Videospiele, Schwierigkeit/leicht | de:Riddler
+Miles Tails Prower | Figuren/Videospiele, Schwierigkeit/leicht | de:Miles Tails Prower
+Grüner Kobold | Figuren/Videospiele, Schwierigkeit/leicht | de:Grüner Kobold
+Monica Geller | Figuren/Serien, Schwierigkeit/leicht | de:Monica Geller
+Eru Ilúvatar | Figuren/Bücher, Schwierigkeit/leicht | de:Eru Ilúvatar
+Kshitigarbha | Figuren/Bücher, Schwierigkeit/leicht | de:Kshitigarbha
+Charles Montgomery Burns | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Charles Montgomery Burns
+Peter Griffin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Peter Griffin (Trickfigur)
+Abraham Simpson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Abraham Simpson
+Schweinchen Dick | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Schweinchen Dick
+Silver Surfer | Figuren/Videospiele, Schwierigkeit/leicht | de:Silver Surfer
+James T. Kirk | Figuren/Videospiele, Schwierigkeit/leicht | de:James T. Kirk
+Magneto | Figuren/Videospiele, Schwierigkeit/leicht | de:Magneto (Comicfigur)
+Ichigo Kurosaki | Figuren/Videospiele, Schwierigkeit/leicht | de:Ichigo Kurosaki
+Dr. Eggman | Figuren/Videospiele, Schwierigkeit/leicht | de:Dr. Eggman
+Paddington Bär | Figuren/Videospiele, Schwierigkeit/leicht | de:Paddington Bär
+Thorin Eichenschild | Figuren/Videospiele, Schwierigkeit/leicht | de:Thorin Eichenschild (Mittelerde)
+Joey Tribbiani | Figuren/Serien, Schwierigkeit/leicht | de:Joey Tribbiani
+Mycroft Holmes | Figuren/Serien, Schwierigkeit/leicht | de:Mycroft Holmes
+Abraham van Helsing | Figuren/Serien, Schwierigkeit/leicht | de:Abraham van Helsing
+Abhimanyu | Figuren/Bücher, Schwierigkeit/leicht | de:Abhimanyu
+Dschamschid | Figuren/Bücher, Schwierigkeit/leicht | de:Dschamschid
+Ahsoka Tano | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Ahsoka Tano
+Cho Chang | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Cho Chang
+Lily Potter | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Lily Potter
+Tweety | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Tweety
+HAL 9000 | Figuren/Filme, Schwierigkeit/leicht | de:HAL 9000
+Supergirl | Figuren/Comics, Schwierigkeit/leicht | de:Supergirl (Comic)
+Kater Karlo | Figuren/Videospiele, Schwierigkeit/leicht | de:Kater Karlo
+Grievous | Figuren/Videospiele, Schwierigkeit/leicht | de:Grievous
+Poison Ivy | Figuren/Videospiele, Schwierigkeit/leicht | de:Poison Ivy (Comics)
+Captain Marvel | Figuren/Videospiele, Schwierigkeit/leicht | de:Captain Marvel (DC Comics)
+Zwarte Piet | Figuren/Serien, Schwierigkeit/leicht | de:Zwarte Piet
+Peregrin Tuk | Figuren/Serien, Schwierigkeit/leicht | de:Peregrin Tuk
+Sheldon Cooper | Figuren/Serien, Schwierigkeit/leicht | de:Sheldon Cooper
+Der Doktor | Figuren/Serien, Schwierigkeit/leicht | de:Der Doktor
+Kapitän Nemo | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Kapitän Nemo
+Yuki-onna | Figuren/Bücher, Schwierigkeit/leicht | de:Yuki-onna
+Maigret | Figuren/Bücher, Schwierigkeit/leicht | de:Maigret
+Kapitän Haddock | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Kapitän Haddock
+Kyle Broflovski | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Kyle Broflovski
+Isildur | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Isildur
+Faramir | Figuren/Filme, Schwierigkeit/leicht | de:Faramir
+Ra’s al Ghul | Figuren/Videospiele, Schwierigkeit/leicht | de:Ra’s al Ghul
+Lois Lane | Figuren/Videospiele, Schwierigkeit/leicht | de:Lois Lane
+Terminator | Figuren/Videospiele, Schwierigkeit/leicht | de:Terminator (Filmfigur)
+Walter White | Figuren/Serien, Schwierigkeit/leicht | de:Walter White (Breaking Bad)
+Philip Marlowe | Figuren/Serien, Schwierigkeit/leicht | de:Philip Marlowe
+Anansi | Figuren/Bücher, Schwierigkeit/leicht | de:Anansi
+Feanor | Figuren/Bücher, Schwierigkeit/leicht | de:Feanor
+Uta-napišti | Figuren/Bücher, Schwierigkeit/leicht | de:Uta-napišti
+Galahad | Figuren/Bücher, Schwierigkeit/leicht | de:Galahad
+Lucius Malfoy | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Lucius Malfoy
+Molly Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Molly Weasley
+Rudolph, the Red-Nosed Reindeer | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Rudolph, the Red-Nosed Reindeer
+Sandy Cheeks | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Sandy Cheeks
+Jason Voorhees | Figuren/Filme, Schwierigkeit/leicht | de:Jason Voorhees
+Éowyn | Figuren/Filme, Schwierigkeit/leicht | de:Éowyn
+Théoden | Figuren/Filme, Schwierigkeit/leicht | de:Théoden
+Nick Fury | Figuren/Comics, Schwierigkeit/leicht | de:Nick Fury
+Jar Jar Binks | Figuren/Videospiele, Schwierigkeit/mittel | de:Jar Jar Binks
+Bane | Figuren/Videospiele, Schwierigkeit/mittel | de:Bane (Comic)
+Aang | Figuren/Videospiele, Schwierigkeit/mittel | de:Aang
+Pinguin | Figuren/Videospiele, Schwierigkeit/mittel | de:Pinguin (Comicfigur)
+Link | Figuren/Videospiele, Schwierigkeit/mittel | de:Link (Computerspielfigur)
+Asterix | Figuren/Videospiele, Schwierigkeit/mittel | de:Asterix (Comicfigur)
+Shadow the Hedgehog | Figuren/Videospiele, Schwierigkeit/mittel | de:Shadow the Hedgehog
+Frankensteins Monster | Figuren/Serien, Schwierigkeit/leicht | de:Frankensteins Monster
+Irene Adler | Figuren/Serien, Schwierigkeit/leicht | de:Irene Adler
+C. Auguste Dupin | Figuren/Bücher, Schwierigkeit/leicht | de:C. Auguste Dupin
+Shantanu | Figuren/Bücher, Schwierigkeit/leicht | de:Shantanu
+Ossian | Figuren/Bücher, Schwierigkeit/leicht | de:Ossian (Person)
+Humpty Dumpty | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Humpty Dumpty
+Nymphadora Tonks | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Nymphadora Tonks
+Meriadoc Brandybock | Figuren/Filme, Schwierigkeit/leicht | de:Meriadoc Brandybock
+Tinkerbell | Figuren/Comics, Schwierigkeit/leicht | de:Tinkerbell (Fiktive Figur)
+Pepe der Frosch | Figuren/Comics, Schwierigkeit/leicht | de:Pepe der Frosch
+Jabba der Hutte | Figuren/Videospiele, Schwierigkeit/mittel | de:Jabba der Hutte
+Jango Fett | Figuren/Videospiele, Schwierigkeit/mittel | de:Jango Fett
+Lando Calrissian | Figuren/Videospiele, Schwierigkeit/mittel | de:Lando Calrissian
+Lorenor Zorro | Figuren/Videospiele, Schwierigkeit/mittel | de:Lorenor Zorro
+Ned Flanders | Figuren/Videospiele, Schwierigkeit/mittel | de:Ned Flanders
+Ross Geller | Figuren/Serien, Schwierigkeit/leicht | de:Ross Geller
+Blade | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Blade (Comic)
+Fingolfin | Figuren/Bücher, Schwierigkeit/leicht | de:Fingolfin
+Fereydūn | Figuren/Bücher, Schwierigkeit/leicht | de:Fereydūn
+Luna | Figuren/Bücher, Schwierigkeit/leicht | de:Luna
+Bill Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Bill Weasley
+Horace Slughorn | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Horace Slughorn
+Alastor Moody | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Alastor Moody
+Thranduil | Figuren/Filme, Schwierigkeit/leicht | de:Thranduil
+Éomer | Figuren/Filme, Schwierigkeit/leicht | de:Éomer
+Martian Manhunter | Figuren/Videospiele, Schwierigkeit/mittel | de:Martian Manhunter
+Jason Bourne | Figuren/Videospiele, Schwierigkeit/mittel | de:Jason Bourne
+Moe Szyslak | Figuren/Videospiele, Schwierigkeit/mittel | de:Moe Szyslak
+Knuckles the Echidna | Figuren/Videospiele, Schwierigkeit/mittel | de:Knuckles the Echidna
+Sinterklaas | Figuren/Serien, Schwierigkeit/leicht | de:Sinterklaas
+Anne Shirley | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Anne Shirley (Romanfigur)
+Sandmann | Figuren/Bücher, Schwierigkeit/leicht | de:Sandmann
+Jatayu | Figuren/Bücher, Schwierigkeit/leicht | de:Jatayu
+Adapa | Figuren/Bücher, Schwierigkeit/leicht | de:Adapa
+Philip J. Fry | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Philip J. Fry
+Michael Myers | Figuren/Filme, Schwierigkeit/leicht | de:Michael Myers (Halloween)
+Denethor II. | Figuren/Filme, Schwierigkeit/leicht | de:Denethor II.
+Galactus | Figuren/Comics, Schwierigkeit/leicht | de:Galactus
+Scarecrow | Figuren/Videospiele, Schwierigkeit/mittel | de:Scarecrow (Comicfigur)
+Mr. Krabs | Figuren/Videospiele, Schwierigkeit/mittel | de:Mr. Krabs
+Leonard McCoy | Figuren/Videospiele, Schwierigkeit/mittel | de:Leonard McCoy
+Toad | Figuren/Videospiele, Schwierigkeit/mittel | de:Toad
+Tom Bombadil | Figuren/Serien, Schwierigkeit/leicht | de:Tom Bombadil
+Fantômas | Figuren/Serien, Schwierigkeit/leicht | de:Fantômas
+Captain Hook | Figuren/Serien, Schwierigkeit/leicht | de:Captain Hook
+Bulma | Figuren/Anime & Manga, Schwierigkeit/leicht | de:Bulma (Dragon Ball)
+Melusine | Figuren/Bücher, Schwierigkeit/leicht | de:Melusine
+Baum des Lebens | Figuren/Bücher, Schwierigkeit/leicht | de:Baum des Lebens (Bibel)
+Ali Baba | Figuren/Bücher, Schwierigkeit/leicht | de:Ali Baba
+Pomona Sprout | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Pomona Sprout
+Filius Flitwick | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Filius Flitwick
+Salazar Slytherin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Salazar Slytherin
+Narzissa Malfoy | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Narzissa Malfoy
+Quicksilver | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Quicksilver (Comic)
+Stewie Griffin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Stewie Griffin
+Aslan | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Aslan (Narnia)
+Speedy Gonzales | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Speedy Gonzales
+Gilderoy Lockhart | Figuren/Filme, Schwierigkeit/leicht | de:Gilderoy Lockhart
+Katniss Everdeen | Figuren/Filme, Schwierigkeit/leicht | de:Katniss Everdeen
+Radagast | Figuren/Filme, Schwierigkeit/leicht | de:Radagast
+Anakin Skywalker | Figuren/Videospiele, Schwierigkeit/mittel | de:Anakin Skywalker
+Alfred Pennyworth | Figuren/Videospiele, Schwierigkeit/mittel | de:Alfred Pennyworth
+Ghostface | Figuren/Videospiele, Schwierigkeit/mittel | de:Ghostface (Scream)
+Prinzessin Zelda | Figuren/Videospiele, Schwierigkeit/mittel | de:Prinzessin Zelda
+Prinzessin Daisy | Figuren/Videospiele, Schwierigkeit/mittel | de:Prinzessin Daisy
+Apu Nahasapeemapetilon | Figuren/Videospiele, Schwierigkeit/mittel | de:Apu Nahasapeemapetilon
+Pennywise | Figuren/Serien, Schwierigkeit/leicht | de:Pennywise (Literarische Figur)
+Finwe | Figuren/Bücher, Schwierigkeit/leicht | de:Finwe
+Holger Danske | Figuren/Bücher, Schwierigkeit/leicht | de:Holger Danske
+Satyavati | Figuren/Bücher, Schwierigkeit/leicht | de:Satyavati
+Bedivere | Figuren/Bücher, Schwierigkeit/leicht | de:Bedivere
+Quirinus Quirrell | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Quirinus Quirrell
+Percy Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Percy Weasley
+Charlie Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Charlie Weasley
+Viktor Krum | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Viktor Krum
+Mister Fantastic | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Mister Fantastic
+Red Skull | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Red Skull
+Arthur Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Arthur Weasley
+Struppi | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Struppi
+Mr. Bean | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Mr. Bean (Kunstfigur)
+Grogu | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Grogu
+Gellert Grindelwald | Figuren/Filme, Schwierigkeit/leicht | de:Gellert Grindelwald
+Celeborn | Figuren/Filme, Schwierigkeit/leicht | de:Celeborn
+Mutter Natur | Figuren/Comics, Schwierigkeit/leicht | de:Mutter Natur
+Sabretooth | Figuren/Videospiele, Schwierigkeit/mittel | de:Sabretooth
+Ada Wong | Figuren/Videospiele, Schwierigkeit/mittel | de:Ada Wong
+Yogi Bär | Figuren/Videospiele, Schwierigkeit/mittel | de:Yogi Bär
+Mr. Freeze | Figuren/Videospiele, Schwierigkeit/mittel | de:Mr. Freeze
+Hellboy | Figuren/Videospiele, Schwierigkeit/mittel | de:Hellboy
+Hikaru Sulu | Figuren/Videospiele, Schwierigkeit/mittel | de:Hikaru Sulu
+Agent 47 | Figuren/Videospiele, Schwierigkeit/mittel | de:Agent 47
+Amy Rose | Figuren/Videospiele, Schwierigkeit/mittel | de:Amy Rose
+Barney Stinson | Figuren/Serien, Schwierigkeit/leicht | de:Barney Stinson
+Bunny Tsukino | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Bunny Tsukino
+Pierrot | Figuren/Bücher, Schwierigkeit/leicht | de:Pierrot
+Bhrigu | Figuren/Bücher, Schwierigkeit/leicht | de:Bhrigu
+Kamsa | Figuren/Bücher, Schwierigkeit/leicht | de:Kamsa
+Winnetou | Figuren/Bücher, Schwierigkeit/leicht | de:Winnetou
+Earendil | Figuren/Bücher, Schwierigkeit/leicht | de:Earendil
+Flash Gordon | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Flash Gordon
+Wilhuff Tarkin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Wilhuff Tarkin
+Fleur Delacour | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Fleur Delacour
+Argus Filch | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Argus Filch
+Gil-galad | Figuren/Filme, Schwierigkeit/leicht | de:Gil-galad
+Deadshot | Figuren/Videospiele, Schwierigkeit/mittel | de:Deadshot
+Waluigi | Figuren/Videospiele, Schwierigkeit/mittel | de:Waluigi
+Oswald der lustige Hase | Figuren/Videospiele, Schwierigkeit/mittel | de:Oswald der lustige Hase
+Arthur Morgan | Figuren/Videospiele, Schwierigkeit/mittel | de:Arthur Morgan
+Marsupilami | Figuren/Serien, Schwierigkeit/leicht | de:Marsupilami
+Hannah Montana | Figuren/Serien, Schwierigkeit/leicht | de:Hannah Montana (Figur)
+Krümelmonster | Figuren/Serien, Schwierigkeit/leicht | de:Krümelmonster
+Long John Silver | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Long John Silver
+Paul Bunyan | Figuren/Bücher, Schwierigkeit/leicht | de:Paul Bunyan
+Pater Brown | Figuren/Bücher, Schwierigkeit/leicht | de:Pater Brown
+Peter Pettigrew | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Peter Pettigrew
+Klarabella Kuh | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Klarabella Kuh
+Sibyll Trelawney | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Sibyll Trelawney
+Dobby | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Dobby
+Cheshire Cat | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Cheshire Cat
+Maulende Myrte | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Maulende Myrte
+Krusty | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Krusty
+Joseph Quimby | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Joseph Quimby
+Barney Gumble | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Barney Gumble
+Milhouse van Houten | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Milhouse van Houten
+Elmer Fudd | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Elmer Fudd
+Lightning McQueen | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Lightning McQueen
+Susan Pevensie | Figuren/Filme, Schwierigkeit/leicht | de:Susan Pevensie
+Falstaff | Figuren/Filme, Schwierigkeit/leicht | de:Falstaff
+Gríma Schlangenzunge | Figuren/Filme, Schwierigkeit/leicht | de:Gríma Schlangenzunge
+Elendil | Figuren/Filme, Schwierigkeit/leicht | de:Elendil
+Hexenkönig von Angmar | Figuren/Filme, Schwierigkeit/leicht | de:Hexenkönig von Angmar
+Mothra | Figuren/Filme, Schwierigkeit/leicht | de:Mothra
+Ghost Rider | Figuren/Comics, Schwierigkeit/leicht | de:Ghost Rider (Comic)
+Spawn | Figuren/Videospiele, Schwierigkeit/mittel | de:Spawn
+Solid Snake | Figuren/Videospiele, Schwierigkeit/mittel | de:Solid Snake
+Marvin der Marsmensch | Figuren/Videospiele, Schwierigkeit/mittel | de:Marvin der Marsmensch
+Worf | Figuren/Videospiele, Schwierigkeit/mittel | de:Worf
+Deanna Troi | Figuren/Videospiele, Schwierigkeit/mittel | de:Deanna Troi
+Jack O'Neill | Figuren/Serien, Schwierigkeit/leicht | de:Jack O'Neill (Stargate)
+The Stig | Figuren/Serien, Schwierigkeit/leicht | de:The Stig
+Hase im Mond | Figuren/Bücher, Schwierigkeit/leicht | de:Hase im Mond
+Shurpanakha | Figuren/Bücher, Schwierigkeit/leicht | de:Shurpanakha
+Arthur Hastings | Figuren/Bücher, Schwierigkeit/leicht | de:Arthur Hastings
+Bishamon | Figuren/Bücher, Schwierigkeit/leicht | de:Bishamon
+Aberforth Dumbledore | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Aberforth Dumbledore
+Vincent Crabbe | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Vincent Crabbe
+Primus von Quack | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Primus von Quack
+Michel aus Lönneberga | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Michel aus Lönneberga
+He-Man | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:He-Man
+Clancy Wiggum | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Clancy Wiggum
+Feuervogel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Feuervogel
+Prinzessin Jasmin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Prinzessin Jasmin
+Dementor | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Dementor
+Edmund Pevensie | Figuren/Filme, Schwierigkeit/leicht | de:Edmund Pevensie
+Judge Dredd | Figuren/Filme, Schwierigkeit/leicht | de:Judge Dredd
+Lucy Pevensie | Figuren/Filme, Schwierigkeit/leicht | de:Lucy Pevensie
+Ernst Stavro Blofeld | Figuren/Filme, Schwierigkeit/mittel | de:Ernst Stavro Blofeld
+Nico Robin | Figuren/Videospiele, Schwierigkeit/mittel | de:Nico Robin
+Kathryn Janeway | Figuren/Videospiele, Schwierigkeit/mittel | de:Kathryn Janeway
+Deathstroke | Figuren/Videospiele, Schwierigkeit/mittel | de:Deathstroke
+William T. Riker | Figuren/Videospiele, Schwierigkeit/mittel | de:William T. Riker
+Rodan | Figuren/Videospiele, Schwierigkeit/mittel | de:Rodan (Filmmonster)
+Inspector Lestrade | Figuren/Serien, Schwierigkeit/leicht | de:Inspector Lestrade
+Ted Mosby | Figuren/Serien, Schwierigkeit/leicht | de:Ted Mosby
+Xiwangmu | Figuren/Serien, Schwierigkeit/leicht | de:Xiwangmu
+Círdan | Figuren/Bücher, Schwierigkeit/leicht | de:Círdan
+Lúthien Tinúviel | Figuren/Bücher, Schwierigkeit/leicht | de:Lúthien Tinúviel
+Thingol | Figuren/Bücher, Schwierigkeit/leicht | de:Thingol
+Glorfindel | Figuren/Bücher, Schwierigkeit/leicht | de:Glorfindel
+Finrod Felagund | Figuren/Bücher, Schwierigkeit/leicht | de:Finrod Felagund
+Vichitravirya | Figuren/Bücher, Schwierigkeit/leicht | de:Vichitravirya
+Chor | Figuren/Bücher, Schwierigkeit/leicht | de:Chor (Theater)
+Ellery Queen | Figuren/Bücher, Schwierigkeit/leicht | de:Ellery Queen
+Dipamkara | Figuren/Bücher, Schwierigkeit/leicht | de:Dipamkara
+Seamus Finnigan | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Seamus Finnigan
+Godric Gryffindor | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Godric Gryffindor
+Cornelius Fudge | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Cornelius Fudge
+Nancy Drew | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Nancy Drew
+Ralph Wiggum | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Ralph Wiggum
+Tingeltangel-Bob | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Tingeltangel-Bob
+Seymour Skinner | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Seymour Skinner
+Meg Griffin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Meg Griffin
+Foghorn Leghorn | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Foghorn Leghorn
+Kater Tom | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Kater Tom
+Elektra | Figuren/Filme, Schwierigkeit/mittel | de:Elektra (Comicfigur)
+Peter Pevensie | Figuren/Filme, Schwierigkeit/mittel | de:Peter Pevensie
+Norman Bates | Figuren/Filme, Schwierigkeit/mittel | de:Norman Bates
+King Ghidorah | Figuren/Filme, Schwierigkeit/mittel | de:King Ghidorah
+Thrawn | Figuren/Videospiele, Schwierigkeit/mittel | de:Thrawn
+Montgomery Scott | Figuren/Videospiele, Schwierigkeit/mittel | de:Montgomery Scott
+Samus Aran | Figuren/Videospiele, Schwierigkeit/mittel | de:Samus Aran
+Leon S. Kennedy | Figuren/Videospiele, Schwierigkeit/mittel | de:Leon S. Kennedy
+Nyota Uhura | Figuren/Videospiele, Schwierigkeit/mittel | de:Nyota Uhura
+Seven of Nine | Figuren/Videospiele, Schwierigkeit/mittel | de:Seven of Nine
+Elmo | Figuren/Serien, Schwierigkeit/leicht | de:Elmo (Sesamstraße)
+Perry Mason | Figuren/Serien, Schwierigkeit/leicht | de:Perry Mason
+Jesse Pinkman | Figuren/Serien, Schwierigkeit/leicht | de:Jesse Pinkman
+Aruna | Figuren/Bücher, Schwierigkeit/leicht | de:Aruna
+Janaka | Figuren/Bücher, Schwierigkeit/leicht | de:Janaka
+Erzählinstanz | Figuren/Bücher, Schwierigkeit/leicht | de:Erzählinstanz
+Túrin | Figuren/Bücher, Schwierigkeit/leicht | de:Túrin
+Rowena Ravenclaw | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Rowena Ravenclaw
+Igor Karkaroff | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Igor Karkaroff
+Lavender Brown | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Lavender Brown
+Regulus Arcturus Black | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Regulus Arcturus Black
+Pansy Parkinson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Pansy Parkinson
+Gargamel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Gargamel
+Turanga Leela | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Turanga Leela
+Taz | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Taz (Figur)
+Howard the Duck | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Howard the Duck (Comicfigur)
+Brian Griffin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/leicht | de:Brian Griffin (Trickfigur)
+M | Figuren/Filme, Schwierigkeit/mittel | de:M (James Bond)
+Jigsaw | Figuren/Filme, Schwierigkeit/mittel | de:Jigsaw (Figur)
+Willy Wonka | Figuren/Filme, Schwierigkeit/mittel | de:Willy Wonka
+Balin | Figuren/Filme, Schwierigkeit/mittel | de:Balin (Mittelerde)
+Annabelle | Figuren/Filme, Schwierigkeit/mittel | de:Annabelle (Puppe)
+Daniel Düsentrieb | Figuren/Comics, Schwierigkeit/leicht | de:Daniel Düsentrieb
+Black Canary | Figuren/Videospiele, Schwierigkeit/mittel | de:Black Canary
+Rocket Raccoon | Figuren/Videospiele, Schwierigkeit/mittel | de:Rocket Raccoon
+Rei Ayanami | Figuren/Videospiele, Schwierigkeit/mittel | de:Rei Ayanami
+Clayface | Figuren/Videospiele, Schwierigkeit/mittel | de:Clayface (Fiktive Figur)
+Killer Croc | Figuren/Videospiele, Schwierigkeit/mittel | de:Killer Croc
+Pavel Chekov | Figuren/Videospiele, Schwierigkeit/mittel | de:Pavel Chekov
+Leatherface | Figuren/Videospiele, Schwierigkeit/mittel | de:Leatherface (Horrorfigur)
+G-Man | Figuren/Videospiele, Schwierigkeit/mittel | de:G-Man (Computerspielfigur)
+Miss Piggy | Figuren/Serien, Schwierigkeit/leicht | de:Miss Piggy
+Ne Zha | Figuren/Serien, Schwierigkeit/leicht | de:Ne Zha
+Dr. Daniel Jackson | Figuren/Serien, Schwierigkeit/leicht | de:Dr. Daniel Jackson
+Wanda Maximoff | Figuren/Serien, Schwierigkeit/leicht | de:Wanda Maximoff
+Ungoliant | Figuren/Bücher, Schwierigkeit/leicht | de:Ungoliant
+Rita Kimmkorn | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Rita Kimmkorn
+Kingsley Shacklebolt | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Kingsley Shacklebolt
+Gregory Goyle | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Gregory Goyle
+Willie MacMoran | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Willie MacMoran
+Mary Poppins | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Mary Poppins
+Dudley Dursley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Dudley Dursley
+Yosemite Sam | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Yosemite Sam
+Waylon Smithers | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Waylon Smithers
+Troy McClure | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Troy McClure
+Phil Coulson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Phil Coulson
+Edna Krabappel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Edna Krabappel
+Lemony Snicket | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Lemony Snicket
+Lois Griffin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Lois Griffin
+Saul Goodman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Saul Goodman (Breaking Bad)
+Kraven | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Kraven
+Maid Marian | Figuren/Filme, Schwierigkeit/mittel | de:Maid Marian
+Mother Goose | Figuren/Comics, Schwierigkeit/leicht | de:Mother Goose
+Handala | Figuren/Comics, Schwierigkeit/leicht | de:Handala
+Maria Hill | Figuren/Comics, Schwierigkeit/leicht | de:Maria Hill
+Agent Smith | Figuren/Videospiele, Schwierigkeit/mittel | de:Agent Smith
+Geordi La Forge | Figuren/Videospiele, Schwierigkeit/mittel | de:Geordi La Forge
+Benjamin Sisko | Figuren/Videospiele, Schwierigkeit/mittel | de:Benjamin Sisko
+Bowser Jr. | Figuren/Videospiele, Schwierigkeit/mittel | de:Bowser Jr.
+Steve | Figuren/Videospiele, Schwierigkeit/mittel | de:Steve (Minecraft)
+Rose Tyler | Figuren/Serien, Schwierigkeit/leicht | de:Rose Tyler
+Der Master | Figuren/Serien, Schwierigkeit/leicht | de:Der Master
+Amabie | Figuren/Serien, Schwierigkeit/leicht | de:Amabie
+Donna Noble | Figuren/Serien, Schwierigkeit/leicht | de:Donna Noble
+Jonathan Archer | Figuren/Serien, Schwierigkeit/leicht | de:Jonathan Archer
+Leonard Hofstadter | Figuren/Serien, Schwierigkeit/leicht | de:Leonard Hofstadter
+Leopold Bloom | Figuren/Bücher, Schwierigkeit/leicht | de:Leopold Bloom
+Maedhros | Figuren/Bücher, Schwierigkeit/leicht | de:Maedhros
+Jambavat | Figuren/Bücher, Schwierigkeit/leicht | de:Jambavat
+Diaochan | Figuren/Bücher, Schwierigkeit/leicht | de:Diaochan
+Cei fab Cynyr | Figuren/Bücher, Schwierigkeit/leicht | de:Cei fab Cynyr
+Esfandiyar | Figuren/Bücher, Schwierigkeit/leicht | de:Esfandiyar
+Parvati Patil | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Parvati Patil
+Katie Bell | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Katie Bell
+Barty Crouch jr. | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Barty Crouch jr.
+Gustav Gans | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Gustav Gans (Comicfigur)
+Gundel Gaukeley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Gundel Gaukeley
+Hutmacher | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Hutmacher (Alice im Wunderland)
+Petunia Dursley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Petunia Dursley
+Hans Maulwurf | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Hans Maulwurf
+Nelson Muntz | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Nelson Muntz
+Hawkgirl | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Hawkgirl
+Chris Griffin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Chris Griffin (Trickfigur)
+Olympe Maxime | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Olympe Maxime
+Pepé le Pew | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Pepé le Pew
+Die Glücksbärchis | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Die Glücksbärchis
+Huckleberry Finn | Figuren/Filme, Schwierigkeit/mittel | de:Huckleberry Finn
+Swamp Thing | Figuren/Comics, Schwierigkeit/leicht | de:Swamp Thing
+Brainiac | Figuren/Videospiele, Schwierigkeit/mittel | de:Brainiac (Comicfigur)
+Admiral Ackbar | Figuren/Videospiele, Schwierigkeit/mittel | de:Admiral Ackbar
+Zefram Cochrane | Figuren/Videospiele, Schwierigkeit/mittel | de:Zefram Cochrane
+Beverly Crusher | Figuren/Videospiele, Schwierigkeit/mittel | de:Beverly Crusher
+Jessica Jones | Figuren/Serien, Schwierigkeit/leicht | de:Jessica Jones
+Howard Wolowitz | Figuren/Serien, Schwierigkeit/leicht | de:Howard Wolowitz
+Ebenezer Scrooge | Figuren/Serien, Schwierigkeit/leicht | de:Ebenezer Scrooge
+Robin Scherbatsky | Figuren/Serien, Schwierigkeit/leicht | de:Robin Scherbatsky
+Paul Atreides | Figuren/Serien, Schwierigkeit/leicht | de:Paul Atreides
+Count Binface | Figuren/Bücher, Schwierigkeit/leicht | de:Count Binface
+Kalev | Figuren/Bücher, Schwierigkeit/leicht | de:Kalev (estnische Mythologie)
+Nyarlathotep | Figuren/Bücher, Schwierigkeit/leicht | de:Nyarlathotep
+Sampati | Figuren/Bücher, Schwierigkeit/leicht | de:Sampati
+Edward Mordrake | Figuren/Bücher, Schwierigkeit/leicht | de:Edward Mordrake
+Oberon | Figuren/Bücher, Schwierigkeit/leicht | de:Oberon (Elfenkönig)
+Orome | Figuren/Bücher, Schwierigkeit/mittel | de:Orome
+Rosinante | Figuren/Bücher, Schwierigkeit/mittel | de:Rosinante
+Glaurung | Figuren/Bücher, Schwierigkeit/mittel | de:Glaurung
+Shmi Skywalker | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Shmi Skywalker
+Helga Hufflepuff | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Helga Hufflepuff
+Fenrir Greyback | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Fenrir Greyback
+Rufus Scrimgeour | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Rufus Scrimgeour
+John Constantine | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:John Constantine
+Fred Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Fred Weasley
+George Weasley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:George Weasley
+Jacques Clouseau | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Jacques Clouseau
+Weißes Kaninchen | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Weißes Kaninchen
+Bianca Castafiore | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Bianca Castafiore
+Karlsson vom Dach | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Karlsson vom Dach
+Lionel Hutz | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Lionel Hutz
+Vernon Dursley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Vernon Dursley
+Kent Brockman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Kent Brockman
+Lola Bunny | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Lola Bunny
+Nijntje | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Nijntje
+Aladin | Figuren/Filme, Schwierigkeit/mittel | de:Aladin
+Beorn | Figuren/Filme, Schwierigkeit/mittel | de:Beorn
+Phileas Fogg | Figuren/Filme, Schwierigkeit/mittel | de:Phileas Fogg
+Kankra | Figuren/Filme, Schwierigkeit/mittel | de:Kankra
+Jack Frost | Figuren/Comics, Schwierigkeit/leicht | de:Jack Frost (Mythos)
+Pepper Potts | Figuren/Comics, Schwierigkeit/leicht | de:Pepper Potts
+Rudi Ross | Figuren/Comics, Schwierigkeit/leicht | de:Rudi Ross
+Mad Hatter | Figuren/Videospiele, Schwierigkeit/mittel | de:Mad Hatter (Comicfigur)
+Julian Bashir | Figuren/Videospiele, Schwierigkeit/mittel | de:Julian Bashir
+Jyn Erso | Figuren/Videospiele, Schwierigkeit/mittel | de:Jyn Erso
+John Marston | Figuren/Videospiele, Schwierigkeit/mittel | de:John Marston (Computerspielfigur)
+Miles O’Brien | Figuren/Videospiele, Schwierigkeit/mittel | de:Miles O’Brien
+General Zod | Figuren/Videospiele, Schwierigkeit/mittel | de:General Zod
+Tuvok | Figuren/Videospiele, Schwierigkeit/mittel | de:Tuvok
+Bibo | Figuren/Serien, Schwierigkeit/leicht | de:Bibo (Muppet)
+Nero Wolfe | Figuren/Serien, Schwierigkeit/leicht | de:Nero Wolfe
+Raj Koothrappali | Figuren/Serien, Schwierigkeit/leicht | de:Raj Koothrappali
+Cheeta | Figuren/Serien, Schwierigkeit/leicht | de:Cheeta
+Teal’c | Figuren/Serien, Schwierigkeit/leicht | de:Teal’c
+Rincewind | Figuren/Bücher, Schwierigkeit/mittel | de:Rincewind
+Kai Chosrau | Figuren/Bücher, Schwierigkeit/mittel | de:Kai Chosrau (Mythologie)
+Ambalika | Figuren/Bücher, Schwierigkeit/mittel | de:Ambalika
+Ambika | Figuren/Bücher, Schwierigkeit/mittel | de:Ambika (Mahabharata)
+Gareth | Figuren/Bücher, Schwierigkeit/mittel | de:Gareth
+Mezentius | Figuren/Bücher, Schwierigkeit/mittel | de:Mezentius
+Bors | Figuren/Bücher, Schwierigkeit/mittel | de:Bors (Artussage)
+Xenophilius Lovegood | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Xenophilius Lovegood
+Armando Dippet | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Armando Dippet
+Angelina Johnson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Angelina Johnson
+Mac Moneysac | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Mac Moneysac
+Doctor Fate | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Doctor Fate
+Arabella Figg | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Arabella Figg
+Jeff Albertson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Jeff Albertson
+Julius Hibbert | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Julius Hibbert
+Carl Carlson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Carl Carlson
+Lenny Leonard | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Lenny Leonard
+Babar der Elefant | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Babar der Elefant
+Bagheera | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Bagheera
+Sonny Corleone | Figuren/Filme, Schwierigkeit/mittel | de:Sonny Corleone
+Patrick Bateman | Figuren/Filme, Schwierigkeit/mittel | de:Patrick Bateman
+Miss Moneypenny | Figuren/Filme, Schwierigkeit/mittel | de:Miss Moneypenny
+Q | Figuren/Filme, Schwierigkeit/mittel | de:Q (James Bond)
+Sweeney Todd | Figuren/Filme, Schwierigkeit/mittel | de:Sweeney Todd
+Fu Manchu | Figuren/Filme, Schwierigkeit/mittel | de:Fu Manchu
+Psylocke | Figuren/Videospiele, Schwierigkeit/mittel | de:Psylocke
+Celebrimbor | Figuren/Videospiele, Schwierigkeit/mittel | de:Celebrimbor
+Alyx Vance | Figuren/Videospiele, Schwierigkeit/mittel | de:Alyx Vance
+Chakotay | Figuren/Videospiele, Schwierigkeit/mittel | de:Chakotay
+Wesley Crusher | Figuren/Videospiele, Schwierigkeit/mittel | de:Wesley Crusher
+Tasha Yar | Figuren/Videospiele, Schwierigkeit/mittel | de:Tasha Yar
+Kira Nerys | Figuren/Videospiele, Schwierigkeit/mittel | de:Kira Nerys
+Buck Rogers | Figuren/Serien, Schwierigkeit/leicht | de:Buck Rogers
+Captain Jack Harkness | Figuren/Serien, Schwierigkeit/leicht | de:Captain Jack Harkness
+Kunta Kinte | Figuren/Serien, Schwierigkeit/mittel | de:Kunta Kinte
+Lassie | Figuren/Serien, Schwierigkeit/mittel | de:Lassie
+Emma Frost | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Emma Frost
+Siyawasch | Figuren/Bücher, Schwierigkeit/mittel | de:Siyawasch
+Rilakkuma | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Rilakkuma
+Bartemius Crouch Sen. | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Bartemius Crouch Sen.
+Mundungus Fletcher | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Mundungus Fletcher
+Jon Arbuckle | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Jon Arbuckle
+Hannah Abbott | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Hannah Abbott
+Jonah Hex | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Jonah Hex
+José Carioca | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:José Carioca
+Miraculix | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Miraculix
+Austin Powers | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Austin Powers
+Timothy Lovejoy | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Timothy Lovejoy
+Gamera | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Gamera
+Cuthbert Binns | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Cuthbert Binns
+Dain II. | Figuren/Filme, Schwierigkeit/mittel | de:Dain II.
+Sebastian Moran | Figuren/Filme, Schwierigkeit/mittel | de:Sebastian Moran
+Anguirus | Figuren/Filme, Schwierigkeit/mittel | de:Anguirus
+Jane Foster | Figuren/Comics, Schwierigkeit/leicht | de:Jane Foster
+Diddy Kong | Figuren/Videospiele, Schwierigkeit/mittel | de:Diddy Kong
+Lobo | Figuren/Videospiele, Schwierigkeit/mittel | de:Lobo (DC Comics)
+Burattino | Figuren/Videospiele, Schwierigkeit/mittel | de:Burattino
+Colin Creevey | Figuren/Videospiele, Schwierigkeit/mittel | de:Colin Creevey
+Jadzia Dax | Figuren/Videospiele, Schwierigkeit/mittel | de:Jadzia Dax
+Jack Reacher | Figuren/Serien, Schwierigkeit/mittel | de:Jack Reacher (Romanfigur)
+Khan Noonien Singh | Figuren/Serien, Schwierigkeit/mittel | de:Khan Noonien Singh
+Penny Hofstadter | Figuren/Serien, Schwierigkeit/mittel | de:Penny Hofstadter
+Huschang Schah | Figuren/Bücher, Schwierigkeit/mittel | de:Huschang Schah
+Lohengrin | Figuren/Bücher, Schwierigkeit/mittel | de:Lohengrin (Sagengestalt)
+Tiki | Figuren/Bücher, Schwierigkeit/mittel | de:Tiki (Schnitzkunst)
+Nightwing | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Nightwing
+Poppy Pomfrey | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Poppy Pomfrey
+Padma Patil | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Padma Patil
+Alice Longbottom | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Alice Longbottom
+Dussel Duck | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Dussel Duck
+Frank Longbottom | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Frank Longbottom
+Darth Bane | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Darth Bane
+Nick Riviera | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Nick Riviera
+Peeves | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Peeves
+MechaGodzilla | Figuren/Filme, Schwierigkeit/mittel | de:MechaGodzilla
+Little John | Figuren/Filme, Schwierigkeit/mittel | de:Little John
+Jára Cimrman | Figuren/Filme, Schwierigkeit/mittel | de:Jára Cimrman
+Felix Leiter | Figuren/Filme, Schwierigkeit/mittel | de:Felix Leiter
+Chucky | Figuren/Filme, Schwierigkeit/mittel | de:Chucky (Horrorfigur)
+Mandra, der Zauberer | Figuren/Comics, Schwierigkeit/leicht | de:Mandra, der Zauberer
+Blue Beetle | Figuren/Comics, Schwierigkeit/leicht | de:Blue Beetle
+Klaas Klever | Figuren/Comics, Schwierigkeit/leicht | de:Klaas Klever
+Ankou | Figuren/Comics, Schwierigkeit/leicht | de:Ankou
+Doomsday | Figuren/Videospiele, Schwierigkeit/schwer | de:Doomsday (Comicfigur)
+Harry Kim | Figuren/Videospiele, Schwierigkeit/schwer | de:Harry Kim
+Man-Bat | Figuren/Videospiele, Schwierigkeit/schwer | de:Man-Bat
+Tom Paris | Figuren/Videospiele, Schwierigkeit/schwer | de:Tom Paris
+Guybrush Threepwood | Figuren/Videospiele, Schwierigkeit/schwer | de:Guybrush Threepwood
+Hoshi Sato | Figuren/Serien, Schwierigkeit/mittel | de:Hoshi Sato
+Kurt Wallander | Figuren/Serien, Schwierigkeit/mittel | de:Kurt Wallander
+Marshall Eriksen | Figuren/Serien, Schwierigkeit/mittel | de:Marshall Eriksen
+Gavroche | Figuren/Bücher, Schwierigkeit/mittel | de:Gavroche
+Old Shatterhand | Figuren/Bücher, Schwierigkeit/mittel | de:Old Shatterhand (Romanfigur)
+Don Camillo | Figuren/Bücher, Schwierigkeit/mittel | de:Don Camillo
+Xuanwu | Figuren/Bücher, Schwierigkeit/mittel | de:Xuanwu (Gottheit)
+Anárion | Figuren/Bücher, Schwierigkeit/mittel | de:Anárion
+Ancalagon | Figuren/Bücher, Schwierigkeit/mittel | de:Ancalagon
+Kolobok | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Kolobok (Märchenfigur)
+Br’er Rabbit | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Br’er Rabbit
+Rolanda Hooch | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Rolanda Hooch
+Casper | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Casper (Geist)
+Bail Organa | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Bail Organa
+Glenn Quagmire | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Glenn Quagmire
+The Shadow | Figuren/Filme, Schwierigkeit/mittel | de:The Shadow
+Solomon Kane | Figuren/Filme, Schwierigkeit/mittel | de:Solomon Kane (literarische Figur)
+Das Schwarze Phantom | Figuren/Comics, Schwierigkeit/leicht | de:Das Schwarze Phantom
+BSD-Daemon | Figuren/Videospiele, Schwierigkeit/schwer | de:BSD-Daemon
+Katherine Pulaski | Figuren/Videospiele, Schwierigkeit/schwer | de:Katherine Pulaski
+Plastic Man | Figuren/Videospiele, Schwierigkeit/schwer | de:Plastic Man
+Mon Mothma | Figuren/Videospiele, Schwierigkeit/schwer | de:Mon Mothma
+Red Sonja | Figuren/Serien, Schwierigkeit/mittel | de:Red Sonja
+Twipsy | Figuren/Serien, Schwierigkeit/mittel | de:Twipsy
+Lone Ranger | Figuren/Serien, Schwierigkeit/mittel | de:Lone Ranger (Figur)
+Gustavo Fring | Figuren/Serien, Schwierigkeit/mittel | de:Gustavo Fring
+Lily Aldrin | Figuren/Serien, Schwierigkeit/mittel | de:Lily Aldrin
+Clarice Starling | Figuren/Serien, Schwierigkeit/mittel | de:Clarice Starling
+T’Pol | Figuren/Serien, Schwierigkeit/mittel | de:T’Pol
+Kaa | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Kaa
+Šamḫat | Figuren/Bücher, Schwierigkeit/mittel | de:Šamḫat
+Schwanenrittersage | Figuren/Bücher, Schwierigkeit/mittel | de:Schwanenrittersage
+Astolfo | Figuren/Bücher, Schwierigkeit/mittel | de:Astolfo
+Manutschehr | Figuren/Bücher, Schwierigkeit/mittel | de:Manutschehr (Schāhnāme)
+Kannagi | Figuren/Bücher, Schwierigkeit/mittel | de:Kannagi (tamilische Mythologie)
+Mr. Ollivander | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Mr. Ollivander
+Der Fast Kopflose Nick | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Der Fast Kopflose Nick
+Ernie Macmillan | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Ernie Macmillan
+Spider-Man 2099 | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Spider-Man 2099
+Bathilda Bagshot | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Bathilda Bagshot
+Alecto Carrow | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Alecto Carrow
+Martin Prince | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Martin Prince
+Lemuel Gulliver | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Lemuel Gulliver
+Krokodil Gena | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Krokodil Gena
+Karl Klammer | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Karl Klammer (Microsoft)
+Soundwave | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Soundwave
+Dulcinea del Toboso | Figuren/Filme, Schwierigkeit/mittel | de:Dulcinea del Toboso
+Allan Quatermain | Figuren/Filme, Schwierigkeit/mittel | de:Allan Quatermain
+Peacemaker | Figuren/Comics, Schwierigkeit/leicht | de:Peacemaker (Comics)
+Krypto | Figuren/Comics, Schwierigkeit/leicht | de:Krypto
+Linus van Pelt | Figuren/Comics, Schwierigkeit/leicht | de:Linus van Pelt
+Bizarro | Figuren/Videospiele, Schwierigkeit/schwer | de:Bizarro
+Victor Zsasz | Figuren/Videospiele, Schwierigkeit/schwer | de:Victor Zsasz
+Power Girl | Figuren/Videospiele, Schwierigkeit/schwer | de:Power Girl
+Birdo | Figuren/Videospiele, Schwierigkeit/schwer | de:Birdo
+Sam Fisher | Figuren/Videospiele, Schwierigkeit/schwer | de:Sam Fisher
+B’Elanna Torres | Figuren/Videospiele, Schwierigkeit/schwer | de:B’Elanna Torres
+Janice Rand | Figuren/Videospiele, Schwierigkeit/schwer | de:Janice Rand
+R.O.B. | Figuren/Videospiele, Schwierigkeit/schwer | de:R.O.B.
+Stierlitz | Figuren/Serien, Schwierigkeit/mittel | de:Stierlitz
+Charles Tucker | Figuren/Serien, Schwierigkeit/mittel | de:Charles Tucker
+Harry Hole | Figuren/Serien, Schwierigkeit/mittel | de:Harry Hole
+Tom Ripley | Figuren/Serien, Schwierigkeit/mittel | de:Tom Ripley
+Ezri Dax | Figuren/Serien, Schwierigkeit/mittel | de:Ezri Dax
+Amy Farrah Fowler | Figuren/Serien, Schwierigkeit/mittel | de:Amy Farrah Fowler
+Miranda Sings | Figuren/Serien, Schwierigkeit/mittel | de:Miranda Sings
+Francis Underwood | Figuren/Serien, Schwierigkeit/mittel | de:Francis Underwood
+Hank Schrader | Figuren/Serien, Schwierigkeit/mittel | de:Hank Schrader
+Haruhi Suzumiya | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Haruhi Suzumiya
+Beleg Langbogen | Figuren/Bücher, Schwierigkeit/mittel | de:Beleg Langbogen
+Stephen Dedalus | Figuren/Bücher, Schwierigkeit/mittel | de:Stephen Dedalus
+Zaphod Beeblebrox | Figuren/Bücher, Schwierigkeit/mittel | de:Zaphod Beeblebrox
+Gereint | Figuren/Bücher, Schwierigkeit/mittel | de:Gereint
+Tahmorath | Figuren/Bücher, Schwierigkeit/mittel | de:Tahmorath
+Drizzt Do’Urden | Figuren/Bücher, Schwierigkeit/mittel | de:Drizzt Do’Urden
+Yavanna | Figuren/Bücher, Schwierigkeit/mittel | de:Yavanna
+Amycus Carrow | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Amycus Carrow
+Irma Pince | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Irma Pince
+Walden Macnair | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Walden Macnair
+Kit Fisto | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Kit Fisto
+Franz Gans | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Franz Gans
+Booster Gold | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Booster Gold
+Question | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Question
+Diabolik | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Diabolik
+Jimmy Olsen | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Jimmy Olsen
+Rainier Wolfcastle | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Rainier Wolfcastle
+Cleveland Brown | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Cleveland Brown
+Gary die Schnecke | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Gary die Schnecke
+Simon’s Cat | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Simon’s Cat
+Odie | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Odie
+Wedge Antilles | Figuren/Filme, Schwierigkeit/mittel | de:Wedge Antilles
+Fridolin Kiesewetter | Figuren/Comics, Schwierigkeit/leicht | de:Fridolin Kiesewetter
+Phantomias | Figuren/Comics, Schwierigkeit/leicht | de:Phantomias
+Dorette Duck | Figuren/Comics, Schwierigkeit/mittel | de:Dorette Duck
+Lucy van Pelt | Figuren/Comics, Schwierigkeit/mittel | de:Lucy van Pelt
+Silver Sable | Figuren/Videospiele, Schwierigkeit/schwer | de:Silver Sable
+Mara Jade | Figuren/Videospiele, Schwierigkeit/schwer | de:Mara Jade
+Christine Chapel | Figuren/Videospiele, Schwierigkeit/schwer | de:Christine Chapel
+Ash Williams | Figuren/Videospiele, Schwierigkeit/schwer | de:Ash Williams
+Ethan Winters | Figuren/Videospiele, Schwierigkeit/schwer | de:Ethan Winters
+Fox McCloud | Figuren/Videospiele, Schwierigkeit/schwer | de:Fox McCloud
+Oscar the Grouch | Figuren/Serien, Schwierigkeit/mittel | de:Oscar the Grouch
+Grobi | Figuren/Serien, Schwierigkeit/mittel | de:Grobi
+Wladimir Harkonnen | Figuren/Serien, Schwierigkeit/mittel | de:Wladimir Harkonnen
+Adrian Monk | Figuren/Serien, Schwierigkeit/mittel | de:Adrian Monk
+Horatio Hornblower | Figuren/Serien, Schwierigkeit/mittel | de:Horatio Hornblower
+Sportacus | Figuren/Serien, Schwierigkeit/mittel | de:Sportacus
+George Edward Challenger | Figuren/Serien, Schwierigkeit/mittel | de:George Edward Challenger
+Jack Torrance | Figuren/Serien, Schwierigkeit/mittel | de:Jack Torrance (Literarische Figur)
+Laura Palmer | Figuren/Serien, Schwierigkeit/mittel | de:Laura Palmer
+Al Bundy | Figuren/Serien, Schwierigkeit/mittel | de:Al Bundy
+Mike Ehrmantraut | Figuren/Serien, Schwierigkeit/mittel | de:Mike Ehrmantraut
+Hagen von Tronje | Figuren/Bücher, Schwierigkeit/mittel | de:Hagen von Tronje
+Fagin | Figuren/Bücher, Schwierigkeit/mittel | de:Fagin (Charles Dickens)
+Baj Ganjo | Figuren/Bücher, Schwierigkeit/mittel | de:Baj Ganjo
+Charity Burbage | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Charity Burbage
+Spoiler | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Spoiler (Comicfigur)
+Perry White | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Perry White
+Emily Erdbeer | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Emily Erdbeer
+Märzhase | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Märzhase
+Nagini | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Nagini
+Frank Bryce | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Frank Bryce
+Jimbo Jones | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Jimbo Jones
+Herbert Powell | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Herbert Powell
+Maude Flanders | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Maude Flanders
+Duffman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Duffman
+Disco Stu | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Disco Stu
+Krummbein | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Krummbein
+Vampirella | Figuren/Filme, Schwierigkeit/mittel | de:Vampirella
+Troubadix | Figuren/Filme, Schwierigkeit/mittel | de:Troubadix
+John Carter vom Mars | Figuren/Filme, Schwierigkeit/mittel | de:John Carter vom Mars
+Aragog | Figuren/Filme, Schwierigkeit/mittel | de:Aragog
+Glóin | Figuren/Filme, Schwierigkeit/mittel | de:Glóin
+Rantanplan | Figuren/Comics, Schwierigkeit/mittel | de:Rantanplan
+The Atom | Figuren/Comics, Schwierigkeit/mittel | de:The Atom
+Superboy | Figuren/Comics, Schwierigkeit/mittel | de:Superboy
+Fido Dido | Figuren/Comics, Schwierigkeit/mittel | de:Fido Dido
+Black Lightning | Figuren/Videospiele, Schwierigkeit/schwer | de:Black Lightning (Comicserie)
+Dennis Creevey | Figuren/Videospiele, Schwierigkeit/schwer | de:Dennis Creevey
+Firestorm | Figuren/Videospiele, Schwierigkeit/schwer | de:Firestorm (Comicreihe)
+Leeroy Jenkins | Figuren/Videospiele, Schwierigkeit/schwer | de:Leeroy Jenkins
+Lightning | Figuren/Videospiele, Schwierigkeit/schwer | de:Lightning (Computerspielfigur)
+Jim Hawkins | Figuren/Videospiele, Schwierigkeit/schwer | de:Jim Hawkins
+Scrat | Figuren/Videospiele, Schwierigkeit/schwer | de:Scrat
+Nancy Wheeler | Figuren/Videospiele, Schwierigkeit/schwer | de:Nancy Wheeler
+Gul Dukat | Figuren/Serien, Schwierigkeit/mittel | de:Gul Dukat
+Bozo, der Clown | Figuren/Serien, Schwierigkeit/mittel | de:Bozo, der Clown
+Green Hornet | Figuren/Serien, Schwierigkeit/mittel | de:Green Hornet
+Mary Morstan | Figuren/Serien, Schwierigkeit/mittel | de:Mary Morstan
+Travis Mayweather | Figuren/Serien, Schwierigkeit/mittel | de:Travis Mayweather
+Malcolm Reed | Figuren/Serien, Schwierigkeit/mittel | de:Malcolm Reed
+Skyler White | Figuren/Serien, Schwierigkeit/mittel | de:Skyler White
+Sadako Yamamura | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Sadako Yamamura
+Oma Wetterwachs | Figuren/Bücher, Schwierigkeit/mittel | de:Oma Wetterwachs
+Ludo Bagman | Figuren/Bücher, Schwierigkeit/mittel | de:Ludo Bagman
+Babelfisch | Figuren/Bücher, Schwierigkeit/mittel | de:Babelfisch
+Hvitserk Ragnarsson | Figuren/Bücher, Schwierigkeit/mittel | de:Hvitserk Ragnarsson
+Jiraiya | Figuren/Bücher, Schwierigkeit/mittel | de:Jiraiya
+Palamedes | Figuren/Bücher, Schwierigkeit/mittel | de:Palamedes (Artussage)
+Carcharoth | Figuren/Bücher, Schwierigkeit/mittel | de:Carcharoth
+Tulkas | Figuren/Bücher, Schwierigkeit/mittel | de:Tulkas
+Irmo | Figuren/Bücher, Schwierigkeit/mittel | de:Irmo
+Garschasp | Figuren/Bücher, Schwierigkeit/mittel | de:Garschasp
+Guy Gardner | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Guy Gardner
+Morfin Gaunt | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Morfin Gaunt
+Lana Lang | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Lana Lang
+Justin Finch-Fletchley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Justin Finch-Fletchley
+Della Duck | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Della Duck
+Olive Oyl | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Olive Oyl
+Mr. Mxyzptlk | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mr. Mxyzptlk
+The Spectre | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:The Spectre
+Maciste | Figuren/Filme, Schwierigkeit/mittel | de:Maciste
+Lord Peter Wimsey | Figuren/Filme, Schwierigkeit/mittel | de:Lord Peter Wimsey
+Sheriff von Nottingham | Figuren/Filme, Schwierigkeit/mittel | de:Sheriff von Nottingham
+Vesper Lynd | Figuren/Filme, Schwierigkeit/mittel | de:Vesper Lynd
+Azog | Figuren/Filme, Schwierigkeit/schwer | de:Azog
+Tex Willer | Figuren/Comics, Schwierigkeit/mittel | de:Tex Willer
+Tank Girl | Figuren/Comics, Schwierigkeit/mittel | de:Tank Girl
+Majestix | Figuren/Comics, Schwierigkeit/mittel | de:Majestix
+Bowsette | Figuren/Comics, Schwierigkeit/mittel | de:Bowsette
+She-Ra | Figuren/Videospiele, Schwierigkeit/schwer | de:She-Ra
+Kyle Katarn | Figuren/Videospiele, Schwierigkeit/schwer | de:Kyle Katarn
+Graf Zahl | Figuren/Serien, Schwierigkeit/mittel | de:Graf Zahl
+Simon Templar | Figuren/Serien, Schwierigkeit/mittel | de:Simon Templar
+Arthur Dent | Figuren/Serien, Schwierigkeit/mittel | de:Arthur Dent
+Leroy Jethro Gibbs | Figuren/Serien, Schwierigkeit/mittel | de:Leroy Jethro Gibbs
+Leodegrance | Figuren/Serien, Schwierigkeit/mittel | de:Leodegrance
+Alia Atreides | Figuren/Serien, Schwierigkeit/mittel | de:Alia Atreides
+Michael Burnham | Figuren/Serien, Schwierigkeit/mittel | de:Michael Burnham
+Schnappi | Figuren/Serien, Schwierigkeit/mittel | de:Schnappi
+Seto Kaiba | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Seto Kaiba
+Eagle Sam | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Eagle Sam
+Emily Strange | Figuren/Bücher, Schwierigkeit/mittel | de:Emily Strange
+Cathbad | Figuren/Bücher, Schwierigkeit/mittel | de:Cathbad
+Lei Gong | Figuren/Bücher, Schwierigkeit/mittel | de:Lei Gong (Gottheit)
+Branwen | Figuren/Bücher, Schwierigkeit/mittel | de:Branwen
+Linda | Figuren/Bücher, Schwierigkeit/mittel | de:Linda (estnische Mythologie)
+Elongated Man | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Elongated Man
+Adam Strange | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Adam Strange
+Madam Rosmerta | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Madam Rosmerta
+Petruschka | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Petruschka
+Steel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Steel (Comicserie)
+Shaak Ti | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Shaak Ti
+Mortimer Maus | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mortimer Maus
+Squirrel Girl | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Squirrel Girl
+Metamorpho | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Metamorpho
+Private Snafu | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Private Snafu
+Gary Chalmers | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Gary Chalmers
+Tingeltangel-Mel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Tingeltangel-Mel
+Horatio McCallister | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Horatio McCallister
+Der Blutige Baron | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Der Blutige Baron
+Mammy Two-Shoes | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mammy Two-Shoes
+Buster Brown | Figuren/Filme, Schwierigkeit/schwer | de:Buster Brown (Comicfigur)
+Magdalena Dursley | Figuren/Filme, Schwierigkeit/schwer | de:Magdalena Dursley
+Henry Chinaski | Figuren/Filme, Schwierigkeit/schwer | de:Henry Chinaski
+Tricia McMillan | Figuren/Filme, Schwierigkeit/schwer | de:Tricia McMillan
+Emmanuelle | Figuren/Filme, Schwierigkeit/schwer | de:Emmanuelle
+Art the Clown | Figuren/Filme, Schwierigkeit/schwer | de:Art the Clown
+Cocco Bill | Figuren/Comics, Schwierigkeit/mittel | de:Cocco Bill
+Emil Erpel | Figuren/Comics, Schwierigkeit/mittel | de:Emil Erpel
+Huntress | Figuren/Comics, Schwierigkeit/mittel | de:Huntress
+Alfred E. Neumann | Figuren/Comics, Schwierigkeit/mittel | de:Alfred E. Neumann
+King K. Rool | Figuren/Videospiele, Schwierigkeit/schwer | de:King K. Rool
+Tom Nook | Figuren/Videospiele, Schwierigkeit/schwer | de:Tom Nook
+Anarky | Figuren/Videospiele, Schwierigkeit/schwer | de:Anarky
+Jessica Atreides | Figuren/Videospiele, Schwierigkeit/schwer | de:Jessica Atreides
+Reginald Barclay | Figuren/Videospiele, Schwierigkeit/schwer | de:Reginald Barclay
+Toadette | Figuren/Videospiele, Schwierigkeit/schwer | de:Toadette
+Peppermint Patty | Figuren/Serien, Schwierigkeit/mittel | de:Peppermint Patty
+K.I.T.T. | Figuren/Serien, Schwierigkeit/mittel | de:K.I.T.T.
+Patsy Walker | Figuren/Serien, Schwierigkeit/mittel | de:Patsy Walker
+Fonzie | Figuren/Serien, Schwierigkeit/mittel | de:Fonzie
+Bernadette Rostenkowski | Figuren/Serien, Schwierigkeit/mittel | de:Bernadette Rostenkowski
+Jake Sisko | Figuren/Serien, Schwierigkeit/mittel | de:Jake Sisko
+Harry Bosch | Figuren/Serien, Schwierigkeit/mittel | de:Harry Bosch
+Adrian Mole | Figuren/Serien, Schwierigkeit/mittel | de:Adrian Mole
+Kartobot | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Kartobot
+Monchhichi | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Monchhichi
+Erlang Shen | Figuren/Bücher, Schwierigkeit/mittel | de:Erlang Shen
+Trimalchio | Figuren/Bücher, Schwierigkeit/mittel | de:Trimalchio
+Giselher | Figuren/Bücher, Schwierigkeit/mittel | de:Giselher
+Nowzar | Figuren/Bücher, Schwierigkeit/mittel | de:Nowzar
+Mabon | Figuren/Bücher, Schwierigkeit/mittel | de:Mabon
+Sir Lionel | Figuren/Bücher, Schwierigkeit/mittel | de:Sir Lionel
+Twrch Trwyth | Figuren/Bücher, Schwierigkeit/mittel | de:Twrch Trwyth
+The Demon | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:The Demon
+El Diablo | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:El Diablo (Comicfigur)
+Merope Gaunt | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Merope Gaunt
+Willi Wiberg | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Willi Wiberg
+Badr al-Budur | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Badr al-Budur
+Nimmerklug | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Nimmerklug
+Kearney Zzyzwicz | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Kearney Zzyzwicz
+Bosko | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Bosko (Zeichentrickfigur)
+Yakky Doodle | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Yakky Doodle
+Mighty Mouse | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mighty Mouse (Zeichentrick)
+Will Scarlet | Figuren/Filme, Schwierigkeit/schwer | de:Will Scarlet
+Laurie Strode | Figuren/Filme, Schwierigkeit/schwer | de:Laurie Strode
+Travis Bickle | Figuren/Filme, Schwierigkeit/schwer | de:Travis Bickle
+Richie Rich | Figuren/Comics, Schwierigkeit/mittel | de:Richie Rich (Comic)
+Rita Rührig | Figuren/Comics, Schwierigkeit/mittel | de:Rita Rührig
+Gwenpool | Figuren/Comics, Schwierigkeit/mittel | de:Gwenpool
+Captain Atom | Figuren/Comics, Schwierigkeit/mittel | de:Captain Atom
+Mongul | Figuren/Videospiele, Schwierigkeit/schwer | de:Mongul
+Bill Tanner | Figuren/Videospiele, Schwierigkeit/schwer | de:Bill Tanner
+Elim Garak | Figuren/Videospiele, Schwierigkeit/schwer | de:Elim Garak
+Ro Laren | Figuren/Videospiele, Schwierigkeit/schwer | de:Ro Laren
+Sheena – Königin des Dschungels | Figuren/Serien, Schwierigkeit/mittel | de:Sheena – Königin des Dschungels (Comic)
+Irulan Corrino | Figuren/Serien, Schwierigkeit/mittel | de:Irulan Corrino
+Walter White Jr. | Figuren/Serien, Schwierigkeit/mittel | de:Walter White Jr.
+Marie Schrader | Figuren/Serien, Schwierigkeit/mittel | de:Marie Schrader
+Herbie | Figuren/Serien, Schwierigkeit/mittel | de:Herbie
+Hopalong Cassidy | Figuren/Serien, Schwierigkeit/mittel | de:Hopalong Cassidy
+Steve Harrington | Figuren/Serien, Schwierigkeit/mittel | de:Steve Harrington
+Ezra Bridger | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Ezra Bridger
+Aethicus | Figuren/Bücher, Schwierigkeit/mittel | de:Aethicus
+Havelock Vetinari | Figuren/Bücher, Schwierigkeit/mittel | de:Havelock Vetinari
+Makardhwaja | Figuren/Bücher, Schwierigkeit/mittel | de:Makardhwaja
+Golliwog | Figuren/Bücher, Schwierigkeit/mittel | de:Golliwog
+Sām | Figuren/Bücher, Schwierigkeit/mittel | de:Sām
+Jan Onufry Zagłoba | Figuren/Bücher, Schwierigkeit/mittel | de:Jan Onufry Zagłoba
+Melwas | Figuren/Bücher, Schwierigkeit/mittel | de:Melwas
+Richter Di | Figuren/Bücher, Schwierigkeit/mittel | de:Richter Di
+Bojan | Figuren/Bücher, Schwierigkeit/mittel | de:Bojan (Barde)
+Kalle Blomquist | Figuren/Bücher, Schwierigkeit/mittel | de:Kalle Blomquist
+Elric von Melniboné | Figuren/Bücher, Schwierigkeit/mittel | de:Elric von Melniboné
+Vorlost Gaunt | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Vorlost Gaunt
+Wilhelmina Raue-Pritsche | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Wilhelmina Raue-Pritsche
+Captain Marvel Jr. | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Captain Marvel Jr.
+Mister Magoo | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mister Magoo
+Madame Mim | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Madame Mim
+Mary Marvel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mary Marvel
+Kirk van Houten | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Kirk van Houten
+Coco – Der neugierige Affe | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Coco – Der neugierige Affe
+Raggedy Ann | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Raggedy Ann
+Bienenmann | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Bienenmann
+The Spirit | Figuren/Filme, Schwierigkeit/schwer | de:The Spirit
+Friar Tuck | Figuren/Filme, Schwierigkeit/schwer | de:Friar Tuck
+Charles Foster Kane | Figuren/Filme, Schwierigkeit/schwer | de:Charles Foster Kane
+Riepischiep | Figuren/Filme, Schwierigkeit/schwer | de:Riepischiep
+Diddl | Figuren/Comics, Schwierigkeit/mittel | de:Diddl
+Naranjito | Figuren/Comics, Schwierigkeit/mittel | de:Naranjito (Maskottchen)
+Hugo Habicht | Figuren/Comics, Schwierigkeit/mittel | de:Hugo Habicht
+Helferlein | Figuren/Comics, Schwierigkeit/mittel | de:Helferlein
+Zacharias Zorngiebel | Figuren/Comics, Schwierigkeit/mittel | de:Zacharias Zorngiebel
+Gitta Gans | Figuren/Comics, Schwierigkeit/mittel | de:Gitta Gans
+Jolly Jumper | Figuren/Comics, Schwierigkeit/mittel | de:Jolly Jumper
+Supergoof | Figuren/Comics, Schwierigkeit/mittel | de:Supergoof
+Joe Chill | Figuren/Videospiele, Schwierigkeit/schwer | de:Joe Chill
+Captain Flint | Figuren/Serien, Schwierigkeit/mittel | de:Captain Flint
+OSS 117 | Figuren/Serien, Schwierigkeit/mittel | de:OSS 117
+Abby Sciuto | Figuren/Serien, Schwierigkeit/mittel | de:Abby Sciuto
+Caitlin „Kate“ Todd | Figuren/Serien, Schwierigkeit/mittel | de:Caitlin „Kate“ Todd
+Feyd-Rautha Harkonnen | Figuren/Serien, Schwierigkeit/schwer | de:Feyd-Rautha Harkonnen
+Martok | Figuren/Serien, Schwierigkeit/schwer | de:Martok
+Gowron | Figuren/Serien, Schwierigkeit/schwer | de:Gowron
+Claire Underwood | Figuren/Serien, Schwierigkeit/schwer | de:Claire Underwood
+My Melody | Figuren/Anime & Manga, Schwierigkeit/schwer | de:My Melody
+Samuel Mumm | Figuren/Bücher, Schwierigkeit/mittel | de:Samuel Mumm
+Nanny Ogg | Figuren/Bücher, Schwierigkeit/mittel | de:Nanny Ogg
+Aradia | Figuren/Bücher, Schwierigkeit/mittel | de:Aradia
+Erichtho | Figuren/Bücher, Schwierigkeit/mittel | de:Erichtho
+Armida | Figuren/Bücher, Schwierigkeit/mittel | de:Armida
+Pelleas | Figuren/Bücher, Schwierigkeit/mittel | de:Pelleas
+Bertram Wooster | Figuren/Bücher, Schwierigkeit/mittel | de:Bertram Wooster
+Finn von Friesland | Figuren/Bücher, Schwierigkeit/mittel | de:Finn von Friesland
+Rudolph Fentz | Figuren/Bücher, Schwierigkeit/mittel | de:Rudolph Fentz
+Dame Carcas | Figuren/Bücher, Schwierigkeit/mittel | de:Dame Carcas
+Rastignac | Figuren/Bücher, Schwierigkeit/mittel | de:Rastignac
+Svengali | Figuren/Bücher, Schwierigkeit/mittel | de:Svengali (Fiktive Figur)
+Trauerpfützler | Figuren/Bücher, Schwierigkeit/mittel | de:Trauerpfützler
+Don Juan Matus | Figuren/Bücher, Schwierigkeit/mittel | de:Don Juan Matus
+Hildebrand | Figuren/Bücher, Schwierigkeit/mittel | de:Hildebrand
+Pete Ross | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Pete Ross
+Strolchi | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Strolchi
+Sabrina Spellman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Sabrina Spellman
+Joe Swanson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Joe Swanson
+Murdoc Niccals | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Murdoc Niccals
+Wile E. Coyote | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Wile E. Coyote
+Selma Bouvier | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Selma Bouvier
+Patty Bouvier | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Patty Bouvier
+Dr. Mabuse | Figuren/Filme, Schwierigkeit/schwer | de:Dr. Mabuse
+Madita | Figuren/Filme, Schwierigkeit/schwer | de:Madita (literarische Figur)
+Dwalin | Figuren/Filme, Schwierigkeit/schwer | de:Dwalin (Mittelerde)
+Billy the Puppet | Figuren/Filme, Schwierigkeit/schwer | de:Billy the Puppet
+Dan Dare, Pilot of the Future | Figuren/Comics, Schwierigkeit/mittel | de:Dan Dare, Pilot of the Future
+Zé Povinho | Figuren/Comics, Schwierigkeit/mittel | de:Zé Povinho
+RanXerox | Figuren/Comics, Schwierigkeit/mittel | de:RanXerox
+Kommissar Hunter | Figuren/Comics, Schwierigkeit/mittel | de:Kommissar Hunter
+Lakitu | Figuren/Videospiele, Schwierigkeit/schwer | de:Lakitu
+Kanan Jarrus | Figuren/Videospiele, Schwierigkeit/schwer | de:Kanan Jarrus
+Will Graham | Figuren/Serien, Schwierigkeit/schwer | de:Will Graham
+Tony DiNozzo | Figuren/Serien, Schwierigkeit/schwer | de:Tony DiNozzo
+Shaddam Corrino | Figuren/Serien, Schwierigkeit/schwer | de:Shaddam Corrino
+Leto Atreides | Figuren/Serien, Schwierigkeit/schwer | de:Leto Atreides
+Keroppi | Figuren/Serien, Schwierigkeit/schwer | de:Keroppi
+Una Chin-Riley | Figuren/Serien, Schwierigkeit/schwer | de:Una Chin-Riley
+Rowlf | Figuren/Serien, Schwierigkeit/schwer | de:Rowlf
+Tinky-Winky | Figuren/Serien, Schwierigkeit/schwer | de:Tinky-Winky
+Garsiwaz | Figuren/Bücher, Schwierigkeit/mittel | de:Garsiwaz
+Mihrab | Figuren/Bücher, Schwierigkeit/mittel | de:Mihrab (Mythologie)
+Tahmine | Figuren/Bücher, Schwierigkeit/schwer | de:Tahmine
+Dinadan | Figuren/Bücher, Schwierigkeit/schwer | de:Dinadan
+Ar-Pharazôn | Figuren/Bücher, Schwierigkeit/schwer | de:Ar-Pharazôn
+George Smiley | Figuren/Bücher, Schwierigkeit/schwer | de:George Smiley
+König Ban | Figuren/Bücher, Schwierigkeit/schwer | de:König Ban
+Guy of Warwick | Figuren/Bücher, Schwierigkeit/schwer | de:Guy of Warwick
+Dagonet | Figuren/Bücher, Schwierigkeit/schwer | de:Dagonet
+Askeladden | Figuren/Bücher, Schwierigkeit/schwer | de:Askeladden
+Sir Griflet | Figuren/Bücher, Schwierigkeit/schwer | de:Sir Griflet
+Ysbaddaden | Figuren/Bücher, Schwierigkeit/schwer | de:Ysbaddaden
+Michał Wołodyjowski | Figuren/Bücher, Schwierigkeit/schwer | de:Michał Wołodyjowski
+Reineke Fuchs | Figuren/Bücher, Schwierigkeit/schwer | de:Reineke Fuchs
+Roger Rabbit | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Roger Rabbit
+Phantom Stranger | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Phantom Stranger
+Pimpa | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Pimpa
+Animal Man | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Animal Man
+Helen Lovejoy | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Helen Lovejoy
+Dr. Livesey | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Dr. Livesey
+Mrs. Norris | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mrs. Norris
+Luann van Houten | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Luann van Houten
+Adam West | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Adam West (Trickfigur)
+Doris Peterson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Doris Peterson
+Topo Gigio | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Topo Gigio
+Elizabeth Hoover | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Elizabeth Hoover
+Doc Savage | Figuren/Filme, Schwierigkeit/schwer | de:Doc Savage
+Guy of Gisborne | Figuren/Filme, Schwierigkeit/schwer | de:Guy of Gisborne
+Bulldog Drummond | Figuren/Filme, Schwierigkeit/schwer | de:Bulldog Drummond
+Indiana Goof | Figuren/Comics, Schwierigkeit/mittel | de:Indiana Goof
+Kewpie | Figuren/Comics, Schwierigkeit/mittel | de:Kewpie
+Sweet Gwendoline | Figuren/Comics, Schwierigkeit/mittel | de:Sweet Gwendoline
+Hawkwoman | Figuren/Comics, Schwierigkeit/mittel | de:Hawkwoman
+Verleihnix | Figuren/Videospiele, Schwierigkeit/schwer | de:Verleihnix
+Dixie Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Dixie Kong
+Creeper | Figuren/Videospiele, Schwierigkeit/schwer | de:Creeper (Comicreihe)
+Azrael | Figuren/Videospiele, Schwierigkeit/schwer | de:Azrael (Comicserie)
+Kamek | Figuren/Videospiele, Schwierigkeit/schwer | de:Kamek
+Aya Brea | Figuren/Videospiele, Schwierigkeit/schwer | de:Aya Brea
+Kahless | Figuren/Videospiele, Schwierigkeit/schwer | de:Kahless
+Hera Syndulla | Figuren/Videospiele, Schwierigkeit/schwer | de:Hera Syndulla
+Saw Gerrera | Figuren/Videospiele, Schwierigkeit/schwer | de:Saw Gerrera
+Bernd das Brot | Figuren/Serien, Schwierigkeit/schwer | de:Bernd das Brot
+Ziva David | Figuren/Serien, Schwierigkeit/schwer | de:Ziva David
+Billy Bones | Figuren/Serien, Schwierigkeit/schwer | de:Billy Bones
+Yuki Nagato | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Yuki Nagato
+Ochako Uraraka | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Ochako Uraraka
+Susanne Sto Helit | Figuren/Bücher, Schwierigkeit/schwer | de:Susanne Sto Helit
+Tiffany Weh | Figuren/Bücher, Schwierigkeit/schwer | de:Tiffany Weh
+Hadschi Halef Omar | Figuren/Bücher, Schwierigkeit/schwer | de:Hadschi Halef Omar
+Froech | Figuren/Bücher, Schwierigkeit/schwer | de:Froech
+Kara Ben Nemsi | Figuren/Bücher, Schwierigkeit/schwer | de:Kara Ben Nemsi
+Vautrin | Figuren/Bücher, Schwierigkeit/schwer | de:Vautrin
+Tartarin von Tarascon | Figuren/Bücher, Schwierigkeit/schwer | de:Tartarin von Tarascon
+A. J. Raffles | Figuren/Bücher, Schwierigkeit/schwer | de:A. J. Raffles
+Goldlöckchen | Figuren/Bücher, Schwierigkeit/schwer | de:Goldlöckchen
+B’wana Beast | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:B’wana Beast
+Deadman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Deadman (Comicserie)
+Tabaluga | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Tabaluga
+Bronze Tiger | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Bronze Tiger
+Koziołek Matołek | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Koziołek Matołek
+Gil Gunderson | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Gil Gunderson
+Zwiebelchen | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Zwiebelchen
+Dolphin Starbeam | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Dolphin Starbeam
+Koko der Clown | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Koko der Clown
+Congo Bill | Figuren/Filme, Schwierigkeit/schwer | de:Congo Bill
+Lotta aus der Krachmacherstraße | Figuren/Filme, Schwierigkeit/schwer | de:Lotta aus der Krachmacherstraße
+Natty Bumppo | Figuren/Filme, Schwierigkeit/schwer | de:Natty Bumppo
+Jame Gumb | Figuren/Filme, Schwierigkeit/schwer | de:Jame Gumb
+Annie Wilkes | Figuren/Filme, Schwierigkeit/schwer | de:Annie Wilkes
+Mr. Moto | Figuren/Filme, Schwierigkeit/schwer | de:Mr. Moto
+Globi | Figuren/Comics, Schwierigkeit/schwer | de:Globi
+Inspektor Issel | Figuren/Comics, Schwierigkeit/schwer | de:Inspektor Issel
+Werner | Figuren/Comics, Schwierigkeit/schwer | de:Werner (Comic)
+Pig Pen | Figuren/Comics, Schwierigkeit/schwer | de:Pig Pen
+Turok | Figuren/Videospiele, Schwierigkeit/schwer | de:Turok
+Automatix | Figuren/Videospiele, Schwierigkeit/schwer | de:Automatix
+Oddjob | Figuren/Videospiele, Schwierigkeit/schwer | de:Oddjob
+Huggy Wuggy | Figuren/Videospiele, Schwierigkeit/schwer | de:Huggy Wuggy
+Sabine Wren | Figuren/Videospiele, Schwierigkeit/schwer | de:Sabine Wren
+König Buu Huu | Figuren/Videospiele, Schwierigkeit/schwer | de:König Buu Huu
+Eclipso | Figuren/Serien, Schwierigkeit/schwer | de:Eclipso
+Weyoun | Figuren/Serien, Schwierigkeit/schwer | de:Weyoun
+Vic Fontaine | Figuren/Serien, Schwierigkeit/schwer | de:Vic Fontaine
+Kate Beckett | Figuren/Serien, Schwierigkeit/schwer | de:Kate Beckett
+Glossu Rabban | Figuren/Serien, Schwierigkeit/schwer | de:Glossu Rabban
+Michael Knight | Figuren/Serien, Schwierigkeit/schwer | de:Michael Knight
+Keiko O’Brien | Figuren/Serien, Schwierigkeit/schwer | de:Keiko O’Brien
+Hank Moody | Figuren/Serien, Schwierigkeit/schwer | de:Hank Moody
+Surak | Figuren/Serien, Schwierigkeit/schwer | de:Surak
+Paul Temple | Figuren/Bücher, Schwierigkeit/schwer | de:Paul Temple
+Cormac Conn Longas | Figuren/Bücher, Schwierigkeit/schwer | de:Cormac Conn Longas
+Bajun | Figuren/Bücher, Schwierigkeit/schwer | de:Bajun
+Griseldis | Figuren/Bücher, Schwierigkeit/schwer | de:Griseldis (Decamerone)
+Klingsor | Figuren/Bücher, Schwierigkeit/schwer | de:Klingsor
+Josef Schwejk | Figuren/Bücher, Schwierigkeit/schwer | de:Josef Schwejk
+Pepe Carvalho | Figuren/Bücher, Schwierigkeit/schwer | de:Pepe Carvalho
+Pünkelchen | Figuren/Bücher, Schwierigkeit/schwer | de:Pünkelchen
+Immram Curaig Maíle Dúin | Figuren/Bücher, Schwierigkeit/schwer | de:Immram Curaig Maíle Dúin
+Professor Tarantoga | Figuren/Bücher, Schwierigkeit/schwer | de:Professor Tarantoga
+Bat Lash | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Bat Lash
+Kamandi | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Kamandi
+Rip Hunter, Time Master | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Rip Hunter, Time Master
+Jonathan Kent | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Jonathan Kent (Comic)
+Catman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Catman
+Pif | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Pif (Comic)
+Marvin Monroe | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Marvin Monroe
+Brandine Spuckler | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Brandine Spuckler
+Mori Calliope | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mori Calliope
+The Fox and The Crow | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:The Fox and The Crow
+Sartana | Figuren/Filme, Schwierigkeit/schwer | de:Sartana (fiktive Person)
+Rerun van Pelt | Figuren/Comics, Schwierigkeit/schwer | de:Rerun van Pelt
+Super-Meier | Figuren/Comics, Schwierigkeit/schwer | de:Super-Meier
+Cranky Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Cranky Kong
+Toadsworth | Figuren/Videospiele, Schwierigkeit/schwer | de:Toadsworth
+Methusalix | Figuren/Videospiele, Schwierigkeit/schwer | de:Methusalix
+Hershel Layton | Figuren/Videospiele, Schwierigkeit/schwer | de:Hershel Layton
+Marth | Figuren/Videospiele, Schwierigkeit/schwer | de:Marth (Computerspielfigur)
+Willy Werkel | Figuren/Videospiele, Schwierigkeit/schwer | de:Willy Werkel
+Larry Laffer | Figuren/Videospiele, Schwierigkeit/schwer | de:Larry Laffer
+Lwaxana Troi | Figuren/Videospiele, Schwierigkeit/schwer | de:Lwaxana Troi
+Dr. Kildare | Figuren/Serien, Schwierigkeit/schwer | de:Dr. Kildare
+Lew Archer | Figuren/Serien, Schwierigkeit/schwer | de:Lew Archer
+Saavik | Figuren/Serien, Schwierigkeit/schwer | de:Saavik
+Ghanima Atreides | Figuren/Serien, Schwierigkeit/schwer | de:Ghanima Atreides
+Alan Partridge | Figuren/Serien, Schwierigkeit/schwer | de:Alan Partridge
+Amanda Grayson | Figuren/Serien, Schwierigkeit/schwer | de:Amanda Grayson
+Philippa Georgiou | Figuren/Serien, Schwierigkeit/schwer | de:Philippa Georgiou
+Kyon | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Kyon (Figur)
+Karabossa | Figuren/Bücher, Schwierigkeit/schwer | de:Karabossa
+Bao Zhong | Figuren/Bücher, Schwierigkeit/schwer | de:Bao Zhong
+Lunete | Figuren/Bücher, Schwierigkeit/schwer | de:Lunete
+Volker von Alzey | Figuren/Bücher, Schwierigkeit/schwer | de:Volker von Alzey
+Mr. Tompkins | Figuren/Bücher, Schwierigkeit/schwer | de:Mr. Tompkins
+Nestor Burma | Figuren/Bücher, Schwierigkeit/schwer | de:Nestor Burma
+Odradek | Figuren/Bücher, Schwierigkeit/schwer | de:Odradek
+Sir Lucan | Figuren/Bücher, Schwierigkeit/schwer | de:Sir Lucan
+Van Veeteren | Figuren/Bücher, Schwierigkeit/schwer | de:Van Veeteren
+JT LeRoy | Figuren/Bücher, Schwierigkeit/schwer | de:JT LeRoy
+Matt Helm | Figuren/Bücher, Schwierigkeit/schwer | de:Matt Helm
+Peppone | Figuren/Bücher, Schwierigkeit/schwer | de:Peppone
+Shunashepa | Figuren/Bücher, Schwierigkeit/schwer | de:Shunashepa
+Marlon Bundo | Figuren/Bücher, Schwierigkeit/schwer | de:Marlon Bundo
+Blue Devil | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Blue Devil
+Chronos | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Chronos (Comicserie)
+Lucy Lane | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Lucy Lane
+Martha Kent | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Martha Kent
+Streaky | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Streaky
+Highfather | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Highfather
+Amethyst, Princess of Gemworld | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Amethyst, Princess of Gemworld
+Buddy | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Buddy (Zeichentrickfigur)
+Uter Zörker | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Uter Zörker
+The Tick | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:The Tick
+Baby Lilly | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Baby Lilly
+Falbala | Figuren/Filme, Schwierigkeit/schwer | de:Falbala
+Ender Wiggin | Figuren/Filme, Schwierigkeit/schwer | de:Ender Wiggin
+Axel Foley | Figuren/Filme, Schwierigkeit/schwer | de:Axel Foley
+Marion Crane | Figuren/Filme, Schwierigkeit/schwer | de:Marion Crane
+Jean-Baptiste Grenouille | Figuren/Filme, Schwierigkeit/schwer | de:Jean-Baptiste Grenouille
+Aztek | Figuren/Comics, Schwierigkeit/schwer | de:Aztek
+Jungle Jim | Figuren/Comics, Schwierigkeit/schwer | de:Jungle Jim
+The Ray | Figuren/Comics, Schwierigkeit/schwer | de:The Ray
+Damage | Figuren/Comics, Schwierigkeit/schwer | de:Damage
+Doctor Occult | Figuren/Comics, Schwierigkeit/schwer | de:Doctor Occult
+Castor Oyl | Figuren/Comics, Schwierigkeit/schwer | de:Castor Oyl
+Arthur, das Gespenst | Figuren/Comics, Schwierigkeit/schwer | de:Arthur, das Gespenst
+Pepsiman | Figuren/Videospiele, Schwierigkeit/schwer | de:Pepsiman
+Funky Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Funky Kong
+Gordon Shumway | Figuren/Videospiele, Schwierigkeit/schwer | de:Gordon Shumway
+Cal Kestis | Figuren/Videospiele, Schwierigkeit/schwer | de:Cal Kestis
+Sim | Figuren/Videospiele, Schwierigkeit/schwer | de:Sim (Computerspielfigur)
+Horst Schimanski | Figuren/Serien, Schwierigkeit/schwer | de:Horst Schimanski
+Lemmy Caution | Figuren/Serien, Schwierigkeit/schwer | de:Lemmy Caution
+Dr. Donald „Ducky“ Mallard | Figuren/Serien, Schwierigkeit/schwer | de:Dr. Donald „Ducky“ Mallard
+Timothy McGee | Figuren/Serien, Schwierigkeit/schwer | de:Timothy McGee
+Johann Gambolputty | Figuren/Serien, Schwierigkeit/schwer | de:Johann Gambolputty
+Bernard Quatermass | Figuren/Serien, Schwierigkeit/schwer | de:Bernard Quatermass
+Francis Dolarhyde | Figuren/Serien, Schwierigkeit/schwer | de:Francis Dolarhyde
+Paul Stamets | Figuren/Serien, Schwierigkeit/schwer | de:Paul Stamets
+Lennie Briscoe | Figuren/Serien, Schwierigkeit/schwer | de:Lennie Briscoe
+Dipsy | Figuren/Serien, Schwierigkeit/schwer | de:Dipsy
+Itsuki Koizumi | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Itsuki Koizumi
+Agaton Sax | Figuren/Bücher, Schwierigkeit/schwer | de:Agaton Sax
+Myron-Bolitar-Reihe | Figuren/Bücher, Schwierigkeit/schwer | de:Myron-Bolitar-Reihe
+Fedelm | Figuren/Bücher, Schwierigkeit/schwer | de:Fedelm
+Sinthgunt | Figuren/Bücher, Schwierigkeit/schwer | de:Sinthgunt
+Marcus Didius Falco | Figuren/Bücher, Schwierigkeit/schwer | de:Marcus Didius Falco
+Feirefiz | Figuren/Bücher, Schwierigkeit/schwer | de:Feirefiz
+Naomi Wildman | Figuren/Bücher, Schwierigkeit/schwer | de:Naomi Wildman
+Dedi | Figuren/Bücher, Schwierigkeit/schwer | de:Dedi
+Ursus | Figuren/Bücher, Schwierigkeit/schwer | de:Ursus (fiktive Person)
+Francus | Figuren/Bücher, Schwierigkeit/schwer | de:Francus
+Hong Fu Nü | Figuren/Bücher, Schwierigkeit/schwer | de:Hong Fu Nü
+Laban, das kleine Gespenst | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Laban, das kleine Gespenst (Buchreihe)
+Warlord | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Warlord (Comicserie)
+Emil Hamilton | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Emil Hamilton
+Baby Huey | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Baby Huey (Figur)
+Kat Nipp | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Kat Nipp
+Pumuckl | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Pumuckl
+Robert April | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Robert April
+Cool Cat | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Cool Cat (Figur)
+Lurleen Lumpkin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Lurleen Lumpkin
+Hyman Krustofski | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Hyman Krustofski
+Catherine Tramell | Figuren/Filme, Schwierigkeit/schwer | de:Catherine Tramell
+Korak | Figuren/Filme, Schwierigkeit/schwer | de:Korak
+Baron Münchhausen | Figuren/Filme, Schwierigkeit/schwer | de:Baron Münchhausen
+Johnny Thunder | Figuren/Comics, Schwierigkeit/schwer | de:Johnny Thunder
+Joe Palooka | Figuren/Comics, Schwierigkeit/schwer | de:Joe Palooka
+Ragman | Figuren/Comics, Schwierigkeit/schwer | de:Ragman
+Atömchen | Figuren/Comics, Schwierigkeit/schwer | de:Atömchen
+Enemy Ace | Figuren/Comics, Schwierigkeit/schwer | de:Enemy Ace
+Lady Death | Figuren/Comics, Schwierigkeit/schwer | de:Lady Death
+Kai Falke | Figuren/Comics, Schwierigkeit/schwer | de:Kai Falke
+Hexley | Figuren/Videospiele, Schwierigkeit/schwer | de:Hexley
+Tiny Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Tiny Kong
+Wrinkly Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Wrinkly Kong
+Candy Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Candy Kong
+Luke Triton | Figuren/Videospiele, Schwierigkeit/schwer | de:Luke Triton
+Gutemine | Figuren/Videospiele, Schwierigkeit/schwer | de:Gutemine
+Prof. I. Gidd | Figuren/Videospiele, Schwierigkeit/schwer | de:Prof. I. Gidd
+The Sandman | Figuren/Serien, Schwierigkeit/schwer | de:The Sandman (Comicreihe 1939)
+Guido Brunetti | Figuren/Serien, Schwierigkeit/schwer | de:Guido Brunetti
+Icheb | Figuren/Serien, Schwierigkeit/schwer | de:Icheb
+Noonien Soong | Figuren/Serien, Schwierigkeit/schwer | de:Noonien Soong
+Jesse Stone | Figuren/Serien, Schwierigkeit/schwer | de:Jesse Stone (Romanfigur)
+Hugh Culber | Figuren/Serien, Schwierigkeit/schwer | de:Hugh Culber
+Winn Adami | Figuren/Serien, Schwierigkeit/schwer | de:Winn Adami
+Todd Alquist | Figuren/Serien, Schwierigkeit/schwer | de:Todd Alquist
+Saru | Figuren/Serien, Schwierigkeit/schwer | de:Saru
+Jack McCoy | Figuren/Serien, Schwierigkeit/schwer | de:Jack McCoy
+Mr. Blobby | Figuren/Serien, Schwierigkeit/schwer | de:Mr. Blobby
+Sexton Blake | Figuren/Bücher, Schwierigkeit/schwer | de:Sexton Blake
+Schnatterrind | Figuren/Bücher, Schwierigkeit/schwer | de:Schnatterrind
+Denethor | Figuren/Bücher, Schwierigkeit/schwer | de:Denethor
+Räuber Hotzenplotz | Figuren/Bücher, Schwierigkeit/schwer | de:Räuber Hotzenplotz
+Brangaine | Figuren/Bücher, Schwierigkeit/schwer | de:Brangaine
+Lord Emsworth | Figuren/Bücher, Schwierigkeit/schwer | de:Lord Emsworth
+Giv | Figuren/Bücher, Schwierigkeit/schwer | de:Giv
+Fliegelflagel | Figuren/Bücher, Schwierigkeit/schwer | de:Fliegelflagel
+Maxim Kammerer | Figuren/Bücher, Schwierigkeit/schwer | de:Maxim Kammerer
+Bran Mak Morn | Figuren/Bücher, Schwierigkeit/schwer | de:Bran Mak Morn
+Djadjaemanch | Figuren/Bücher, Schwierigkeit/schwer | de:Djadjaemanch
+Älteste | Figuren/Bücher, Schwierigkeit/schwer | de:Älteste (Apokalypse)
+Dunyazad | Figuren/Bücher, Schwierigkeit/schwer | de:Dunyazad
+Pow Wow Smith | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Pow Wow Smith
+Black Spider | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Black Spider
+Manchester Black | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Manchester Black
+Petra | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Petra (Maskottchen)
+Slam Bradley | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Slam Bradley
+Condorito | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Condorito
+Detective Chimp | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Detective Chimp
+Elpidio Valdés | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Elpidio Valdés
+Carter Pewterschmidt | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Carter Pewterschmidt
+Francis Griffin | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Francis Griffin
+Kiki Erpel | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Kiki Erpel
+Beans | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Beans (Zeichentrickfigur)
+Goofy Gophers | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Goofy Gophers
+Tom Tucker | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Tom Tucker
+Mecki | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mecki
+Eleanor Abernathy | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Eleanor Abernathy
+Mitch Rapp | Figuren/Filme, Schwierigkeit/schwer | de:Mitch Rapp
+Max Cady | Figuren/Filme, Schwierigkeit/schwer | de:Max Cady
+Doktor Solar | Figuren/Comics, Schwierigkeit/schwer | de:Doktor Solar
+Resurrection Man | Figuren/Comics, Schwierigkeit/schwer | de:Resurrection Man
+Batzarro | Figuren/Comics, Schwierigkeit/schwer | de:Batzarro
+Tarkan | Figuren/Comics, Schwierigkeit/schwer | de:Tarkan (Comic)
+Tom Strong | Figuren/Comics, Schwierigkeit/schwer | de:Tom Strong
+Dieter Düsentrieb | Figuren/Comics, Schwierigkeit/schwer | de:Dieter Düsentrieb
+Lone Sloane | Figuren/Comics, Schwierigkeit/schwer | de:Lone Sloane
+Lanky Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Lanky Kong
+Swanky Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Swanky Kong
+Kiddy Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Kiddy Kong
+Chunky Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Chunky Kong
+Kiki the Cyber Squirrel | Figuren/Videospiele, Schwierigkeit/schwer | de:Kiki the Cyber Squirrel
+Puffy | Figuren/Videospiele, Schwierigkeit/schwer | de:Puffy (Maskottchen)
+Harry Mudd | Figuren/Videospiele, Schwierigkeit/schwer | de:Harry Mudd
+Parakoopa | Figuren/Videospiele, Schwierigkeit/schwer | de:Parakoopa
+Diana Burnwood | Figuren/Videospiele, Schwierigkeit/schwer | de:Diana Burnwood
+Bob Morane | Figuren/Serien, Schwierigkeit/schwer | de:Bob Morane
 Robin Masters | Figuren/Serien, Schwierigkeit/schwer | de:Robin Masters
+Kelex | Figuren/Serien, Schwierigkeit/schwer | de:Kelex
+Vera Rossakoff | Figuren/Serien, Schwierigkeit/schwer | de:Vera Rossakoff
+Jimmy Palmer | Figuren/Serien, Schwierigkeit/schwer | de:Jimmy Palmer
+Thomas Magnum | Figuren/Serien, Schwierigkeit/schwer | de:Thomas Magnum
 Azja | Figuren/Serien, Schwierigkeit/schwer | de:Azja
+Josef Matula | Figuren/Serien, Schwierigkeit/schwer | de:Josef Matula
+Lady Penelope Creighton-Ward | Figuren/Serien, Schwierigkeit/schwer | de:Lady Penelope Creighton-Ward
+Leon Vance | Figuren/Serien, Schwierigkeit/schwer | de:Leon Vance
+Stringfellow „Huckleberry“ Hawke | Figuren/Serien, Schwierigkeit/schwer | de:Stringfellow „Huckleberry“ Hawke
+Käpt’n Blaubär | Figuren/Serien, Schwierigkeit/schwer | de:Käpt’n Blaubär
+Misery Bear | Figuren/Serien, Schwierigkeit/schwer | de:Misery Bear
 Thy’lek Shran | Figuren/Serien, Schwierigkeit/schwer | de:Thy’lek Shran
-Inki | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Inki
-Mort Goldman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Mort Goldman
-Luigi Risotto | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/mittel | de:Luigi Risotto
-Pixar-Lampe | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Pixar-Lampe
-Donna Duck | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Donna Duck
-Holly Dolly | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Holly Dolly
-Gregorowitsch | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Gregorowitsch
+Clown Ferdinand | Figuren/Serien, Schwierigkeit/schwer | de:Clown Ferdinand
+Gabriel Lorca | Figuren/Serien, Schwierigkeit/schwer | de:Gabriel Lorca
+Mikuru Asahina | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Mikuru Asahina
+Yōko Rittonā | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Yōko Rittonā
+Shiji Niangniang | Figuren/Bücher, Schwierigkeit/schwer | de:Shiji Niangniang
+Jerry Cornelius | Figuren/Bücher, Schwierigkeit/schwer | de:Jerry Cornelius
+Jean-Baptiste Adamsberg | Figuren/Bücher, Schwierigkeit/schwer | de:Jean-Baptiste Adamsberg
+Hassling-Ketling of Elgin | Figuren/Bücher, Schwierigkeit/schwer | de:Hassling-Ketling of Elgin
+Ubaoner | Figuren/Bücher, Schwierigkeit/schwer | de:Ubaoner
+Isolde | Figuren/Bücher, Schwierigkeit/schwer | de:Isolde (Tristan-Sage)
+Kati | Figuren/Bücher, Schwierigkeit/schwer | de:Kati (Buchreihe)
+Xavier Harkonnen | Figuren/Bücher, Schwierigkeit/schwer | de:Xavier Harkonnen
+Malvina | Figuren/Bücher, Schwierigkeit/schwer | de:Malvina (Ossian)
+Albion | Figuren/Bücher, Schwierigkeit/schwer | de:Albion (William Blake)
+Nscho-tschi | Figuren/Bücher, Schwierigkeit/schwer | de:Nscho-tschi
+Klara Sesemann | Figuren/Bücher, Schwierigkeit/schwer | de:Klara Sesemann
+Marah Durimeh | Figuren/Bücher, Schwierigkeit/schwer | de:Marah Durimeh
+Fuchur | Figuren/Bücher, Schwierigkeit/schwer | de:Fuchur
+Roderick Alleyn | Figuren/Bücher, Schwierigkeit/schwer | de:Roderick Alleyn
 Babbit and Catstello | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Babbit and Catstello
+Donna Duck | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Donna Duck
+Gregorowitsch | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Gregorowitsch
 Bastian Balthasar Bux | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Bastian Balthasar Bux
-Roger Meyers | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Roger Meyers
-Artie Ziff | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Artie Ziff
+Pixar-Lampe | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Pixar-Lampe
 Marc Antony and Pussyfoot | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Marc Antony and Pussyfoot
+Inki | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Inki
+Mort Goldman | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Mort Goldman
+Luigi Risotto | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Luigi Risotto
+Artie Ziff | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Artie Ziff
 Dewey Largo | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Dewey Largo
-Sabata | Figuren/Filme, Schwierigkeit/mittel | de:Sabata
-Jellosubmarine | Figuren/Filme, Schwierigkeit/mittel | de:Jellosubmarine
-Ham Gravy | Figuren/Filme, Schwierigkeit/mittel | de:Ham Gravy
+Roger Meyers | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Roger Meyers
+Holly Dolly | Figuren/Kinderserien & Zeichentrick, Schwierigkeit/schwer | de:Holly Dolly
+Ham Gravy | Figuren/Filme, Schwierigkeit/schwer | de:Ham Gravy
+Jellosubmarine | Figuren/Filme, Schwierigkeit/schwer | de:Jellosubmarine
 Barbara Jeziorkowska | Figuren/Filme, Schwierigkeit/schwer | de:Barbara Jeziorkowska
 Rotwang | Figuren/Filme, Schwierigkeit/schwer | de:Rotwang
-Jack Palmer | Figuren/Comics, Schwierigkeit/mittel | de:Jack Palmer (Comic)
-Hälge | Figuren/Comics, Schwierigkeit/mittel | de:Hälge
-Den | Figuren/Comics, Schwierigkeit/schwer | de:Den (Comic)
-The Spider | Figuren/Comics, Schwierigkeit/schwer | de:The Spider
+Sabata | Figuren/Filme, Schwierigkeit/schwer | de:Sabata
 Captain Canuck | Figuren/Comics, Schwierigkeit/schwer | de:Captain Canuck
-Haunted Tank | Figuren/Comics, Schwierigkeit/schwer | de:Haunted Tank
+Jack Palmer | Figuren/Comics, Schwierigkeit/schwer | de:Jack Palmer (Comic)
+The Spider | Figuren/Comics, Schwierigkeit/schwer | de:The Spider
 Cave Carson | Figuren/Comics, Schwierigkeit/schwer | de:Cave Carson
-Chunky Kong | Figuren/Videospiele, Schwierigkeit/mittel | de:Chunky Kong
-Parakoopa | Figuren/Videospiele, Schwierigkeit/mittel | de:Parakoopa
-Diana Burnwood | Figuren/Videospiele, Schwierigkeit/mittel | de:Diana Burnwood
-Kiki the Cyber Squirrel | Figuren/Videospiele, Schwierigkeit/mittel | de:Kiki the Cyber Squirrel
-Swanky Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Swanky Kong
-Lanky Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Lanky Kong
-Puffy | Figuren/Videospiele, Schwierigkeit/schwer | de:Puffy (Maskottchen)
-Kiddy Kong | Figuren/Videospiele, Schwierigkeit/schwer | de:Kiddy Kong
-Harry Mudd | Figuren/Videospiele, Schwierigkeit/schwer | de:Harry Mudd
-Yōko Rittonā | Figuren/Anime & Manga, Schwierigkeit/mittel | de:Yōko Rittonā
-Mikuru Asahina | Figuren/Anime & Manga, Schwierigkeit/schwer | de:Mikuru Asahina
+Den | Figuren/Comics, Schwierigkeit/schwer | de:Den (Comic)
+Hälge | Figuren/Comics, Schwierigkeit/schwer | de:Hälge
+Haunted Tank | Figuren/Comics, Schwierigkeit/schwer | de:Haunted Tank
