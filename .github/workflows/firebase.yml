@@ -31,9 +31,14 @@ jobs:
           echo "$SA" > "$RUNNER_TEMP/sa.json"
           GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json" npx -y firebase-tools@13 hosting:sites:create wer-bin-ich-quiz --project wer-bin-ich-e99c0 --non-interactive || true
           rm -f "$RUNNER_TEMP/sa.json"
-      - uses: FirebaseExtended/action-hosting-deploy@v0
+      - uses: actions/setup-node@v4
         with:
-          repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_WER_BIN_ICH }}
-          channelId: live
-          projectId: wer-bin-ich-e99c0
+          node-version: 20
+      - name: Hochladen
+        env:
+          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_WER_BIN_ICH }}
+        run: |
+          echo "$SA" > "$RUNNER_TEMP/sa.json"
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json"
+          npx -y firebase-tools@13 deploy --only hosting --project wer-bin-ich-e99c0 --non-interactive --message "${GITHUB_SHA::7}"
+          rm -f "$RUNNER_TEMP/sa.json"
