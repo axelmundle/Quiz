@@ -35,27 +35,32 @@ ARTEN = [
 ]
 
 
-def fetch(url, timeout):
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
+def fetch(url, timeout, q=None):
+    data = urllib.parse.urlencode({'query': q}).encode() if q is not None else None
+    req = urllib.request.Request(url, data=data, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json',
+                                                          **({'Content-Type': 'application/x-www-form-urlencoded'} if data else {})})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)['results']['bindings']
 
 
 def query(q):
+    """Erst QLever (schnell bei großen Abfragen), sonst Wikidata Query Service. Per POST, damit lange Abfragen gehen."""
     err = None
-    for attempt in range(3):
+    for attempt in range(4):
         try:
-            return fetch('https://qlever.cs.uni-freiburg.de/api/wikidata?query=' + urllib.parse.quote(PREFIX + q), 300)
+            return fetch('https://qlever.cs.uni-freiburg.de/api/wikidata', 400, PREFIX + q)
         except Exception as e:  # noqa: BLE001
             err = e
-            time.sleep(10 * (attempt + 1))
-    print('  QLever fehlgeschlagen:', err, '– versuche Wikidata Query Service', flush=True)
-    for attempt in range(3):
-        try:
-            return fetch('https://query.wikidata.org/sparql?format=json&query=' + urllib.parse.quote(PREFIX + q), 120)
-        except Exception as e:  # noqa: BLE001
-            err = e
+            print('  QLever:', e, flush=True)
             time.sleep(20 * (attempt + 1))
+    print('  QLever fehlgeschlagen – versuche Wikidata Query Service', flush=True)
+    for attempt in range(3):
+        try:
+            return fetch('https://query.wikidata.org/sparql?format=json', 120, PREFIX + q)
+        except Exception as e:  # noqa: BLE001
+            err = e
+            print('  WDQS:', e, flush=True)
+            time.sleep(30 * (attempt + 1))
     raise err
 
 
@@ -77,8 +82,8 @@ def main():
     typen = {q: set() for q in figs}
     for teil, muster in (('Figurenart', '?c wdt:P31 ?t .'), ('Werkart', '?c wdt:P1441 ?w . ?w wdt:P31 ?t .')):
         ids = list(figs)
-        for i in range(0, len(ids), 1500):
-            werte = ' '.join('wd:' + q for q in ids[i:i + 1500])
+        for i in range(0, len(ids), 400):
+            werte = ' '.join('wd:' + q for q in ids[i:i + 400])
             try:
                 r2 = query(f'SELECT ?c ?t WHERE {{ VALUES ?c {{ {werte} }} {muster} }}')
             except Exception as e:  # noqa: BLE001

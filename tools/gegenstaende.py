@@ -27,21 +27,21 @@ ART = 'wd:Q7432'  # taxonomischer Rang „Art“
 KATEGORIEN = [
     ('Obst & Gemüse', 'klasse', ['Q1364', 'Q3314483', 'Q11004'], 700),
     ('Getränke', 'klasse', ['Q40050'], 300),
-    ('Essen & Gerichte', 'klasse', ['Q746549', 'Q2095'], 1300),
-    ('Fahrzeuge', 'klasse', ['Q42889'], 1500),
+    ('Essen & Gerichte', 'klasse', ['Q746549', 'Q2095'], 1500),
+    ('Fahrzeuge', 'klasse', ['Q42889'], 1700),
     ('Musikinstrumente', 'klasse', ['Q34379'], 400),
     ('Werkzeug', 'klasse', ['Q39546'], 500),
     ('Möbel & Haushalt', 'klasse', ['Q14745', 'Q212920'], 600),
     ('Spielzeug', 'klasse', ['Q11422'], 300),
     ('Kleidung', 'klasse', ['Q11460'], 400),
     ('Sportgeräte', 'klasse', ['Q768186'], 300),
-    ('Säugetiere', 'taxon', ['Q7377'], 1000),
-    ('Vögel', 'taxon', ['Q5113'], 700),
+    ('Säugetiere', 'taxon', ['Q7377'], 1200),
+    ('Vögel', 'taxon', ['Q5113'], 900),
     ('Reptilien & Amphibien', 'taxon', ['Q10811', 'Q10908'], 300),
     ('Insekten', 'taxon', ['Q1390'], 300),
     ('Fische', 'taxon', ['Q127282', 'Q7372', 'Q152'], 300),
     ('Pflanzen & Blumen', 'taxon', ['Q46299', 'Q25400', 'Q25308', 'Q21868', 'Q44448', 'Q53476', 'Q25390', 'Q134424', 'Q156551', 'Q46309'], 900),
-    ('Bauwerke & Sehenswürdigkeiten', 'direkt', ['Q570116', 'Q23413', 'Q16970', 'Q12518', 'Q12280', 'Q2977', 'Q839954', 'Q4989906', 'Q11303', 'Q16560', 'Q33506', 'Q44613', 'Q483110', 'Q34038'], 1200),
+    ('Bauwerke & Sehenswürdigkeiten', 'direkt', ['Q570116', 'Q23413', 'Q16970', 'Q12518', 'Q12280', 'Q2977', 'Q839954', 'Q4989906', 'Q11303', 'Q16560', 'Q33506', 'Q44613', 'Q483110', 'Q34038'], 1500),
 ]
 # Stufen wie bei der Bekanntheit: nur die bekanntesten 3 % bekommen eine 1
 STUFEN = [0.03, 0.08, 0.15, 0.24, 0.35, 0.48, 0.62, 0.76, 0.89, 1.01]
@@ -52,28 +52,32 @@ ALLGEMEIN = {'Nahrung', 'Lebensmittel', 'Getränk', 'Speise', 'Gericht', 'Werkze
 SCHLECHT = re.compile(r'\.(svg|gif|tiff?|pdf|djvu|webm|ogv)$|map|karte|logo|flag|flagge|wappen|coat.of.arms|diagram|schema|locator|range|verbreitung|distribution|icon|symbol', re.I)
 
 
-def fetch(url, timeout):
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
+def fetch(url, timeout, q=None):
+    data = urllib.parse.urlencode({'query': q}).encode() if q is not None else None
+    req = urllib.request.Request(url, data=data, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json',
+                                                          **({'Content-Type': 'application/x-www-form-urlencoded'} if data else {})})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)['results']['bindings']
 
 
 def query(q):
-    """Erst QLever (schnell bei großen Abfragen), sonst Wikidata Query Service."""
+    """Erst QLever (schnell bei großen Abfragen), sonst Wikidata Query Service. Per POST, damit lange Abfragen gehen."""
     err = None
-    for attempt in range(3):
+    for attempt in range(4):
         try:
-            return fetch('https://qlever.cs.uni-freiburg.de/api/wikidata?query=' + urllib.parse.quote(PREFIX + q), 300)
+            return fetch('https://qlever.cs.uni-freiburg.de/api/wikidata', 400, PREFIX + q)
         except Exception as e:  # noqa: BLE001
             err = e
-            time.sleep(10 * (attempt + 1))
-    print('  QLever fehlgeschlagen:', err, '– versuche Wikidata Query Service', flush=True)
-    for attempt in range(3):
-        try:
-            return fetch('https://query.wikidata.org/sparql?format=json&query=' + urllib.parse.quote(PREFIX + q), 120)
-        except Exception as e:  # noqa: BLE001
-            err = e
+            print('  QLever:', e, flush=True)
             time.sleep(20 * (attempt + 1))
+    print('  QLever fehlgeschlagen – versuche Wikidata Query Service', flush=True)
+    for attempt in range(3):
+        try:
+            return fetch('https://query.wikidata.org/sparql?format=json', 120, PREFIX + q)
+        except Exception as e:  # noqa: BLE001
+            err = e
+            print('  WDQS:', e, flush=True)
+            time.sleep(30 * (attempt + 1))
     raise err
 
 
@@ -99,7 +103,22 @@ def datei(url):
     return urllib.parse.unquote(url.rsplit('/', 1)[-1]).replace('_', ' ')
 
 
+ALT = {}  # Kategorie -> Zeilen aus der bisherigen Datei (falls eine Abfrage diesmal scheitert)
+
+
+def alt_laden():
+    try:
+        for raw in open('gegenstaende.txt', encoding='utf-8'):
+            p = [x.strip() for x in raw.split('|')]
+            if raw.startswith('#') or len(p) < 5:
+                continue
+            ALT.setdefault(p[1], []).append((p[0], p[1], p[2], int(p[3]) if p[3].isdigit() else 5, p[4]))
+    except FileNotFoundError:
+        pass
+
+
 def main():
+    alt_laden()
     nur = sys.argv[1:]
     gesehen, namen, zeilen = set(), Counter(), []
     for kat, art, ids, anzahl in KATEGORIEN:
@@ -108,7 +127,10 @@ def main():
         try:
             rows = abfrage(art, ids, anzahl)
         except Exception as e:  # noqa: BLE001
-            print(f'{kat}: Fehler {e}', flush=True)
+            print(f'{kat}: Fehler {e} – behalte die Einträge vom letzten Lauf', flush=True)
+            for z in ALT.get(kat, []):
+                if z[4] not in gesehen:
+                    gesehen.add(z[4]); namen[z[0]] += 1; zeilen.append(z)
             continue
         liste, hier = [], set()
         for b in rows:
