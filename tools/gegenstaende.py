@@ -22,6 +22,11 @@ PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX schema: <http://schema.org/>
 '''
 ART = 'wd:Q7432'  # taxonomischer Rang „Art“
+# Tiere und Pflanzen: eine gemeinsame Abfrage über bekannte Arten, danach nach Klasse sortiert
+TAXA = [('Säugetiere', ['Q7377'], 1200), ('Vögel', ['Q5113'], 900), ('Reptilien & Amphibien', ['Q10811', 'Q10908'], 350),
+        ('Insekten', ['Q1390'], 350), ('Fische', ['Q127282', 'Q7372', 'Q152'], 350), ('Pflanzen & Blumen', ['Q756'], 1000), ('Pilze', ['Q764'], 150)]
+START = time.time()
+BUDGET = 95 * 60  # danach keine neuen Abfragen mehr – die Datei wird mit dem Erreichten geschrieben
 
 # (Kategorie, Abfrage-Art, Wikidata-IDs, Anzahl). Speziellere Kategorien zuerst – jedes Ding kommt nur einmal vor.
 KATEGORIEN = [
@@ -35,12 +40,7 @@ KATEGORIEN = [
     ('Spielzeug', 'klasse', ['Q11422'], 300),
     ('Kleidung', 'klasse', ['Q11460'], 400),
     ('Sportgeräte', 'klasse', ['Q768186'], 300),
-    ('Säugetiere', 'taxon', ['Q7377'], 1200),
-    ('Vögel', 'taxon', ['Q5113'], 900),
-    ('Reptilien & Amphibien', 'taxon', ['Q10811', 'Q10908'], 300),
-    ('Insekten', 'taxon', ['Q1390'], 300),
-    ('Fische', 'taxon', ['Q127282', 'Q7372', 'Q152'], 300),
-    ('Pflanzen & Blumen', 'taxon', ['Q46299', 'Q25400', 'Q25308', 'Q21868', 'Q44448', 'Q53476', 'Q25390', 'Q134424', 'Q156551', 'Q46309'], 900),
+    ('Tiere & Pflanzen', 'taxa', [], 0),
     ('Bauwerke & Sehenswürdigkeiten', 'direkt', ['Q570116', 'Q23413', 'Q16970', 'Q12518', 'Q12280', 'Q2977', 'Q839954', 'Q4989906', 'Q11303', 'Q16560', 'Q33506', 'Q44613', 'Q483110', 'Q34038'], 1500),
 ]
 # Stufen wie bei der Bekanntheit: nur die bekanntesten 3 % bekommen eine 1
@@ -70,15 +70,15 @@ def fetch(url, timeout, q=None):
 def query(q):
     """Erst QLever (schnell bei großen Abfragen), sonst Wikidata Query Service."""
     err = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
-            return fetch('https://qlever.cs.uni-freiburg.de/api/wikidata', 300, PREFIX + q)
+            return fetch('https://qlever.cs.uni-freiburg.de/api/wikidata', 240, PREFIX + q)
         except Exception as e:  # noqa: BLE001
             err = e
             print('  QLever:', e, flush=True)
             time.sleep(10 * (attempt + 1))
     print('  QLever fehlgeschlagen – versuche Wikidata Query Service', flush=True)
-    for attempt in range(2):
+    for attempt in range(1):
         try:
             return fetch('https://query.wikidata.org/sparql?format=json', 120, PREFIX + q)
         except Exception as e:  # noqa: BLE001
@@ -106,6 +106,48 @@ def abfrage(art, ids, limit):
     }} ORDER BY DESC(?sl) LIMIT {limit * 4}''')
 
 
+def taxa(gesehen, namen, zeilen):
+    root2kat = {r: k for k, roots, _ in TAXA for r in roots}
+    werte = ' '.join('wd:' + r for r in root2kat)
+    try:
+        rows = query(f'''SELECT ?x ?title ?sl ?img ?root WHERE {{
+          ?x wdt:P105 {ART} .
+          ?x wikibase:sitelinks ?sl . FILTER(?sl >= 12)
+          ?x wdt:P18 ?img .
+          ?a schema:about ?x . ?a schema:isPartOf <https://de.wikipedia.org/> . ?a schema:name ?title .
+          VALUES ?root {{ {werte} }} ?x wdt:P171+ ?root .
+        }} ORDER BY DESC(?sl) LIMIT 30000''')
+    except Exception as e:  # noqa: BLE001
+        print('Tiere & Pflanzen: Fehler', e, '– behalte die Einträge vom letzten Lauf', flush=True)
+        rows = []
+    pro = {k: [] for k, _, _ in TAXA}
+    lim = {k: n for k, _, n in TAXA}
+    hier = set()
+    for b in rows:
+        q = b['x']['value'].rsplit('/', 1)[-1]
+        kat = root2kat.get(b['root']['value'].rsplit('/', 1)[-1])
+        if not kat or q in gesehen or q in hier or len(pro[kat]) >= lim[kat]:
+            continue
+        f = datei(b['img']['value'])
+        name = re.sub(r'\s*\([^)]*\)$', '', b['title']['value']).strip()
+        if SCHLECHT.search(f) or not name or name in ALLGEMEIN:
+            continue
+        hier.add(q)
+        pro[kat].append((name, f, q))
+    for kat, liste in pro.items():
+        if not liste:
+            for z in ALT.get(kat, []):
+                if z[4] not in gesehen:
+                    gesehen.add(z[4]); namen[z[0]] += 1; zeilen.append(z)
+            print(f'{kat}: keine neuen Daten, {len(ALT.get(kat, []))} vom letzten Lauf', flush=True)
+            continue
+        n = len(liste)
+        for i, (name, f, q) in enumerate(liste):
+            stufe = next(k + 1 for k, g in enumerate(STUFEN) if (i + 1) / n <= g)
+            gesehen.add(q); namen[name] += 1; zeilen.append((name, kat, f, stufe, q))
+        print(f'{kat}: {n}', flush=True)
+
+
 def datei(url):
     return urllib.parse.unquote(url.rsplit('/', 1)[-1]).replace('_', ' ')
 
@@ -130,6 +172,15 @@ def main():
     gesehen, namen, zeilen = set(), Counter(), []
     for kat, art, ids, anzahl in KATEGORIEN:
         if nur and kat not in nur:
+            continue
+        if art == 'taxa':
+            taxa(gesehen, namen, zeilen)
+            continue
+        if time.time() - START > BUDGET:
+            print(f'{kat}: Zeit abgelaufen – behalte die Einträge vom letzten Lauf', flush=True)
+            for z in ALT.get(kat, []):
+                if z[4] not in gesehen:
+                    gesehen.add(z[4]); namen[z[0]] += 1; zeilen.append(z)
             continue
         try:
             rows = abfrage(art, ids, anzahl)
