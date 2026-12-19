@@ -2346,7 +2346,7 @@ var GS = null;
 const sel = (id, opts, val) => `<select id="${id}">${opts.map(([v, l]) => `<option value="${v}"${String(v) === String(val) ? ' selected' : ''}>${l}</option>`).join('')}</select>`;
 function openSetup(nr){
   const g = GN_GAMES[nr], estBase = ['est', 'year', 'pop'].includes(GN_READY[nr]) ? GN_READY[nr] : null, type = estBase && ls.get('gn-estmode', 'solo') === 'mp' ? 'mest' : GN_READY[nr], s = ls.get('gn-set-' + type, {});
-  GS = {nr, type, estBase};
+  GS = {nr, type, estBase}; $('#gsBack').textContent = '‹ Alle Spiele'; if ($('#gsProg')) $('#gsProg').hidden = false;
   document.querySelector('#gsetup').style.setProperty('--primary', g.col);
   $('#gsCat').textContent = g.nr + ' · ' + g.cat; $('#gsTitle').textContent = g.name; $('#gsDesc').textContent = g.desc;
   $('#gsRules').innerHTML = '<b>So geht’s</b><ol>' + (type === 'mest' ? GN_RULES.mest : (GN_RULES['_' + nr] || GN_RULES[type])).map(r => `<li>${esc(r)}</li>`).join('') + '</ol><p class="note" style="margin-bottom:0">Gespielt wird auf einem Gerät – am besten am Fernseher oder Beamer. Die Spielleitung bedient die Knöpfe unten.</p>';
@@ -2389,7 +2389,7 @@ function openSetup(nr){
   show('gsetup');
 }
 function renderSetupTeams(){ $('#gsTeams').innerHTML = getTeams().map(t => `<span style="--c:${esc(t.c)}">${esc(t.n)}</span>`).join(''); }
-$('#gsBack').addEventListener('click', () => show('home'));
+$('#gsBack').addEventListener('click', () => { if (GS && GS.room) { GS = null; show('mp'); document.body.classList.add('playing'); mpRender(); return; } show('home'); });
 $('#gsTeamEdit').addEventListener('click', () => { renderTeams(); show('abend'); });
 function readSetup(){
   const t = GS.type, s = {rounds: Number(($('#gsRounds') || {}).value) || 0};
@@ -2758,6 +2758,9 @@ async function mpCreate(nr, type, cfg){
   throw new Error('Kein freier Raumcode gefunden');
 }
 $('#gsStart').addEventListener('click', async e => {
+  if (GS && GS.room) { e.stopImmediatePropagation(); const cfg = mpReadSetup(); ls.set('gn-set-' + GS.type, cfg);
+    try { await MPR('priv/cfg').set(cfg); } catch (x) { $('#gsNote').textContent = 'Speichern hat nicht geklappt: ' + (x.message || x); return; }
+    GS = null; show('mp'); document.body.classList.add('playing'); mpRender(); return; }
   if (!GS || !MP_TYPES.includes(GS.type)) return;
   e.stopImmediatePropagation();
   const cfg = mpReadSetup(); ls.set('gn-set-' + GS.type, cfg);
@@ -2888,8 +2891,8 @@ async function mpAction(act, arg){
       const [a, b] = String(cfg.diff || '1-5').split('-').map(Number), cats = cfg.cats || [];
       const SRC = await qdPool(P.g);
       let pool = SRC.filter(x => x.d >= a && x.d <= b && (!cats.length || cats.includes(x.cat)));
-      if (pool.length < cfg.rounds) pool = SRC.filter(x => !cats.length || cats.includes(x.cat));
-      const deck = shuf(pool).slice(0, cfg.rounds).map(x => { const o = x.typed ? null : x.fixed ? x.fixed.slice() : shuf([x.a, ...x.w]); return {q: x.q, cat: x.cat, o, a: o ? o.indexOf(x.a) : -1, ans: x.a, typed: x.typed || false, img: x.img || null, big: x.sil ? 'sil' : !!x.big, list: x.list || null, x: x.x || ''}; });
+      if (pool.length < (cfg.rounds || 10)) pool = SRC.filter(x => !cats.length || cats.includes(x.cat));
+      const deck = shuf(pool).slice(0, cfg.rounds || 10).map(x => { const o = x.typed ? null : x.fixed ? x.fixed.slice() : shuf([x.a, ...x.w]); return {q: x.q, cat: x.cat, o, a: o ? o.indexOf(x.a) : -1, ans: x.a, typed: x.typed || false, img: x.img || null, big: x.sil ? 'sil' : !!x.big, list: x.list || null, x: x.x || ''}; });
       await priv({deck}); return mpAction('qnext');
     }
     if (ty === 'jeop') {
@@ -2900,10 +2903,10 @@ async function mpAction(act, arg){
     }
     if (ty === 'fam') {
       const tm = {}; pl.forEach((p, i) => tm[p.u] = i % 2);
-      const qs = shuf(await loadUmf()).slice(0, cfg.rounds);
+      const qs = shuf(await loadUmf()).slice(0, cfg.rounds || 10);
       await priv({qs}); await pub({tm, tn: ['Team Sonne', 'Team Mond'], ts: [0, 0]}); return mpAction('fsurvey');
     }
-    if (ty === 'herd') { const qs = shuf(await loadUmf()).slice(0, cfg.rounds); await priv({qs}); return mpAction('hnext'); }
+    if (ty === 'herd') { const qs = shuf(await loadUmf()).slice(0, cfg.rounds || 10); await priv({qs}); return mpAction('hnext'); }
     if (ty === 'imp') { await loadWoe(); return mpAction('inext'); }
   }
   /* Quizduell */
@@ -3062,7 +3065,7 @@ function ctlHtml(){
   let sol = '', btn = '';
   const c4 = (P.ph === 'lobby' || P.ph === 'end') ? null : (P.ph === 'gvote' || P.ph === 'gwheel') ? gvCtl(B) : (ctl5(B) || ctl4(B));
   if (c4) { sol = c4.sol || ''; btn = c4.btn; }
-  else if (P.ph === 'lobby') btn = B('start', 'Spiel starten', 'pri') + B('gvote', 'Anderes Spiel abstimmen') + `<button data-ctlqr>Spielleitung aufs Handy</button>`;
+  else if (P.ph === 'lobby') btn = B('start', 'Spiel starten', 'pri') + (MP.role === 'host' ? '<button data-roomset>Einstellungen</button>' : '') + B('gvote', 'Anderes Spiel abstimmen') + `<button data-ctlqr>Spielleitung aufs Handy</button>`;
   else if (P.ph === 'end') btn = B('gvote', 'Nächstes Spiel abstimmen', 'pri') + `<button data-again>Nochmal</button><button data-leave>Zur Übersicht</button>`;
   else if (ty === 'qd') { if (P.ph === 'q') { sol = 'Lösung: ' + esc(V.deck[P.i].ans || P.o[V.deck[P.i].a]); btn = B('close', 'Auflösen', 'pri'); } else btn = B('qnext', P.i + 1 < P.n ? 'Nächste Frage ›' : 'Zum Ergebnis ›', 'pri'); }
   else if (ty === 'herd') {
@@ -3124,6 +3127,7 @@ document.addEventListener('click', e => {
     const sol = P.ty === 'mest' ? fmtNum(((V.items || [])[P.i] || {}).a, P.u) + ' ' + (P.u === 'Jahr' ? '' : P.u) : P.ty === 'qd' ? (V.deck[P.i].ans || P.o[V.deck[P.i].a]) : P.ty === 'jeop' ? V.board[P.jc].qs[P.jk].a : ((V.imp || {})[P.i] || {}).w; s.textContent = sol; clearTimeout(peekT); peekT = setTimeout(mpRender, 2500); return; }
   if (e.target.closest('[data-ctlqr]')) { $('#mpOverlay').hidden = false; qrInto($('#mpOvQr'), base + '?leitung=' + MP.code + '&k=' + MP.key, 260); $('#mpOvUrl').textContent = 'Öffnet die Spielleitung mit Lösungen – nur für dich!'; return; }
   if (e.target.closest('[data-leave]') || e.target.id === 'mpExit') { if (e.target.id === 'mpExit' && MP.pub.ph !== 'end' && !confirm('Spielraum verlassen? Über denselben Link kommst du wieder rein.')) return; location.href = base; return; }
+  if (e.target.closest('[data-roomset]')) { roomSettings(); return; }
   if (e.target.closest('[data-again]')) { if (isHost()) roomSwitch(MP.pub.g).catch(x => alert('Fehler: ' + (x.message || x))); return; }
   if (e.target.id === 'mpFull') { if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else document.documentElement.requestFullscreen && document.documentElement.requestFullscreen().catch(() => {}); }
   if (e.target.id === 'mpOvClose') $('#mpOverlay').hidden = true;
@@ -4882,6 +4886,15 @@ async function roomSwitch(nr){
   codesDone = {}; drawOk = {};
   await MPR('priv').set({cfg, type, nr, done: {}, made: TS});
   await MPR('pub').set({g: nr, ty: type, ph: 'lobby', r: 0, rk: 'r0', open: false, sc: {}, t: TS});
+  try { const p = getProg(); if (p[p.length - 1] !== nr) { p.push(nr); ls.set('gn-prog', p); } } catch (e) {}
+}
+function roomSettings(nr){
+  const P = MP.pub; if (!P) return; nr = nr || P.g;
+  if (['est', 'year', 'pop'].includes(GN_READY[nr])) ls.set('gn-estmode', 'mp');
+  openSetup(nr); GS.room = true;
+  $('#gsStart').textContent = 'Einstellungen übernehmen';
+  for (const el of [$('#gsProg'), ...document.querySelectorAll('[data-estmode]')]) if (el) el.hidden = true;
+  $('#gsBack').textContent = '‹ Zurück zum Spielraum';
 }
 async function gvAction(act, arg, X){
   const {P, nextRk, pub} = X, R = (P.r || 0) + 1;
@@ -4896,7 +4909,7 @@ async function gvAction(act, arg, X){
     for (const [nr, w] of cands) { if (r < w) { pick = nr; break; } r -= w; }
     return pub({ph: 'gwheel', open: false, cands, pick, votes: Object.fromEntries(all), t0: TS});
   }
-  if (act === 'gload') { if (!(await once('gl-' + P.rk))) return; return roomSwitch(P.pick); }
+  if (act === 'gload') { if (!(await once('gl-' + P.rk))) return; await roomSwitch(P.pick); if (MP.role === 'host') roomSettings(P.pick); return; }
   if (act === 'gback') return pub({ph: P.back || 'end', open: false});
   return false;
 }
