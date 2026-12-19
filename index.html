@@ -483,6 +483,39 @@ body.playing{background:#0d1017}
 .cteam.t0{color:#ff8787}.cteam.t1{color:#74c0fc}.mprps.wrap{flex-wrap:wrap}#mpPhone .mprps.wrap button{flex:0 0 22%;font-size:1.4rem;min-height:56px}
 .huntsheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;width:100%}.huntcard{background:#fff;color:#111;border-radius:12px;padding:12px;display:grid;justify-items:center;gap:6px}
 @media print{body *{visibility:hidden}.huntsheet,.huntsheet *{visibility:visible}.huntsheet{position:absolute;left:0;top:0;width:100%}.huntcard{break-inside:avoid;border:1px solid #999}}
+
+@media (max-width:760px){
+  #mp,#play{height:100vh;height:100dvh;min-height:0;overflow:hidden;padding:8px 10px 0;gap:6px}
+  #mp .pTop,#play .pTop{flex-shrink:0;font-size:.85rem;gap:6px;flex-wrap:nowrap;overflow:hidden}
+  #mpFull,#pFull{display:none}
+  .mpwrap{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:8px;padding-bottom:6px}
+  .mpstage,#pMain{gap:8px}
+  #pMain{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  #mpStage .pq,#pMain .pq{font-size:clamp(1.05rem,5vw,1.45rem)!important;line-height:1.25}
+  #mpStage .pq.huge,#pMain .pq.huge{font-size:3.2rem!important}
+  #mpStage .pq.silemo{font-size:min(38vw,9rem)!important}
+  #mpStage .psol,#pMain .psol{font-size:clamp(1.3rem,6.5vw,2rem)}
+  #mpStage .psub,#pMain .psub{font-size:.9rem;margin:0}
+  #mpStage .qdimg,#pMain img{max-height:28vh;width:auto;max-width:100%}
+  #mpStage .qdimg.silbig{max-height:32vh}
+  #mpStage .pres div,#pMain .pres div{padding:6px 10px;font-size:.88rem}
+  #mpStage .qdopts,#mpStage .opts{gap:6px}
+  #mpStage .mpqr{max-width:46vw}
+  #mpScore{order:3;font-size:.85rem;max-height:none}
+  .mpsol{padding:6px 10px;font-size:.92rem}
+  .mpctl{flex-shrink:0;background:#0d1017;border-top:1px solid #262c3d;padding:8px 0 calc(8px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:6px;box-shadow:0 -8px 16px rgba(0,0,0,.45)}
+  .mpctl>.pCtl,#play>.pCtl{display:flex;flex-wrap:wrap;gap:6px;justify-content:stretch}
+  #play>.pCtl{flex-shrink:0;background:#0d1017;border-top:1px solid #262c3d;padding:8px 0 calc(8px + env(safe-area-inset-bottom));box-shadow:0 -8px 16px rgba(0,0,0,.45)}
+  .mpctl>.pCtl>*,#play>.pCtl>*{flex:1 1 30%;min-width:0}
+  .mpctl .pri,#play .pCtl .pri{order:-1;flex:1 1 100%!important;min-height:54px;font-size:1.12rem}
+  .mpctl button:not(.pri),#play .pCtl button:not(.pri){min-height:40px;padding:6px 8px;font-size:.86rem}
+  .mpctl>.mpsol{order:0}.mpctl>.pCtl{order:1}.mpctl>[data-peek]{order:2;align-self:center;min-height:34px;padding:4px 14px}.mpctl>.mpcorr{order:3;font-size:.82rem;max-height:30vh;overflow:auto}
+  .mpctl small,#play .pCtl small{display:none}
+  #mp .pTop .pc,#play .pTop .pc{display:none}
+  #mp .pTop b,#play .pTop b{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:1rem}
+  #mpCode,#xRound{font-size:.75rem;white-space:nowrap}
+  .pScore{flex-shrink:0;font-size:.8rem;gap:6px;overflow-x:auto;flex-wrap:nowrap}
+}
 </style>
 </head>
 <body>
