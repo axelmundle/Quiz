@@ -2299,7 +2299,7 @@ function ownEst(){
 async function loadEst(){
   if (EST) return EST;
   let list = [];
-  try { const r = await fetch('schaetzen.txt?t=' + Date.now(), {cache: 'no-store'}); if (r.ok) for (const raw of (await r.text()).split(/\r?\n/)) {
+  for (const file of ['schaetzen.txt', 'schaetzen-extra.txt']) try { const r = await fetch(file + '?t=' + Date.now(), {cache: 'no-store'}); if (r.ok) for (const raw of (await r.text()).split(/\r?\n/)) {
     const line = raw.trim(); if (!line || line.startsWith('#')) continue;
     const [cat, q, a, u = '', s = '', id = '', d = ''] = line.split('|').map(x => x.trim()); const v = Number(a);
     if (q && isFinite(v)) list.push({cat, q, a: v, u, s, id: id || q, d: Number(d) || 0});

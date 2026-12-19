@@ -1,0 +1,45 @@
+# Von Hand gepflegte Schätzfragen (werden nicht automatisch überschrieben). Kategorie | Frage | Antwort | Einheit | Stand | ID | Schwierigkeit 1–10
+Gewichte | Wie schwer ist ein ausgewachsener Afrikanischer Elefantenbulle? | 6000 | kg |  | hand:g0 | 3
+Gewichte | Wie schwer kann ein Blauwal werden? | 150 | t |  | hand:g1 | 4
+Gewichte | Wie schwer ist eine ausgewachsene Giraffe (Bulle)? | 1200 | kg |  | hand:g2 | 5
+Gewichte | Wie schwer ist ein männlicher Eisbär? | 450 | kg |  | hand:g3 | 6
+Gewichte | Wie schwer ist eine Hauskatze? | 4 | kg |  | hand:g4 | 7
+Gewichte | Wie schwer ist ein Haushuhn? | 2 | kg |  | hand:g5 | 3
+Gewichte | Wie schwer ist eine Milchkuh? | 700 | kg |  | hand:g6 | 4
+Gewichte | Wie schwer ist ein Reitpferd? | 500 | kg |  | hand:g7 | 5
+Gewichte | Wie schwer ist ein männlicher Afrikanischer Strauß? | 120 | kg |  | hand:g8 | 6
+Gewichte | Wie schwer ist ein männlicher Gorilla? | 160 | kg |  | hand:g9 | 7
+Gewichte | Wie schwer ist ein menschliches Gehirn? | 1400 | g |  | hand:g10 | 3
+Gewichte | Wie schwer ist ein menschliches Herz? | 300 | g |  | hand:g11 | 4
+Gewichte | Wie schwer ist ein Liter Wasser? | 1 | kg |  | hand:g12 | 5
+Gewichte | Wie schwer ist ein Hühnerei (Größe M)? | 60 | g |  | hand:g13 | 6
+Gewichte | Wie schwer ist ein offizieller Fußball? | 430 | g |  | hand:g14 | 7
+Gewichte | Wie schwer ist ein Tennisball? | 58 | g |  | hand:g15 | 3
+Gewichte | Wie schwer ist eine 1-Euro-Münze? | 7.5 | g |  | hand:g16 | 4
+Gewichte | Wie schwer ist eine 2-Euro-Münze? | 8.5 | g |  | hand:g17 | 5
+Gewichte | Wie schwer ist ein Airbus A380 beim Start höchstens? | 575 | t |  | hand:g18 | 6
+Gewichte | Wie schwer ist der Eiffelturm insgesamt? | 10100 | t |  | hand:g19 | 7
+Gewichte | Wie schwer ist die Freiheitsstatue? | 225 | t |  | hand:g20 | 3
+Gewichte | Wie schwer ist ein normaler Mauerziegel? | 2.5 | kg |  | hand:g21 | 4
+Gewichte | Wie schwer ist die schwerste erlaubte Bowlingkugel? | 7.26 | kg |  | hand:g22 | 5
+Gewichte | Wie schwer ist ein Basketball? | 620 | g |  | hand:g23 | 6
+Gewichte | Wie schwer ist ein Golfball? | 46 | g |  | hand:g24 | 7
+Gewichte | Wie schwer ist die Kugel beim Kugelstoßen der Männer? | 7.26 | kg |  | hand:g25 | 3
+Gewichte | Wie schwer ist der Speer beim Speerwurf der Männer? | 800 | g |  | hand:g26 | 4
+Gewichte | Wie schwer ist der Diskus der Männer? | 2 | kg |  | hand:g27 | 5
+Gewichte | Wie schwer ist die Hantelstange beim Gewichtheben der Männer? | 20 | kg |  | hand:g28 | 6
+Gewichte | Wie schwer ist eine Bienenelfe, der kleinste Vogel der Welt? | 2 | g |  | hand:g29 | 7
+Gewichte | Wie schwer ist ein Blatt Druckerpapier (A4, 80 g/m²)? | 5 | g |  | hand:g30 | 3
+Gewichte | Wie schwer ist ein neugeborenes Baby in Deutschland im Durchschnitt? | 3.4 | kg |  | hand:g31 | 4
+Gewichte | Wie schwer ist ein Straußenei? | 1.4 | kg |  | hand:g32 | 5
+Gewichte | Wie schwer ist eine Hausmaus? | 20 | g |  | hand:g33 | 6
+Gewichte | Wie schwer ist ein Flusspferd? | 1500 | kg |  | hand:g34 | 7
+Gewichte | Wie schwer ist ein Breitmaulnashorn? | 2300 | kg |  | hand:g35 | 3
+Gewichte | Wie schwer ist ein männlicher Pottwal? | 45 | t |  | hand:g36 | 4
+Gewichte | Wie schwer ist ein Weißer Hai? | 1100 | kg |  | hand:g37 | 5
+Gewichte | Wie schwer ist ein männlicher Bengal-Tiger? | 220 | kg |  | hand:g38 | 6
+Gewichte | Wie schwer ist ein männlicher Löwe? | 190 | kg |  | hand:g39 | 7
+Gewichte | Wie schwer ist ein Golden Retriever? | 30 | kg |  | hand:g40 | 3
+Gewichte | Wie schwer ist ein Kaiserpinguin? | 30 | kg |  | hand:g41 | 4
+Gewichte | Wie schwer ist ein VW Golf? | 1300 | kg |  | hand:g42 | 5
+Gewichte | Wie schwer ist eine Boeing 747-400 beim Start höchstens? | 397 | t |  | hand:g43 | 6
