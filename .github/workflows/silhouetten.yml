@@ -6,6 +6,9 @@ on:
     paths:
       - tools/silhouetten.py
       - .github/workflows/silhouetten.yml
+  workflow_run:
+    workflows: ["Gegenstände aktualisieren"]
+    types: [completed]
   schedule:
     - cron: '47 3 5 * *'
 

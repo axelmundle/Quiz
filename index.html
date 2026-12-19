@@ -4390,7 +4390,7 @@ function estPool5(nr, all){
 
 /* ---------- Silhouetten ---------- */
 async function qdPool5(nr){
-  if (nr === '010') { const S = await loadSil(); if (S.length >= 20) return S.map((x, i) => ({cat: 'Silhouetten', q: 'Was ist das?', img: commons(x.f), big: true, sil: true, a: x.n, w: shufR(S.filter(y => y.n !== x.n), Math.random).slice(0, 3).map(y => y.n), d: Math.min(5, 1 + Math.floor(i * 5 / S.length)), x: ''}));
+  if (nr === '010') { const S = await loadSil(); if (S.length >= 20) return S.map((x, i) => ({cat: 'Silhouetten', q: 'Was ist das?', img: /^https:/.test(x.f) ? x.f : commons(x.f), big: true, sil: true, a: x.n, w: shufR(S.filter(y => y.n !== x.n), Math.random).slice(0, 3).map(y => y.n), d: Math.min(5, 1 + Math.floor(i * 5 / S.length)), x: ''}));
     const I = await loadInh(), e = I.silhouette || []; return e.map(p => ({cat: 'Silhouetten', q: p[0], big: true, sil: true, a: p[1], w: shufR(e.filter(y => y[1] !== p[1]), Math.random).slice(0, 3).map(y => y[1]), d: 2, x: ''})); }
   return null;
 }
