@@ -516,6 +516,25 @@ body.playing{background:#0d1017}
   #mpCode,#xRound{font-size:.75rem;white-space:nowrap}
   .pScore{flex-shrink:0;font-size:.8rem;gap:6px;overflow-x:auto;flex-wrap:nowrap}
 }
+
+@media (max-width:760px){
+  #host .tabs,#host .card.mode,#host .card:has(#strip),#host #bShuffle,#host #bPrev,#host label.chk:has(#hSharpMe){display:none!important}
+  #host.started #paneGame>.card:has(#qr){display:none}
+  #host #qr{max-width:150px}
+  #host .hgrid{display:flex;flex-direction:column;gap:10px}
+  #host .hgrid>div{display:contents}
+  #host .stage{order:1}#host #hSol{order:2;margin:0;font-size:.95rem}#host #typeCard{order:3}#host #buzzCard{order:3}#host .ctrl{order:4}#host .hgrid .row:has(#bStart){order:5}#host .hgrid .card:has(#hScores){order:6}#host #hErr{order:7}
+  #host .stage img,#host #hImg{max-height:30vh;object-fit:contain}
+  #host .stage{max-height:31vh}
+  #host h1{font-size:1.3rem!important;margin:0}
+  #host .card{padding:10px 12px;margin-top:0!important}
+  #host #buzzCard .big2 button{min-height:52px}
+  #host.started h1,#host #buzzCard h2,#host #typeCard h2{display:none}
+  #host .ctrl{display:flex;flex-wrap:nowrap;gap:6px}#host .ctrl button{flex:1 1 0;padding:6px 4px}#host .ctrl #bNext{flex:1.4 1 0}
+  #host #buzzCard .row button{min-height:38px;font-size:.85rem;padding:4px 8px}
+  #host #hNext{font-size:1.25rem;margin:2px 0 6px}
+  #host .ctrl button,#host .row button{min-height:44px}
+}
 </style>
 </head>
 <body>
@@ -1200,7 +1219,7 @@ function renderHost(){
     img.style.filter = hb ? `blur(${hb}px)` : 'none'; img.style.transform = hb ? 'scale(1.08)' : 'none';
     $('#hSol').textContent = 'Lösung (nur Hosts sehen sie): ' + (Q.ans[ST.img] || 'keine eingetragen');
   } else $('#hSol').textContent = '';
-  $('#bStart').hidden = idx >= 0; $('#bEnd').hidden = idx < 0; $('#bRestart').hidden = idx < 0;
+  $('#bStart').hidden = idx >= 0; $('#bEnd').hidden = idx < 0; $('#bRestart').hidden = idx < 0; $('#host').classList.toggle('started', idx >= 0);
   $('#bRestart').classList.toggle('pri', active && idx >= Q.order.length - 1);
   $('#bEnd').textContent = ST.end ? 'Weiterspielen' : 'Endstand zeigen';
   $('#bPrev').disabled = !active || idx === 0; $('#bNext').disabled = !active || idx >= Q.order.length - 1;
@@ -1404,6 +1423,17 @@ $('#bAddTime').addEventListener('click', () => setState({timer: (Number(ST.timer
 $('#modeIn').addEventListener('change', e => { Q.mode = e.target.value; $('#timerBox').hidden = Q.mode !== 'type'; saveQ(); });
 $('#timerIn').addEventListener('change', e => { const v = Math.max(5, Math.min(600, Math.round(Number(e.target.value) || 45))); e.target.value = v; Q.timer = v; saveQ(); });
 
+/* Buzzer-Modus: Bild wird innerhalb der eingestellten Zeit nach und nach von selbst schärfer (Pause, solange jemand gebuzzert hat) */
+let autoSharp = {key: null, t: 0, last: 0};
+setInterval(() => {
+  if (!db || role !== 'host' || !ST || !ST.open || ST.rev || ST.end || (ST.mode || 'buzz') !== 'buzz' || ST.idx == null || ST.idx < 0) { autoSharp.last = Date.now(); return; }
+  const now = Date.now();
+  if (autoSharp.key !== ST.key) { autoSharp = {key: ST.key, t: 0, last: now}; return; }
+  if (!queue().length) autoSharp.t += now - autoSharp.last;
+  autoSharp.last = now;
+  const start = Q.start || 5, total = (Number(Q.timer) || 45) * 1000, target = Math.max(0, start - Math.floor(autoSharp.t / (total / (start + 1))));
+  if (target < (ST.step || 0)) setState({step: target, blur: BL[target]});
+}, 1000);
 setInterval(() => {
   if (!db || !role) return;
   const el = role === 'host' ? $('#hTimer') : $('#pTimer');
@@ -2387,12 +2417,12 @@ function openSetup(nr){
   const rounds = sel('gsRounds', [[5, '5'], [10, '10'], [15, '15'], [20, '20']], s.rounds || 10);
   let h;
   if (type === 'wbi') {
-    const d = ls.get('wbi-diff', null) || [1, 4], dopts = [...Array(10)].map((_, i) => [i + 1, String(i + 1)]), grp = s.groups || [], hp = (ls.get('wbi-host', null) || {}).pin || String(1000 + Math.floor(Math.random() * 9000));
-    h = `<div class="setgrid"><div><label for="gsDmin">Schwierigkeit von</label>${sel('gsDmin', dopts, d[0])}</div><div><label for="gsDmax">bis</label>${sel('gsDmax', dopts, d[1])}</div>
-      <div><label for="gsRounds">Anzahl Bilder</label>${sel('gsRounds', [[10, '10'], [20, '20'], [30, '30'], [50, '50']], s.rounds || 20)}</div><div><label for="gsPin">Host-PIN</label><input id="gsPin" inputmode="numeric" maxlength="12" value="${esc(hp)}"></div></div>
-      <p class="note" style="margin:4px 0 0">1 = kennt jeder, 10 = kaum bekannt. Mit Quiz-Code und PIN kannst du später auf einem anderen Gerät weiterleiten.</p>
-      <label style="margin-top:12px">Bereiche (keiner angehakt = alle)</label><div class="chk" id="gsGroups">${GN_GROUPS.map(x => `<label><input type="checkbox" value="${esc(x)}"${grp.includes(x) ? ' checked' : ''}> ${esc(x)}</label>`).join('')}</div>
-      <p class="note">Die Bilder kannst du danach unter „Bilder“ noch ändern oder eigene hochladen.</p>`;
+    const grp = s.groups || [], lv = s.lvl || '1-3';
+    h = `<div class="setgrid"><div><label for="gsLvl">Schwierigkeit</label>${sel('gsLvl', [['1-3', 'leicht – sehr bekannte Personen'], ['3-6', 'mittel'], ['6-10', 'schwer'], ['1-10', 'alle gemischt']], lv)}</div>
+      <div><label for="gsTime" title="Buzzer: so lange wird das Bild nach und nach scharf. Eingabe: Zeit zum Tippen.">Zeit pro Bild</label>${sel('gsTime', [[20, '20 Sekunden'], [30, '30 Sekunden'], [45, '45 Sekunden'], [60, '60 Sekunden'], [90, '90 Sekunden']], s.time || 45)}</div>
+      <div><label for="gsRounds">Anzahl Bilder</label>${sel('gsRounds', [[10, '10'], [20, '20'], [30, '30'], [50, '50']], s.rounds || 20)}</div>
+      <div><label for="gsMode">Antworten</label>${sel('gsMode', [['buzz', 'Buzzer – wer zuerst drückt'], ['type', 'Alle tippen eine Antwort']], s.mode || 'buzz')}</div></div>
+      <details style="margin-top:10px"><summary>Mehr Optionen</summary><label style="margin-top:8px">Bereiche (keiner angehakt = alle)</label><div class="chk" id="gsGroups">${GN_GROUPS.map(x => `<label><input type="checkbox" value="${esc(x)}"${grp.includes(x) ? ' checked' : ''}> ${esc(x)}</label>`).join('')}</div></details>`;
   }
   else if (MP_TYPES.includes(type) || AUD_TYPES.includes(type)) h = '';
   else if (['hints', 'pixel', 'zoom'].includes(type)) {
@@ -4999,21 +5029,26 @@ document.addEventListener('input', e => { if (e.target.id !== 'gvSearch') return
 
 /* ---------- „Wer ist das?“ aus dem Einstellungsfenster starten ---------- */
 async function wbiFromSetup(){
-  const cfg = readSetup(), note = $('#gsNote'), btn = $('#gsStart'), pin = String(($('#gsPin') || {}).value || '').trim();
-  if (pin.length < 4) { note.textContent = 'Die Host-PIN braucht mindestens 4 Zeichen.'; return; }
+  const note = $('#gsNote'), btn = $('#gsStart'), v = id => ($(id) || {}).value;
+  const [dA, dB] = String(v('#gsLvl') || '1-3').split('-').map(Number), rounds = Number(v('#gsRounds')) || 20, time = Number(v('#gsTime')) || 45, mode = v('#gsMode') || 'buzz';
+  const groups = [...document.querySelectorAll('#gsGroups input:checked')].map(i => i.value);
+  ls.set('gn-set-wbi', {lvl: v('#gsLvl'), rounds, time, mode, groups});
+  const pin = String((ls.get('wbi-host', null) || {}).pin || (1000 + Math.floor(Math.random() * 9000)));
   btn.disabled = true; note.textContent = 'Lade die Bibliothek …';
   try {
     if (!LIB.length) await loadLib();
-    $('#diffMin').value = cfg.diff[0]; $('#diffMax').value = cfg.diff[1]; ls.set('wbi-diff', cfg.diff); try { paintDiff(); } catch (e) {}
-    const g = new Set(cfg.groups || []);
+    $('#diffMin').value = dA; $('#diffMax').value = dB; ls.set('wbi-diff', [dA, dB]); try { paintDiff(); } catch (e) {}
+    const g = new Set(groups);
     allCats = !g.size; ls.set('wbi-allcats', allCats); $('#allCats').checked = allCats;
     selCats = new Set(g.size ? [...new Set(LIB.flatMap(e => e.cats))].filter(c => g.has(c.split('/')[0])) : []); ls.set('wbi-libcats', [...selCats]);
     $('#newPin').value = pin; note.textContent = 'Quiz wird angelegt …';
     show('start'); showHostCard(null); $('#createBtn').click();
     for (let i = 0; i < 100 && role !== 'host'; i++) await new Promise(r => setTimeout(r, 100));
     if (role !== 'host') throw new Error($('#createErr').textContent || 'Das Quiz konnte nicht angelegt werden.');
+    $('#modeIn').value = mode; $('#modeIn').dispatchEvent(new Event('change', {bubbles: true}));
+    $('#timerIn').value = time; $('#timerIn').dispatchEvent(new Event('change', {bubbles: true})); $('#timerIn').dispatchEvent(new Event('input', {bubbles: true}));
     $('#tImgs') && $('#tImgs').click(); renderLib();
-    await addResolved(shuffleArr(libPool().filter(e => !(e.tried && !e.src))), cfg.rounds || 20);
+    await addResolved(shuffleArr(libPool().filter(e => !(e.tried && !e.src))), rounds);
     $('#tGame') && $('#tGame').click(); note.textContent = '';
   } catch (e) { show('gsetup'); note.textContent = 'Das hat nicht geklappt: ' + (e.message || e); }
   btn.disabled = false;
