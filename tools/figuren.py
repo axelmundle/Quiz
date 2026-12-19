@@ -65,7 +65,7 @@ def main():
       ?c wdt:P31/wdt:P279* wd:Q95074 .
       ?c wikibase:sitelinks ?sl . FILTER(?sl >= 4)
       ?a schema:about ?c . ?a schema:isPartOf <https://de.wikipedia.org/> . ?a schema:name ?title .
-    } ORDER BY DESC(?sl) LIMIT 20000''')
+    } ORDER BY DESC(?sl) LIMIT 12000''')
     figs = {}
     for b in rows:
         q = b['c']['value'].rsplit('/', 1)[-1]
@@ -73,22 +73,42 @@ def main():
             figs[q] = {'title': b['title']['value'], 'sl': int(b['sl']['value']), 'typ': set()}
     print(len(figs), 'Figuren gefunden', flush=True)
     time.sleep(8)
-    # 2) Art der Figur und Art des Werks, in dem sie vorkommt (englische Bezeichnungen)
+    # 2) Art der Figur und Art des Werks, in dem sie vorkommt
+    typen = {q: set() for q in figs}
     for teil, muster in (('Figurenart', '?c wdt:P31 ?t .'), ('Werkart', '?c wdt:P1441 ?w . ?w wdt:P31 ?t .')):
         ids = list(figs)
-        for i in range(0, len(ids), 2000):
-            werte = ' '.join('wd:' + q for q in ids[i:i + 2000])
+        for i in range(0, len(ids), 1500):
+            werte = ' '.join('wd:' + q for q in ids[i:i + 1500])
             try:
-                r2 = query(f'''SELECT ?c ?lab WHERE {{ VALUES ?c {{ {werte} }} {muster} ?t rdfs:label ?lab . FILTER(LANG(?lab) = "en") }}''')
+                r2 = query(f'SELECT ?c ?t WHERE {{ VALUES ?c {{ {werte} }} {muster} }}')
             except Exception as e:  # noqa: BLE001
                 print(f'{teil}: Fehler {e}', flush=True)
                 continue
             for b in r2:
                 q = b['c']['value'].rsplit('/', 1)[-1]
-                if q in figs:
-                    figs[q]['typ'].add(b['lab']['value'].lower())
-            time.sleep(5)
+                if q in typen:
+                    typen[q].add(b['t']['value'].rsplit('/', 1)[-1])
+            time.sleep(4)
         print(teil, 'geladen', flush=True)
+    # englische Bezeichnungen der Arten über die Wikidata-API
+    alle = sorted({t for ts in typen.values() for t in ts})
+    lab = {}
+    for i in range(0, len(alle), 50):
+        url = ('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en&ids='
+               + '|'.join(alle[i:i + 50]))
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=60) as r:
+                    for k, v in json.load(r).get('entities', {}).items():
+                        lab[k] = v.get('labels', {}).get('en', {}).get('value', '').lower()
+                break
+            except Exception as e:  # noqa: BLE001
+                print('  API:', e, flush=True)
+                time.sleep(5 * (attempt + 1))
+        time.sleep(0.3)
+    print(len(lab), 'Arten benannt', flush=True)
+    for q in figs:
+        figs[q]['typ'] = {lab.get(t, '') for t in typen[q]} - {''}
     # 3) Kategorien zuordnen
     pro = defaultdict(list)
     for q, f in sorted(figs.items(), key=lambda kv: -kv[1]['sl']):
